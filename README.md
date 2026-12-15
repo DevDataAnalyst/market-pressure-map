@@ -27,7 +27,7 @@ Everything here is calculated in the browser from `scan.json`, `history.json`, `
 
 The site refreshes once a day for free. There's no API key, no AI credit and nothing to switch on:
 
-1. **GitHub Actions** (`.github/workflows/refresh.yml`, "Daily refresh") runs at 05:17 UTC. GitHub sometimes delays or drops scheduled runs, so the job is also scheduled at 08:47, 13:17 and 18:47 UTC; those backup runs stop straight away if the feed and scan were refreshed in the last 20 hours. (The check uses age, not the calendar date, so a delayed run just after midnight doesn't leave the feed a day old by morning.)
+1. **GitHub Actions** (`.github/workflows/refresh.yml`, "Daily refresh") runs every day at 9:30 AM IST (04:00 UTC). GitHub can start scheduled runs some minutes late and sometimes drops one, so a backup run at 11:00 AM IST (05:30 UTC) refreshes only if the data is more than 20 hours old. (The check uses age, not the calendar date, so a delayed run just after midnight doesn't leave the feed a day old by morning.)
    - `scripts/osint.mjs` collects the open-source intelligence feed (`public/data/osint.json`).
    - `scripts/newsapi.mjs` pulls the latest financial, political, geopolitical and trade-deal headlines from NewsAPI.org (`public/data/news.json`) if the `NEWSAPI_KEY` secret is set; see "NewsAPI headlines" below.
    - `scripts/rule-scan.mjs` reads about fifteen India-focused Google News searches (Indian edition), the NewsAPI headlines (when fresher than 12 hours) and the intelligence feed, matches each headline to an event rule, groups headlines about the same event into stories and scores them. It writes `scan.json` and `history.json`. Example rules are "oil prices rise", "central bank cuts rates", "new tariffs", "attacks on shipping lanes" and "weaker yen". Each rule carries a reviewed set of industry and economy exposures, and confidence grows with the number of separate reports. Single-firm news, explainers and questions are skipped.
@@ -77,8 +77,6 @@ Select any sector or gauge (in the bars, the headline verdicts, the exposure gri
 
 The page totals the scores, counting high-confidence calls at 1.0, medium at 0.7 and low at 0.4. It also shows the change over the last 24 hours.
 
-**Scheduled runs are paused** (the `schedule` block in `refresh.yml` is commented out). To resume them, uncomment those five lines. Pushing code (not data) to `main` and running the workflow by hand still refresh the data.
-
 ### NewsAPI headlines
 
 `scripts/newsapi.mjs` makes five requests per run to NewsAPI.org: Indian business top headlines, plus searches for Indian markets news, Indian politics, geopolitics that reaches India (Gulf, Red Sea, Russia and Ukraine, China, Pakistan, sanctions) and India's trade deals and tariffs, over the last three days. A headline that fits two groups goes to the more specific one (trade deals, then geopolitics, then financial, then political). It keeps up to 24 headlines per group, reads each with the keyword rules and writes `public/data/news.json`.
@@ -89,7 +87,7 @@ The page totals the scores, counting high-confidence calls at 1.0, medium at 0.7
 
 ## Setup
 
-1. **Daily refresh:** runs on GitHub Actions (scheduled runs are paused for now; see above). To run it by hand, go to Actions → Daily refresh → Run workflow. For the news pulse, add the `NEWSAPI_KEY` repository secret.
+1. **Daily refresh:** runs on GitHub Actions every day at 9:30 AM IST. To run it by hand, go to Actions → Daily refresh → Run workflow. For the news pulse, add the `NEWSAPI_KEY` repository secret.
 2. **Claude routine:** optional (see above). You can pause or resume it in claude.ai under Routines.
 3. **Paid API mode and the question box:** optional; see below.
 

@@ -1,14 +1,12 @@
 name: Daily refresh
 
 on:
-  # Once a day. GitHub sometimes delays or drops scheduled runs, so later times act as
-  # backups: each run skips itself if the feed and scan were refreshed in the last 20 hours.
-  # PAUSED: scheduled runs are switched off. To resume, uncomment the five lines below.
-  # schedule:
-  #   - cron: "17 5 * * *"
-  #   - cron: "47 8 * * *"
-  #   - cron: "17 13 * * *"
-  #   - cron: "47 18 * * *"
+  # Daily at 9:30 AM IST (04:00 UTC). GitHub can start scheduled runs some minutes late and
+  # occasionally drops one, so 11:00 AM IST (05:30 UTC) is a backup that skips itself if the
+  # data was refreshed in the last 20 hours.
+  schedule:
+    - cron: "0 4 * * *"
+    - cron: "30 5 * * *"
   workflow_dispatch:
     inputs:
       test_rule_scan:
@@ -62,12 +60,14 @@ jobs:
             const at = (f, k) => { try { return require(f)[k] || ""; } catch { return ""; } };
             const fresh = (t) => t && Date.now() - Date.parse(t) < FRESH_HOURS * 36e5;
             const done = fresh(at("./public/data/osint.json", "updatedAt")) && fresh(at("./public/data/scan.json", "scannedAt"));
-            const run = process.env.EVENT !== "schedule" || !done;
+            // The 9:30 AM IST run always refreshes; only the backup run skips when the data is fresh.
+            const run = process.env.EVENT !== "schedule" || process.env.SCHEDULE === "0 4 * * *" || !done;
             console.log(run ? "Refreshing." : `Refreshed in the last ${FRESH_HOURS} hours; skipping.`);
             require("fs").appendFileSync(process.env.GITHUB_OUTPUT, `run=${run}\n`);
           '
         env:
           EVENT: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
 
       - if: steps.due.outputs.run == 'true'
         run: npm ci
