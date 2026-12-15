@@ -1,8 +1,8 @@
 {
- "scannedAt": "2026-12-15T12:14:40.681Z",
+ "scannedAt": "2026-12-15T12:16:25.105Z",
  "window": "15 Dec 2026",
  "model": "Keyword rules (no AI)",
- "headlinesScanned": 1057,
+ "headlinesScanned": 1052,
  "feedsOk": 15,
  "items": [
   {
@@ -10,7 +10,7 @@
    "date": "2026-12-15",
    "theme": "Trade",
    "headline": "US and India announce trade deal at G20 summit",
-   "summary": "Signal: trade deal or tariff relief for India (India). 121 reports from Bloomberg.com, TradingView, Reuters and 62 more. Related: “US-India Trade Pact Signed as Inflation Keeps RBI Under Pressure”. New in the last 24 hours.",
+   "summary": "Signal: trade deal or tariff relief for India (India). 115 reports from Bloomberg.com, TradingView, Reuters and 60 more. Related: “US-India Trade Pact Signed as Inflation Keeps RBI Under Pressure”. New in the last 24 hours.",
    "rationale": "Lower tariffs or a trade deal open markets for Indian exporters and attract investment into export manufacturing.",
    "horizon": "months",
    "confidence": "high",
@@ -59,7 +59,7 @@
    "date": "2026-12-15",
    "theme": "Energy & geopolitics",
    "headline": "Syrian seafarers are being killed in Black Sea drone attacks off the coast of Ukraine’s neighbors",
-   "summary": "Signal: shipping chokepoint disruption. 31 reports from safety4sea, India Today, صحيفة سبق الإلكترونية and 25 more. Related: “Iran issues orders aimed at breaking the US naval blockade, top security official says”. New in the last 24 hours.",
+   "summary": "Signal: shipping chokepoint disruption. 31 reports from safety4sea, صحيفة سبق الإلكترونية, India Today and 24 more. Related: “Iran issues orders aimed at breaking the US naval blockade, top security official says”. New in the last 24 hours.",
    "rationale": "India imports most of its crude and much of its LNG through Hormuz and the Red Sea; disruption lifts oil, freight and insurance costs, widening the import bill and pressuring the rupee.",
    "horizon": "weeks",
    "confidence": "high",
@@ -118,7 +118,7 @@
    "date": "2026-12-15",
    "theme": "Monetary policy",
    "headline": "Global markets stay cautious over Fed hike bets, bond yield curve inversion amid US inflation fears",
-   "summary": "Signal: tighter US monetary policy (US). 17 reports from Anadolu Ajansı, Bloomberg.com, FXStreet and 11 more. Related: “The Fed raised interest rates for the second time this year. Here's what it could mean for your credit card debt”. New in the last 24 hours.",
+   "summary": "Signal: tighter US monetary policy (US). 20 reports from Anadolu Ajansı, FXStreet, Bloomberg.com and 12 more. Related: “The Fed raised interest rates for the second time this year. Here's what it could mean for your credit card debt”. New in the last 24 hours.",
    "rationale": "Higher US rates and yields pull foreign money out of emerging markets, weaken the rupee and push up Indian bond yields.",
    "horizon": "months",
    "confidence": "high",
@@ -167,7 +167,7 @@
    "date": "2026-12-15",
    "theme": "Currencies",
    "headline": "Rupee ticks up as inflows, US trade deal solidify appreciation tilt",
-   "summary": "Signal: a stronger rupee. 58 reports from The Hindu, FXStreet, Reuters and 42 more. Related: “Rupee strengthens on India-US interim trade deal; bond yields soften”. New in the last 24 hours.",
+   "summary": "Signal: a stronger rupee. 59 reports from The Hindu, FXStreet, Reuters and 44 more. Related: “Rupee strengthens on India-US interim trade deal; bond yields soften”. New in the last 24 hours.",
    "rationale": "A stronger rupee lowers import costs and inflation but trims IT and pharma exporters' rupee earnings.",
    "horizon": "weeks",
    "confidence": "high",
@@ -216,7 +216,7 @@
    "date": "2026-12-15",
    "theme": "Growth data",
    "headline": "RBI faces twin pressure as inflation tops 6%, trade gap hits record",
-   "summary": "Signal: firmer Indian inflation (India). 25 reports from FXStreet, Business Standard, The Economic Times and 18 more. Related: “Retail inflation breaches RBI's upper limit for second month, rate hike bets rise”. New in the last 24 hours.",
+   "summary": "Signal: firmer Indian inflation (India). 23 reports from FXStreet, Business Standard, The Economic Times and 17 more. Related: “Retail inflation breaches RBI's upper limit for second month, rate hike bets rise”. New in the last 24 hours.",
    "rationale": "Faster price growth erodes household budgets and makes RBI rate cuts less likely or hikes more likely, lifting bond yields.",
    "horizon": "weeks",
    "confidence": "high",
@@ -256,67 +256,100 @@
    ]
   },
   {
-   "id": "oil-down",
+   "id": "oil-up",
    "date": "2026-12-15",
    "theme": "Commodities",
-   "headline": "AI Stocks Under Pressure, Oil Prices Slide; US Treasury Yields Fall Across the Curve as Seven Wall Street Banks Bet on Flattening",
-   "summary": "Signal: lower oil prices. 6 reports from BW Businessworld, Rediff MoneyWiz, The Financial Express and 3 more. Related: “Oil price today: OPEC cuts 2026 demand growth view as Saudi output falls”. Mixed: 5 reports point the other way. New in the last 24 hours.",
-   "rationale": "Cheaper crude shrinks India's import bill, supports the rupee, eases inflation and lifts margins for fuel marketers, airlines and crude-linked manufacturers.",
+   "headline": "Iraq rejects OPEC withdrawal reports, seeks higher production quota",
+   "summary": "Signal: higher oil prices. 6 reports from BW Businessworld, EnergyNow.com, ET EnergyWorld and 3 more. Related: “OPEC Sees No Peak Oil Demand as Energy Security Beats Climate”. Mixed: 6 reports point the other way. New in the last 24 hours.",
+   "rationale": "India imports over 80% of its crude, so dearer oil widens the trade deficit, weakens the rupee, feeds inflation and squeezes fuel marketers, airlines and companies using crude-based inputs.",
    "horizon": "weeks",
    "confidence": "medium",
    "industries": [
     {
      "id": "transport",
-     "score": 3,
-     "why": "Jet fuel costs fall"
+     "score": -3,
+     "why": "Jet fuel is airlines' biggest cost"
     },
     {
      "id": "energy",
-     "score": 1,
-     "why": "Fuel marketers' margins recover"
+     "score": -1,
+     "why": "Fuel marketers squeezed; upstream gains"
     },
     {
      "id": "autos",
-     "score": 1,
-     "why": "Cheaper running costs"
+     "score": -1,
+     "why": "Running costs dent demand"
     },
     {
      "id": "consumer",
-     "score": 1,
-     "why": "Input costs ease"
+     "score": -1,
+     "why": "Paint and packaging inputs costlier"
     },
     {
      "id": "materials",
-     "score": 1,
-     "why": "Petrochemical inputs cheaper"
+     "score": -1,
+     "why": "Petrochemical inputs costlier"
     }
    ],
    "economies": [
     {
      "id": "fiscal",
-     "score": 3,
-     "why": "Oil import bill shrinks"
+     "score": -3,
+     "why": "Oil import bill and subsidies rise"
     },
     {
      "id": "inflation",
-     "score": 1,
-     "why": "Fuel prices ease"
+     "score": -1,
+     "why": "Fuel feeds into prices"
     },
     {
      "id": "rupee",
-     "score": 1,
-     "why": "Less dollar demand"
+     "score": -1,
+     "why": "Importers' dollar demand rises"
     },
     {
      "id": "equities",
-     "score": 1,
-     "why": "Margins improve"
+     "score": -1,
+     "why": "Margin pressure across sectors"
     }
    ],
    "sources": [
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zbDFLX3BYMkV4Qk5FS3NpRWRpQzJJVnFsT0drekUxNEtRVTUzcUxyUGo3Q1NRVTBMLUZNRW9nYWMtRk9XSGJ0T1VCc3hORUtBMDZOVmRZc1BqaDJ5cWlKejA1S09xMVE3U053Mk42Q2hsU2Nkbmc?oc=5",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcVZSOEFnSUJIekdGblllYU1qVkRNUkpiQlhVbjBWai1JbXNIZmc0bklVcHNwUEtGbWZrelpoN0cxaDdYb2U0Yng1QUxTM3k3QTJ0eWs2NEZVdjBsRW9ILUpwdlBBVkE5VU9SUW8yTm1lU3plbklpaV93MlhnUEpPOW1TeE42QlFwZ3NpcGg0SVFVNnBsZE9IaE16anZTTGlaVGxsMmd6RFRZOWNJdm5n?oc=5",
-    "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUGJTdTMzeDBTemd5LW9yMTJQMmFhc3prWVJ0SXE3aUs1RWhwWHNHZkdnS0xoazNROWxvamNBY2N2dWdueG9KVk5fandzd0pCcnlJaVowX0tjWWw0c19ibXZpTnhwVUN1T193MUdQVXh3R0lVMHVLYy1qRU9hX3llWnUzRy1NT0poN3ZGSW9mdkZJUnRXc2FtRGJBZGh2MFh4eXdiUEdQMlA4ekliRS1jZ3VWTmtNMVJWYTM1UHB3RzRwaGN5VkJZZXZWY2ltT1JoWmdET0s4ekJyYndmTnhiQkhoMTltekd6RVdfY9IB8wFBVV95cUxQYzBfRzc0TU14UzJjbE1WbDRHdDlXR3d0V1NpX3RlUXNhMGwzNXVMX3hxTnpTaWlMN2FlN2Q0OUUxbjZvMWFGaUlWcTY1VTgwUzc2Z1VGU0dJTkxDbGtVT09vRkNlZUR1bzZ5d2lYQlJiaVhjMzA2YlU4MFU2eEpSZFdzSmQxbzlOYktvYzdKUHVpOC04NFZuaWE5M1FKWW1DWGhpUU95VUY5Vm5rWERreFJsX2Y0NUtpWGt1RmNvWldxTGNFcUYxY2JRVW1pRnQ5N09yVUVhemVOVUNzOEstSTh4RC1yb2hPYklKdExzZXZJQmc?oc=5"
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUHN0MnhYMHBrSlkwTmUtTVNTaWdHejM3RU50MzBGQ2RHQkVOemphdlJJUF9UcEpBb1lCbW5BdG1wSlpITHB5bHdDYUNGaDdCSnNpaXVrbTRfYUFMVjVQUFdpeVFHT3N0TW9Ia3ROSmw0eElLUFN5WjJISUpZMkxYV2UxamhQNS0tTmI0THVpdnVOc2l2TERtREJMNFM?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ1FFeG5nSXJ1cXN6N3drQ3RPZFRsUFd6VzlJNXltT204bW9obVlQWEFvOHQ4WDBhSC02NXUtS29CNlZzS2lNRWh6WGM1TFBpUS1MS3hjYVRuMFVaRkZxclFEbmtiaHdYZV9MUHNfVmFpNUtYX3N3R3ZqR3c2Vlc4ZFE5TENWQjBGcnFaLUZjU29VeVNYcU1v?oc=5",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNmhPbWVrQVlLYjdGQkJNVlJnUVVHSmNZSEYxWjRGemprLUVnMTR3SDZNUUwyc1IyaDRyTUtBXzdPYUlKcTlob3dxOGUwMERVVVFZVENyZ25zM1NIY1dhZTRoNUV2cXdYajg5QkJFVnFCYjZkRmFQRVJoc1ZIQW94N1pDbm82VGY4MzVNeHZFZUVWOXBLeDU3MEc5emdwUkhTRjhRTTl2MVlZM3Z3YS1UbXJIZ1VJejlMUjlQeW9wVUhkcFd4dzhnMm5ld1hId9IB0wFBVV95cUxNS0J6ekdkV1JybVRiVDRRMmgyRTBpQkxJeThNMHFqaGJZUmVQSFE2NFdzaFNqbUxfWWoxSUlmVldtRVVHNjlIaXlqVUpRZVJfTXpBSkJFeXppTlZCbUtabFoyQThTMEd4MkFvNWxzYWMycFVhUERPbzNKZWhfMnVwQjV2aTFFX2E0SllueVlxNUkzeEtqbGt5OFNrOTRqOFZFT2MxcW5TRnNPaml4N0Rqc3dld0pjUWROVnlvd1JPd3dKOS1GMEt6b3J5SUM0MUlTU1Bn?oc=5"
+   ]
+  },
+  {
+   "id": "india-fiscal-down-india",
+   "date": "2026-12-15",
+   "theme": "Fiscal",
+   "headline": "India's trade deficit with G20 partners widens 35.6 pc to USD 123.8 billion in H1 FY27: Report",
+   "summary": "Signal: weaker fiscal or trade position (India). 14 reports from Reuters, Polymerupdate, marketscreener.com and 11 more. Related: “India's trade deficit hits record $49.6 billion as imports surge to new high”. New in the last 24 hours.",
+   "rationale": "Wider deficits or weak collections mean more borrowing or a bigger external gap, pressuring bond yields and the rupee.",
+   "horizon": "months",
+   "confidence": "high",
+   "industries": [],
+   "economies": [
+    {
+     "id": "fiscal",
+     "score": -3,
+     "why": "Fiscal or trade balance worsening"
+    },
+    {
+     "id": "bonds",
+     "score": -1,
+     "why": "More borrowing pressure"
+    },
+    {
+     "id": "rupee",
+     "score": -1,
+     "why": "Wider external gap"
+    }
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYjB6Nnl4dmZ3YnZXMzZCcmZXbVVZNTRlMzZuR0VoRDR5UERybFczMkdTU3licUZnakpQa2VZTklqZ2lvYXVyUWhrTXFrbWt0TmxvZkpmTG5wZmlRNEVSSHM1ZVlqYURjWEd2ekczVlNUTUl0QXlEd2tJTjQ4NlQxZDhZdDVsc0ZiRG9fU3ljS3Y1eGc5QlU4R0JuVWxHcFdfRDRHZHljMkRQaW8yN1VUUS04ZmlZM2dzOTh2Mjc1ZU5rZUktUW9ySUliRy1saUU4?oc=5",
+    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPc3pEZUJpc1lITXcxMUFQeXNqR2FSSVp6bUkwbEx5YUJsV2tGTk5nZXdhZnc0ZFdLWkxsUGxhcldfNFVxNFg1eUtSVEM3WmFMazlpRHVVTkZrbV9HTHFkRjZwdzNMakgwMTl3eTZrUTlPWUFYRXdrSXlNSkQzZzFidXcwSTRlMDV5Nkx6LXQ2TGYtWEljSnJET3BueEJMRy11cC1hNEZ2cy1pRTZRU3p1dGxjVVBhWlRrMGtWY0dkUFRCalA4MjVMeXNsbzJ4cHdLRlNreWVHdS1EcWhaU2IxWFVXM1ZIWmfSAewBQVVfeXFMUEJubnZfU2lrYkliYVE3YmEwTUJzc3o0STBmTFIwajZobGhxWjY3UW42ZnpkVkVrSUNURy1rVVd2T2Q5NXNBUzR1Nkt2dzhLVVFsZTFLUXluc3JDTWtVZEY0a3pjMEdsVjNYakxYUWlwM3FJYmVHWHVvdDNMMWpMUUl5WmJfQnZnWlNvcExQb1Mxb2lZenVtTC16cHdvWjJiczVPMkVXTmR1dC03bU4tUUVJX1h5T1U2dkJWLUxLUlg4V1FwWEU0MHJ1czJqVjFQY2dQVGdZWUF3UGxWVFFMcmN2YWtPWEM2MFJQdmE?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUXJfek5fdlpDTVBrckNFZDNoOFZscThDVW9waVp4b3A4VlpBUER3VnhOV0xpOFlFMkVWNEg2b1U2SjR5WXZRN2Q2LXhsalB1NHFyVTVPcVROZzBPaVZWVEpueXB4YkxfZDk2bkdLcTFMTThBYU1IOU5pYmc5TFViRDVTMWtHNFhNS0d6SzNfTjZIRzhCMm1acGlzOEF1Rk9rX2FWa1hQcUZ2c0ZwOXc?oc=5"
    ]
   },
   {
@@ -379,78 +412,11 @@
    ]
   },
   {
-   "id": "fx-dollar-strong",
-   "date": "2026-12-15",
-   "theme": "Currencies",
-   "headline": "Dollar Index hovers near 21-month high as Fed hike bets and safe-haven demand build",
-   "summary": "Signal: a stronger dollar. 13 reports from The Economic Times, FXStreet, www.tmgm.com and 5 more. Related: “United States Dollar Index hits 21-month highs amid hawkish Fed policy | FXStreet”. New in the last 24 hours.",
-   "rationale": "A stronger dollar pressures the rupee and draws foreign money out of emerging markets.",
-   "horizon": "weeks",
-   "confidence": "high",
-   "industries": [
-    {
-     "id": "tech",
-     "score": 1,
-     "why": "Dollar earnings worth more"
-    }
-   ],
-   "economies": [
-    {
-     "id": "rupee",
-     "score": -1,
-     "why": "Pressure on the rupee"
-    },
-    {
-     "id": "flows",
-     "score": -1,
-     "why": "Money flows to dollar assets"
-    }
-   ],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdktacDZac3FLMTVsd3hkY2dlLVV2MU5SdFI0UUF4dDMyOGRxSWNKQklvZjczcnVIYTc1bFUzZkNkU1FydzRRMTVPQWE2SlJ1bU5WVmhJdDFVcWpJVzhrUU43c3Z1LWtlX0p0ZWYyajFueUlheGlHQ0pBcld4SEtJRzN1YTQ3ak9jZGJyN3hFSk41MWhxWno1Q0UwTjE3QW1GeHlTUm54YTZjTWNIeFpXREVfS1hxX3lHTFRFVWZablFhS1NGOUtDbQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VbElpR3ZacUtqdjFyemNqTVpMSGtsbWdEZzVBTUo5NUsxMXg0TnhVczZ3Mm8yVEFkTWJrRmJXU0RiTEpISk4zTnFuTmNwNWJhNzlr?oc=5",
-    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVzNuX3FReUlPU2JhTHFQQTBySUpZbWNROU9NNS1Xc0VRSmtnLVpvZGl2aW1vcm9kUVRhMG5IWk9KdDdFZ1YtZ1JxQkx4V2FKSXdtc29NRE12Sm9tc21mQmZBeXdBeGtSb2RyZW82NDIzMjQ1bUNpb3ZvVFV5anpRSXdyVzhjTnRzS05fX3FqcTdhdWdQMTlXUHhpbm1HQ2gwc1lZU29uZ3diNWVTU3I0a2xMMWMyX0xpZ21KX1d3VlZyZmhjZjlLVGJQa3otQzFxZnRqRWV3?oc=5"
-   ]
-  },
-  {
-   "id": "india-fiscal-down-india",
-   "date": "2026-12-15",
-   "theme": "Fiscal",
-   "headline": "India's trade deficit hits record $49.6 billion as imports surge to new high",
-   "summary": "Signal: weaker fiscal or trade position (India). 13 reports from The Economic Times, Reuters, marketscreener.com and 10 more. Related: “India's goods trade deficit widens to record on oil, gold imports”. New in the last 24 hours.",
-   "rationale": "Wider deficits or weak collections mean more borrowing or a bigger external gap, pressuring bond yields and the rupee.",
-   "horizon": "months",
-   "confidence": "high",
-   "industries": [],
-   "economies": [
-    {
-     "id": "fiscal",
-     "score": -3,
-     "why": "Fiscal or trade balance worsening"
-    },
-    {
-     "id": "bonds",
-     "score": -1,
-     "why": "More borrowing pressure"
-    },
-    {
-     "id": "rupee",
-     "score": -1,
-     "why": "Wider external gap"
-    }
-   ],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPc3pEZUJpc1lITXcxMUFQeXNqR2FSSVp6bUkwbEx5YUJsV2tGTk5nZXdhZnc0ZFdLWkxsUGxhcldfNFVxNFg1eUtSVEM3WmFMazlpRHVVTkZrbV9HTHFkRjZwdzNMakgwMTl3eTZrUTlPWUFYRXdrSXlNSkQzZzFidXcwSTRlMDV5Nkx6LXQ2TGYtWEljSnJET3BueEJMRy11cC1hNEZ2cy1pRTZRU3p1dGxjVVBhWlRrMGtWY0dkUFRCalA4MjVMeXNsbzJ4cHdLRlNreWVHdS1EcWhaU2IxWFVXM1ZIWmfSAewBQVVfeXFMUEJubnZfU2lrYkliYVE3YmEwTUJzc3o0STBmTFIwajZobGhxWjY3UW42ZnpkVkVrSUNURy1rVVd2T2Q5NXNBUzR1Nkt2dzhLVVFsZTFLUXluc3JDTWtVZEY0a3pjMEdsVjNYakxYUWlwM3FJYmVHWHVvdDNMMWpMUUl5WmJfQnZnWlNvcExQb1Mxb2lZenVtTC16cHdvWjJiczVPMkVXTmR1dC03bU4tUUVJX1h5T1U2dkJWLUxLUlg4V1FwWEU0MHJ1czJqVjFQY2dQVGdZWUF3UGxWVFFMcmN2YWtPWEM2MFJQdmE?oc=5",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUXJfek5fdlpDTVBrckNFZDNoOFZscThDVW9waVp4b3A4VlpBUER3VnhOV0xpOFlFMkVWNEg2b1U2SjR5WXZRN2Q2LXhsalB1NHFyVTVPcVROZzBPaVZWVEpueXB4YkxfZDk2bkdLcTFMTThBYU1IOU5pYmc5TFViRDVTMWtHNFhNS0d6SzNfTjZIRzhCMm1acGlzOEF1Rk9rX2FWa1hQcUZ2c0ZwOXc?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CaWRmMThtWFdfSktoLTNMSjZDOVlpSEY2aHpFLTR0N1dWS2RVdnl2ZmVLal9LNWJrQWN0VFcyMDVHcC0zSElEVmtMTjg2ODYwR0c5Z2Viem55V2gxTjlnUkZ1VkxyWHliSVJidg?oc=5"
-   ]
-  },
-  {
    "id": "growth-up-india",
    "date": "2026-12-15",
    "theme": "Growth data",
    "headline": "India’s real GDP grows 7.8% in Q1 FY27, beats RBI estimate",
-   "summary": "Signal: stronger Indian growth data (India). 11 reports from DD News, DD India, Univest and 8 more. Related: “Biggest Economies in the World 2026: Top 10 by GDP and India Rank”. New in the last 24 hours.",
+   "summary": "Signal: stronger Indian growth data (India). 12 reports from DD News, www.metroindia.net, DD India and 9 more. Related: “Biggest Economies in the World 2026: Top 10 by GDP and India Rank”. New in the last 24 hours.",
    "rationale": "Better activity data points to firmer demand, orders and credit growth, supporting earnings across cyclical sectors.",
    "horizon": "weeks",
    "confidence": "high",
@@ -490,11 +456,45 @@
    ]
   },
   {
+   "id": "fx-dollar-strong",
+   "date": "2026-12-15",
+   "theme": "Currencies",
+   "headline": "Dollar Index hovers near 21-month high as Fed hike bets and safe-haven demand build",
+   "summary": "Signal: a stronger dollar. 11 reports from The Economic Times, FXStreet, www.tmgm.com and 4 more. Related: “United States Dollar Index Climbs to 21-Month Highs as Hawkish Fed Policy Provides Support”. New in the last 24 hours.",
+   "rationale": "A stronger dollar pressures the rupee and draws foreign money out of emerging markets.",
+   "horizon": "weeks",
+   "confidence": "high",
+   "industries": [
+    {
+     "id": "tech",
+     "score": 1,
+     "why": "Dollar earnings worth more"
+    }
+   ],
+   "economies": [
+    {
+     "id": "rupee",
+     "score": -1,
+     "why": "Pressure on the rupee"
+    },
+    {
+     "id": "flows",
+     "score": -1,
+     "why": "Money flows to dollar assets"
+    }
+   ],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdktacDZac3FLMTVsd3hkY2dlLVV2MU5SdFI0UUF4dDMyOGRxSWNKQklvZjczcnVIYTc1bFUzZkNkU1FydzRRMTVPQWE2SlJ1bU5WVmhJdDFVcWpJVzhrUU43c3Z1LWtlX0p0ZWYyajFueUlheGlHQ0pBcld4SEtJRzN1YTQ3ak9jZGJyN3hFSk41MWhxWno1Q0UwTjE3QW1GeHlTUm54YTZjTWNIeFpXREVfS1hxX3lHTFRFVWZablFhS1NGOUtDbQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVzNuX3FReUlPU2JhTHFQQTBySUpZbWNROU9NNS1Xc0VRSmtnLVpvZGl2aW1vcm9kUVRhMG5IWk9KdDdFZ1YtZ1JxQkx4V2FKSXdtc29NRE12Sm9tc21mQmZBeXdBeGtSb2RyZW82NDIzMjQ1bUNpb3ZvVFV5anpRSXdyVzhjTnRzS05fX3FqcTdhdWdQMTlXUHhpbm1HQ2gwc1lZU29uZ3diNWVTU3I0a2xMMWMyX0xpZ21KX1d3VlZyZmhjZjlLVGJQa3otQzFxZnRqRWV3?oc=5",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaG52RDNLeE5peWZOYS05VHVWWXhKZ2FBVTRjZ1RKLWs5UlR4dU9DTmhobl9BSG9XUGI5UXRsSjV6SmlxWnhJaWlIT3l0bFFzUHkwd1lRZzBjNTVPcTdfanJmRVV5MXZiMXJjbzZsd0w0Z1dTYlViUzlqVUN4cWlsOGhJWjEyWW5kNkU5VVZ5aUk3OEp0S2xySjEyRXBDQmc2R3FMczdpRjM5eXNSRmxxa3kwMklIcjFWamc3XzlMRGtvbVgxbTdLVUE5VWFwNmRSdGNJ?oc=5"
+   ]
+  },
+  {
    "id": "fpi-up",
    "date": "2026-12-15",
    "theme": "Foreign flows",
    "headline": "AI bubble worries keep FII inflows coming to D-Street, but will strong dollar, rising bond yields kill the",
-   "summary": "Signal: foreign investor buying. 4 reports from The Economic Times, scanx.trade, CNBC TV18 and 1 more. Related: “Trade Setup for Today: GIFT Nifty Points to Gap-Up Amid Mixed Global Cues and FII Buying as of December 15, 2026”. New in the last 24 hours.",
+   "summary": "Signal: foreign investor buying. 4 reports from CNBC TV18, scanx.trade, Moneycontrol.com and 1 more. Related: “Trade Setup for Today: GIFT Nifty Points to Gap-Up Amid Mixed Global Cues and FII Buying as of December 15, 2026”. New in the last 24 hours.",
    "rationale": "Foreign portfolio inflows lift Indian equities, especially large lenders and index heavyweights, and support the rupee.",
    "horizon": "weeks",
    "confidence": "medium",
@@ -533,7 +533,7 @@
    "date": "2026-12-15",
    "theme": "Commodities",
    "headline": "List: Which everyday expenses are hitting your pocket harder as CPI rises to 6.17%, food inflation hits 9% in Nov 2026",
-   "summary": "Signal: higher global food prices (global). 7 reports from The Indian Express, Livemint, Telegraph India and 4 more. Related: “Retail Inflation Rises to 6.17% in November as Food Prices Surge”. New in the last 24 hours.",
+   "summary": "Signal: higher global food prices (global). 8 reports from The Indian Express, Livemint, Telegraph India and 5 more. Related: “Retail Inflation Rises to 6.17% in November as Food Prices Surge”. New in the last 24 hours.",
    "rationale": "Dearer world food, edible oil and fertiliser raise India's import costs and food inflation.",
    "horizon": "months",
    "confidence": "high",
@@ -563,7 +563,7 @@
    ],
    "sources": [
     "https://news.google.com/rss/articles/CBMijwJBVV95cUxPaVJvcHl3bFpxaUd3OXBqaWNWb3dKLWxfcTlyMzhfTVpwSnJhdWpaSzZsbEdDNk5PUjYybTM5OHR2bXpUOXdlWUhRUDVUTU1SdFJVN2ctcDlvOVNxSnljQ2txTVR6ZlQzQ1pfMl9CWTZpbkt1bnFRM0d2bHFkSlMyQ2Q0a0pvTzN0T3czMVVSX0JybEZzS01uN0lScHU3QmxmTElhYV9RX2VlajJfMmRhS09oZjBSYkg1VU9rLS1pMUE3N3dUckxiMFllYlJIdkpkd2p4MzAyX1pxd3l1cG4yblQ3Zll3SGpjMGZ3WkNxUnJMSlJFTmh3bWJaaWt6aExfa1ZQUzFaV1BmRHh2LXlV0gGUAkFVX3lxTE9UbS05M01DYjc4bTgwSjJlekt4V1g2c0RDdjRHU2g3OURzWnVMb1NvcGtNZHJnbEpSejBTeFM2SmF3VzAtclB0ZEpLdWpQdF9oYU4wSUp6di1lVGxuZ3U5eTk5T2Y0QmJkUzdWd0RISU5CUGNYS3JmUUowUGwyeVpDYkZ4ZFJuZklyN3Bmc1RDd2dycjlUblBZOWVDT1VCRVp1UjBqX0EyNi1jSldLSUYzT3BBcGxJLWZjeTQtR3RUZ3k2OUl5cUo0dGxmSjNYb0sxY3d3NUVQUDRYZEkyYkhoZW1KRVU1RTNwaGNPR0pzMU5scklZYy1lbTVsTEdWOS1pVHZEb3NtWjFNZ2pSZXlMWTVJSg?oc=5",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMmhmdTM2WGFwc1pwNTdQenpKSHg5aGVjbmV0SnJfVFptNmxIcGs3X3lYVmtEWjhTUEUyV0h2Zk5CZVhaWXdrc254UGRITG5UTFd1YW5veDRza1plNUVfd0NTNm1PVE5vV0hzNW02TGYzQXVSLW9zWFNyY0YzLS02MURiT09NdjRsbmU4MmtmYlRTVHRMNzlvR1RXd2VUMEJFMDNLM18xY08zYzdUQ0E?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanhvdlFKS2VwRkthOGVTODhBem52dTVYeDBHbXBNdU9YMWhLNmZDOC1QdW1KN3dKUkMtQVZxOFpGU2Vsazd6QUVVMTV1OU44NFJ2RGZBUTBBU0dsXzQxVlNuRFdjc0FHMTVTYU5DODM4bkF0Q2JkWGhFN0tQZFc5aXJHSXF6Sm5URW9KRFFKZU1uRWJuX3MyNXNoZFViZ05fdy1ZdU5OTHJhOVk?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTktqeFVoQ1U1eHJuOER6QzF5VmJzbTNVb3Q3empiZ2hoZThtQXRuVll6cFdZX0dVR2FXNHduWlBpNG9zTXgzZXJzREd0S0ZsWGF5M3o5bFk4V3hnZ0Fza0JnR1lCYUR5Zk9IVldNNG85c1dqY0ZaV0ZsaFF4X1RBM0MzSDZPekFLX3JZUlhiQnRMdjFZdzR6bks0WQ?oc=5"
    ]
   },
@@ -572,7 +572,7 @@
    "date": "2026-12-15",
    "theme": "Trade",
    "headline": "Rupee may trade at Rs 91.50-93.50 in December as US trade deal, softer oil and FPI inflows support...",
-   "summary": "Signal: easing global trade barriers (global). 3 reports from Moneycontrol.com, Telegraph India, ET Government. Related: “Quota-based duty concessions to US on apples under trade deal, farmers fully protected: Goyal”. New in the last 24 hours.",
+   "summary": "Signal: easing global trade barriers (global). 3 reports from Moneycontrol.com, ET Government, Telegraph India. Related: “Quota-based duty concessions to US on apples under trade deal, farmers fully protected: Goyal”. New in the last 24 hours.",
    "rationale": "Trade truces between major economies support world trade and demand for Indian exports.",
    "horizon": "months",
    "confidence": "medium",
@@ -645,10 +645,10 @@
    "date": "2026-12-15",
    "theme": "Commodities",
    "headline": "Gold climbs to $3,700 as lower bond yields offset Fed rate rise bets and USD strength",
-   "summary": "Signal: higher gold prices. 19 reports from The Times of India, The Financial Express, Rediff MoneyWiz and 14 more. Related: “$3,700: Gold climbs as falling bond yields offset Fed rate-hike bets and USD strength”. Mixed: 13 reports point the other way. New in the last 24 hours.",
+   "summary": "Signal: higher gold prices. 23 reports from The Times of India, Rediff MoneyWiz, The Edge Singapore and 18 more. Related: “$3,700: Gold climbs as falling bond yields offset Fed rate-hike bets and USD strength”. New in the last 24 hours.",
    "rationale": "India is one of the largest gold importers, so dearer gold widens the trade deficit and cools jewellery demand, while lifting gold-loan collateral values.",
    "horizon": "weeks",
-   "confidence": "medium",
+   "confidence": "high",
    "industries": [
     {
      "id": "financials",
