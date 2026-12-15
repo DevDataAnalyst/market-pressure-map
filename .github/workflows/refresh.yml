@@ -76,6 +76,15 @@ jobs:
         if: steps.due.outputs.run == 'true'
         run: node scripts/osint.mjs
 
+      # Latest financial, political, geopolitical and trade-deal headlines from NewsAPI.org for the
+      # front page's news pulse; the keyword scan below scores them too. Needs the NEWSAPI_KEY
+      # repository secret and skips itself without one.
+      - name: Fetch NewsAPI headlines
+        if: ${{ !cancelled() && steps.due.outputs.run == 'true' }}
+        run: node scripts/newsapi.mjs
+        env:
+          NEWSAPI_KEY: ${{ secrets.NEWSAPI_KEY }}
+
       # Free scoring with keyword rules: no AI, no API key. Skips itself if the optional
       # Claude routine already scored the news in the last 20 hours.
       - name: Score the news with keyword rules

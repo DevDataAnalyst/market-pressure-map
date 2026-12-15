@@ -13,6 +13,8 @@ Where the last 24 hours of news push Indian markets: tailwind or headwind, how h
 
 ## Front page: read, world map and analysis
 
+- **Market trend (top of the page):** one answer to "which way is the market being pushed?". The seven gauge totals become a trend score from −100 to +100 (`100 × tanh(total ÷ 18)`; a typical day reads ±35–60) with a plain verdict: bullish (+50 or more), leaning bullish (+15), sideways, leaning bearish (−15) or bearish (−50). Next to it: a sentence saying whether good or bad news outweighs the other and the biggest lift or drag, momentum against yesterday and the 7-day average, a 14-day trend line (hover for each day, or open it as a table), the three stories pushing markets up and down hardest, and every sector and gauge as an up/down chip that opens its detail. A note appears when the reading is more than 36 hours old.
+- **News pulse:** the latest headlines from [NewsAPI.org](https://newsapi.org/) in four tabs: financial, political, geopolitics and trade deals. Each headline is read with the same event rules as the scan: ▲ good for Indian markets, ▼ bad, • no rule fits (common for political news). Each tab shows how its headlines split between good, neutral and bad. See "NewsAPI headlines" below.
 - **Today's read:** four figures (total pressure across the seven gauges with a 14-day strip, how many sectors are under a tailwind, the share of scores from high-confidence stories, and the share from the biggest story) and a short list of what stands out: the biggest driver, the main theme, the biggest moves since yesterday, anything that turned, the longest runs, where abroad the pressure comes from, readings pulled both ways and low-confidence stories that could swing the day.
 - **World map:** ten regions and four shipping chokepoints (Strait of Hormuz, Red Sea, Suez Canal, Black Sea). Select a region or a pin to list its stories and signals, the sectors and gauges they move, and how often the place was in the headlines over the last 14 days. Shading is the net gauge score of the day's stories tied to the region, weighted by confidence. Each region has a link such as `#region-gulf`.
   - Stories and signals are placed by the countries and sea routes their text names (keyword lists in `public/index.html`); a story that names no place counts as India. This is text matching, so a story can be placed by a country it only mentions.
@@ -27,7 +29,8 @@ The site refreshes once a day for free. There's no API key, no AI credit and not
 
 1. **GitHub Actions** (`.github/workflows/refresh.yml`, "Daily refresh") runs at 05:17 UTC. GitHub sometimes delays or drops scheduled runs, so the job is also scheduled at 08:47, 13:17 and 18:47 UTC; those backup runs stop straight away if the feed and scan were refreshed in the last 20 hours. (The check uses age, not the calendar date, so a delayed run just after midnight doesn't leave the feed a day old by morning.)
    - `scripts/osint.mjs` collects the open-source intelligence feed (`public/data/osint.json`).
-   - `scripts/rule-scan.mjs` reads about fifteen India-focused Google News searches (Indian edition) plus the intelligence feed, matches each headline to an event rule, groups headlines about the same event into stories and scores them. It writes `scan.json` and `history.json`. Example rules are "oil prices rise", "central bank cuts rates", "new tariffs", "attacks on shipping lanes" and "weaker yen". Each rule carries a reviewed set of industry and economy exposures, and confidence grows with the number of separate reports. Single-firm news, explainers and questions are skipped.
+   - `scripts/newsapi.mjs` pulls the latest financial, political, geopolitical and trade-deal headlines from NewsAPI.org (`public/data/news.json`) if the `NEWSAPI_KEY` secret is set; see "NewsAPI headlines" below.
+   - `scripts/rule-scan.mjs` reads about fifteen India-focused Google News searches (Indian edition), the NewsAPI headlines (when fresher than 12 hours) and the intelligence feed, matches each headline to an event rule, groups headlines about the same event into stories and scores them. It writes `scan.json` and `history.json`. Example rules are "oil prices rise", "central bank cuts rates", "new tariffs", "attacks on shipping lanes" and "weaker yen". Each rule carries a reviewed set of industry and economy exposures, and confidence grows with the number of separate reports. Single-firm news, explainers and questions are skipped.
    - **Data window: the last 24 hours.** Only headlines and intelligence signals published in the past 24 hours are scored. Earlier days still count through the story memory (`public/data/memory.json`, the last 14 days of stories, written by every scan). Each new story is marked "New in the last 24 hours", "Ongoing" (with how many of the previous 7 days it appeared and since when) or "Turn" (earlier readings pointed the other way). Ongoing stories rank higher, and a story seen on two or more earlier days goes from low to medium confidence. A turn lowers high confidence to medium.
    - The job commits the data.
 2. **Vercel** redeploys the static site on every push.
@@ -74,9 +77,19 @@ Select any sector or gauge (in the bars, the headline verdicts, the exposure gri
 
 The page totals the scores, counting high-confidence calls at 1.0, medium at 0.7 and low at 0.4. It also shows the change over the last 24 hours.
 
+**Scheduled runs are paused** (the `schedule` block in `refresh.yml` is commented out). To resume them, uncomment those five lines. Pushing code (not data) to `main` and running the workflow by hand still refresh the data.
+
+### NewsAPI headlines
+
+`scripts/newsapi.mjs` makes five requests per run to NewsAPI.org: Indian business top headlines, plus searches for Indian markets news, Indian politics, geopolitics that reaches India (Gulf, Red Sea, Russia and Ukraine, China, Pakistan, sanctions) and India's trade deals and tariffs, over the last three days. A headline that fits two groups goes to the more specific one (trade deals, then geopolitics, then financial, then political). It keeps up to 24 headlines per group, reads each with the keyword rules and writes `public/data/news.json`.
+
+- **Key:** add the API key as a repository secret named `NEWSAPI_KEY` (Settings → Secrets and variables → Actions). The repository is public, so never put the key in the code. Without the secret, or if every request fails, the step leaves the previous `news.json` alone and the rest of the refresh carries on.
+- **Free plan limits:** NewsAPI's free Developer plan allows 100 requests a day (each run uses five). NewsAPI's terms describe it as for development and testing, and its articles can arrive with a delay, so a production site should move to a paid plan.
+- **Offline test:** `node scripts/newsapi.mjs responses.json` builds the file from saved NewsAPI responses keyed by query id (`trade`, `geopolitics`, `financial-top`, `financial`, `political`).
+
 ## Setup
 
-1. **Daily refresh:** runs automatically on GitHub Actions; nothing to set up. To run it by hand, go to Actions → Daily refresh → Run workflow.
+1. **Daily refresh:** runs on GitHub Actions (scheduled runs are paused for now; see above). To run it by hand, go to Actions → Daily refresh → Run workflow. For the news pulse, add the `NEWSAPI_KEY` repository secret.
 2. **Claude routine:** optional (see above). You can pause or resume it in claude.ai under Routines.
 3. **Paid API mode and the question box:** optional; see below.
 

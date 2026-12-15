@@ -12,6 +12,7 @@ import { appendFile, readFile } from "node:fs/promises";
 import { fetchFeed, titleKey, txt } from "./shared.mjs";
 import { COMPANY_MARKERS, COMPANY_NAMES } from "./osint.mjs";
 import { OSINT_PATH, SCAN_PATH, loadMemory, normalizeItems, writeScan } from "./scan-store.mjs";
+const NEWS_PATH = new URL("../public/data/news.json", import.meta.url);
 
 const MODEL = "Keyword rules (no AI)";
 const MAX_ITEMS = 16;
@@ -590,6 +591,15 @@ function match(title) {
   return [];
 }
 
+// One headline's reading for the news pulse (newsapi.mjs): the event it matches and its exposures,
+// or null when no rule fits. Same rules as the scan, without grouping or confidence.
+export function headlineImpact(title) {
+  const [e] = match(String(title || ""));
+  if (!e) return null;
+  const flat = (m) => Object.fromEntries(Object.entries(m ?? {}).map(([id, [score]]) => [id, score]));
+  return { label: e.label + (e.econ && e.econ !== "india" ? ` (${ECO_NAMES[e.econ]})` : ""), theme: e.rule.theme, ind: flat(e.ind), eco: flat(e.eco) };
+}
+
 function toImpacts(map, bump) {
   return Object.entries(map ?? {}).map(([id, [score, why]]) => ({ id, score: bump && Math.abs(score) === 2 ? Math.sign(score) * 3 : score, why }));
 }
@@ -622,6 +632,19 @@ async function osintHeadlines() {
     return (osint.signals ?? []).map((s) => ({
       title: s.title, link: s.link, source: s.source, published: Date.parse(s.published),
       reports: s.reports || 1, also: s.also ?? [], signalId: s.id, severity: s.severity,
+    }));
+  } catch {
+    return [];
+  }
+}
+
+// Headlines collected from NewsAPI by newsapi.mjs (empty if that step was skipped).
+async function newsApiHeadlines() {
+  try {
+    const news = JSON.parse(await readFile(NEWS_PATH, "utf8"));
+    if (Date.now() - Date.parse(news.updatedAt) > 12 * 3600_000) return [];
+    return (news.categories ?? []).flatMap((c) => c.articles ?? []).map((a) => ({
+      title: a.title, link: a.url, source: a.source || "NewsAPI", published: Date.parse(a.publishedAt), reports: 1,
     }));
   } catch {
     return [];
@@ -763,7 +786,9 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   if (process.argv[2]) market = { items: JSON.parse(await readFile(process.argv[2], "utf8")), ok: 1 };
   else market = await fetchMarketHeadlines();
   const intel = await osintHeadlines();
-  console.log(`${market.ok}/${SEARCHES.length} market searches ok, ${market.items.length} market headlines, ${intel.length} intelligence signals`);
+  const newsapi = await newsApiHeadlines();
+  market.items.push(...newsapi);
+  console.log(`${market.ok}/${SEARCHES.length} market searches ok, ${market.items.length} market headlines (${newsapi.length} from NewsAPI), ${intel.length} intelligence signals`);
 
   const memory = await loadMemory();
   const { items, signals, matched } = score([...market.items, ...intel], memory);

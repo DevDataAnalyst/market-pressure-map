@@ -349,6 +349,83 @@ details.rest[open] > summary { margin-bottom: 12px; }
 .hm td span { display: block; min-width: 40px; padding: 5px 0; text-align: center; border-radius: 4px; background: var(--sunk); font: 500 11.5px var(--font-data); font-variant-numeric: tabular-nums; }
 .hm td span.z { color: var(--muted); }
 .hm td.today span { box-shadow: inset 0 0 0 1.5px var(--ink-2); }
+
+/* ---------- Market trend: the first thing on the page ---------- */
+.trend { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 22px; display: grid; gap: 20px; min-width: 0; border-top: 6px solid var(--zero); }
+.trend.up { border-top-color: var(--tail); } .trend.down { border-top-color: var(--head); }
+.trend-top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: 24px; align-items: start; }
+@media (max-width: 880px) { .trend-top { grid-template-columns: minmax(0, 1fr); } }
+.verdict-big { display: grid; gap: 10px; align-content: start; min-width: 0; }
+.verdict-line { display: flex; align-items: center; gap: 14px; }
+.verdict-line > div { min-width: 0; }
+@media (max-width: 520px) { .arrow { width: 52px; height: 52px; } .arrow svg { width: 30px; height: 30px; } .trend { padding: 18px 14px; } }
+.arrow { width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; flex: none; background: var(--sunk); color: var(--ink-2); }
+.trend.up .arrow { background: var(--tail-tint); color: var(--tail); }
+.trend.down .arrow { background: var(--head-tint); color: var(--head); }
+.arrow svg { width: 36px; height: 36px; }
+.verdict-word { font: 800 clamp(2rem, 5vw, 3rem)/1 var(--font-display); font-stretch: 80%; text-transform: uppercase; letter-spacing: -.01em; }
+.score-num { font: 500 1.05rem var(--font-data); color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.oneline { font-size: 1.06rem; color: var(--ink); max-width: 60ch; }
+.oneline b { font-weight: 600; }
+.oneline .linkbtn { display: inline; text-align: left; font-size: inherit; font-weight: 500; line-height: inherit; }
+.momentum { display: flex; flex-wrap: wrap; gap: 8px; }
+.mtag { display: inline-flex; align-items: center; gap: 6px; border-radius: 999px; padding: 3px 11px; font-size: 13px; background: var(--sunk); color: var(--ink-2); }
+.mtag b { font: 600 12.5px var(--font-data); color: var(--ink); }
+.stale { border-left: 3px solid var(--risk-elev); background: var(--accent-tint); color: var(--ink); padding: 8px 12px; border-radius: 6px; font-size: 13.5px; }
+.tchart { position: relative; min-width: 0; display: grid; gap: 6px; }
+.tchart svg { width: 100%; height: auto; display: block; overflow: visible; }
+.tchart .cap { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; font-size: 12.5px; color: var(--muted); }
+.ttip { position: absolute; pointer-events: none; background: var(--ink); color: var(--bg); border-radius: 7px; padding: 6px 9px; font-size: 12.5px; white-space: nowrap; transform: translate(-50%, -100%); box-shadow: 0 4px 16px rgb(0 0 0 / .2); }
+.ttip b { font-family: var(--font-data); }
+.tchart details { font-size: 13px; color: var(--ink-2); }
+.tchart details summary { cursor: pointer; color: var(--muted); }
+.tchart table { border-collapse: collapse; margin-top: 6px; font-size: 13px; }
+.tchart td, .tchart th { padding: 2px 10px 2px 0; text-align: left; }
+.tchart td.n { font-family: var(--font-data); text-align: right; }
+.drivers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 720px) { .drivers { grid-template-columns: minmax(0, 1fr); } }
+.drivers h3 { font: 600 12px/1.3 var(--font-data); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); display: flex; align-items: center; gap: 6px; }
+.drivers ol { margin: 8px 0 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.drivers li { display: grid; grid-template-columns: 3.2rem minmax(0, 1fr); gap: 10px; align-items: start; }
+.drivers li .linkbtn { text-align: left; font-weight: 500; color: var(--ink); text-decoration-color: var(--line); font-size: 14px; }
+.drivers .none { color: var(--muted); font-size: 13.5px; }
+.strip { display: grid; gap: 8px; }
+.strip-row { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 10px; align-items: start; }
+@media (max-width: 520px) { .strip-row { grid-template-columns: minmax(0, 1fr); gap: 4px; } }
+.strip-row > .eyebrow { padding-top: 6px; }
+.tchip { display: inline-flex; align-items: center; gap: 5px; border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 3px 10px 3px 7px; font-size: 13px; cursor: pointer; color: var(--ink); }
+.tchip:hover { border-color: var(--accent); }
+.tchip .ar { font-size: 11px; width: 1em; text-align: center; }
+.tchip.pos { background: var(--tail-tint); border-color: transparent; } .tchip.pos .ar { color: var(--tail); }
+.tchip.neg { background: var(--head-tint); border-color: transparent; } .tchip.neg .ar { color: var(--head); }
+.tchip .n { font: 500 12px var(--font-data); color: var(--ink-2); }
+.trend-foot { display: flex; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; font-size: 12.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 12px; }
+
+/* ---------- News pulse (NewsAPI) ---------- */
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+.tab { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 7px 12px; cursor: pointer; display: grid; gap: 4px; text-align: left; min-width: 9.5rem; }
+.tab[aria-selected="true"] { border-color: var(--ink); box-shadow: inset 0 -3px 0 var(--ink); }
+.tab .tl { font-weight: 600; font-size: 14px; }
+.tab .tm { font: 500 12px var(--font-data); color: var(--muted); }
+.tone { display: grid; gap: 6px; }
+.tonebar { display: flex; gap: 2px; height: 12px; }
+.tonebar i { display: block; height: 100%; min-width: 2px; }
+.tonebar i:first-child { border-radius: 4px 0 0 4px; } .tonebar i:last-child { border-radius: 0 4px 4px 0; }
+.tonebar i:only-child { border-radius: 4px; }
+.tonebar .p { background: var(--tail); } .tonebar .z { background: var(--zero); } .tonebar .m { background: var(--head); }
+.tonekey { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13px; color: var(--ink-2); }
+.tonekey span { display: inline-flex; align-items: center; gap: 6px; }
+.tonekey .sw.z { background: var(--zero); }
+.news { list-style: none; margin: 0; padding: 0; display: grid; }
+.news li { display: grid; grid-template-columns: 1.6rem minmax(0, 1fr); gap: 10px; padding: 10px 0; border-top: 1px solid var(--line); }
+.news li:first-child { border-top: 0; }
+.mark { width: 1.6rem; height: 1.6rem; border-radius: 6px; display: grid; place-items: center; font-size: 11px; background: var(--sunk); color: var(--muted); }
+.mark.pos { background: var(--tail-tint); color: var(--tail); } .mark.neg { background: var(--head-tint); color: var(--head); }
+.news a { color: var(--ink); font-weight: 500; text-decoration: none; }
+.news a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.news .meta { font: 400 12.5px/1.45 var(--font-body); text-transform: none; letter-spacing: 0; color: var(--muted); display: flex; flex-wrap: wrap; gap: 2px 10px; margin-top: 3px; }
+.news .meta .rd { color: var(--ink-2); }
+.news .desc { font-size: 13.5px; color: var(--ink-2); margin-top: 2px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 </style>
 </head>
 <body>
@@ -358,7 +435,7 @@ details.rest[open] > summary { margin-bottom: 12px; }
     <div class="mast-title">
       <span class="eyebrow">Indian markets · impact desk</span>
       <h1>Market Pressure Map</h1>
-      <p class="lede">Where the last 24 hours of Indian and global news push Indian market sectors and the rupee, bonds, inflation and foreign flows: tailwind or headwind, how hard, and why.</p>
+      <p class="lede">Which way the news is pushing Indian markets right now, how hard, and why: sectors, the rupee, bonds, inflation and foreign flows.</p>
     </div>
     <div class="stamp">
       <span class="eyebrow">Scan window</span>
@@ -367,8 +444,34 @@ details.rest[open] > summary { margin-bottom: 12px; }
     </div>
   </header>
 
+  <section class="trend" id="trend" aria-labelledby="trendTitle">
+    <div class="trend-top">
+      <div class="verdict-big" id="trendVerdict">
+        <h2 class="eyebrow" id="trendTitle">Where Indian markets are trending</h2>
+        <div class="skel" style="width:60%;height:48px"></div>
+        <div class="skel" style="width:90%"></div>
+      </div>
+      <div class="tchart" id="trendChart"></div>
+    </div>
+    <div class="drivers" id="trendDrivers"></div>
+    <div class="strip" id="trendStrip"></div>
+    <div class="trend-foot" id="trendFoot"></div>
+  </section>
+
+  <section class="panel" id="pulse" aria-labelledby="pulseTitle">
+    <div class="panel-head">
+      <div style="display:grid;gap:4px">
+        <span class="eyebrow" id="pulseMeta">News pulse</span>
+        <h2 id="pulseTitle">Latest financial, political, geopolitical and trade news</h2>
+      </div>
+    </div>
+    <div class="tabs" role="tablist" aria-label="News categories" id="pulseTabs"></div>
+    <div id="pulseBody" role="tabpanel" aria-labelledby="pulseTitle" style="display:grid;gap:14px;min-width:0"><p class="status">Loading the news…</p></div>
+  </section>
+
   <section id="prefs" aria-label="Personalise this page" hidden></section>
   <section id="lens" aria-label="Your reading" hidden></section>
+
 
   <details class="method">
     <summary>How the scores work</summary>
@@ -377,6 +480,8 @@ details.rest[open] > summary { margin-bottom: 12px; }
       <p>Sectors follow the main Indian market sector groups. Market gauges track how news reaches Indian markets: equities, the rupee, government bond yields, inflation, the fiscal and trade balance, foreign investor flows and growth. A positive gauge score is good for Indian markets: a stronger rupee, falling bond yields, easing inflation, foreign inflows. Foreign news is included only when it reaches India, through oil and gas, US rates and the dollar, trade, metal or food prices. Stories are written without company names, so the map shows sector-level pressure only.</p>
       <p>Each day a free job reads the latest market headlines and intelligence signals and matches them to event rules, such as "oil prices rise", "RBI cuts rates", "FPIs sell" or "weak monsoon". Each rule carries a reviewed set of exposures. Headlines on the same event are grouped into one story, and confidence rises with the number of separate reports. When the optional Claude routine runs, Claude writes and scores the stories itself instead.</p>
       <p>The world map places each story and signal by the countries and sea routes its text names; a story that names none counts as India. A region's shading adds up the gauge scores of its stories, weighted by confidence. Signals are counted as events but do not change the shading. "Today's read" and the analysis panel are calculated from the same scores: total pressure is the sum of the seven gauges, conviction is the share of all scores that comes from high-confidence stories, and trends use one reading per day.</p>
+      <p>The trend at the top turns the seven gauges into one number from <span class="num">−100</span> to <span class="num">+100</span>: their total, squashed so that a typical day reads between 20 and 60 either way and only the most lopsided days get near 100. Above <span class="num">+15</span> reads as leaning bullish, above <span class="num">+50</span> bullish, and the same below zero for bearish; in between is sideways. The line shows one reading per day.</p>
+      <p>The news pulse lists the latest headlines from NewsAPI.org in four groups: financial, political, geopolitics and trade deals. Each headline is read with the same event rules: ▲ when it points to good news for Indian markets (its gauge scores add up above zero), ▼ when bad, and • when no rule fits, which is common for political news. These headlines also feed the daily scan.</p>
       <p>Scores are a structured judgement about direction and size over each story's horizon. They are not price targets or investment advice.</p>
     </div>
   </details>
@@ -573,7 +678,7 @@ const CONF = { high: 1, medium: 0.7, low: 0.4 };
 const IND = Object.fromEntries(INDUSTRIES.map(x => [x.id, x]));
 const ECO = Object.fromEntries(ECONOMIES.map(x => [x.id, x]));
 
-const state = { scan: null, history: [], scanStatus: "loading", osint: null, osintStatus: "loading", sig: { cat: null, risk: "all", region: "all", shown: 12, mine: true }, filter: null, theme: null, tables: { ind: false, eco: false }, mxAll: false, world: null, worldStatus: "loading", memory: [], place: null, placeShown: 5 };
+const state = { scan: null, history: [], scanStatus: "loading", osint: null, osintStatus: "loading", sig: { cat: null, risk: "all", region: "all", shown: 12, mine: true }, filter: null, theme: null, tables: { ind: false, eco: false }, mxAll: false, world: null, worldStatus: "loading", memory: [], place: null, placeShown: 5, news: null, newsStatus: "loading", pulseTab: null, pulseShown: 8 };
 
 const $ = id => document.getElementById(id);
 function el(tag, attrs, ...kids) {
@@ -1072,6 +1177,8 @@ function renderAll() {
   const items = activeItems();
   const ind = totals(items, "industries", INDUSTRIES), eco = totals(items, "economies", ECONOMIES);
   renderHeader();
+  renderTrend(ind, eco);
+  renderPulse();
   if (state.scanStatus === "ready") {
     renderVerdicts(ind, eco); renderGauge("ind", ind, IND); renderGauge("eco", eco, ECO);
   }
@@ -1892,6 +1999,247 @@ fetch("api/ask", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(j
 }).catch(() => {});
 
 /* ---------- boot: load the latest scan, re-check every 5 minutes ---------- */
+/* ---------- market trend: one reading at the top of the page ---------- */
+// The seven gauge totals squashed into −100…+100. Scale 18: a typical day (total ±7–13) reads
+// ±35–60, and only the most lopsided days approach ±100.
+const TREND_SCALE = 18;
+const trendScore = total => Math.round(100 * Math.tanh(total / TREND_SCALE));
+const ecoTotal = e => ECONOMIES.reduce((s, x) => s + (Number(e[x.id]) || 0), 0);
+const trendSide = v => v >= 15 ? 1 : v <= -15 ? -1 : 0;
+function trendWord(v) {
+  if (v >= 50) return "Bullish";
+  if (v >= 15) return "Leaning bullish";
+  if (v > -15) return "Sideways";
+  if (v > -50) return "Leaning bearish";
+  return "Bearish";
+}
+const ARROWS = { up: "M18 30V7M8 16l10-10 10 10", down: "M18 6v23M8 20l10 10 10-10", flat: "M6 18h23M20 9l9 9-9 9" };
+function arrowSvg(dir) {
+  const svg = svgEl("svg", { viewBox: "0 0 36 36", "aria-hidden": "true" });
+  svg.append(svgEl("path", { d: ARROWS[dir], fill: "none", stroke: "currentColor", "stroke-width": 3.2, "stroke-linecap": "round", "stroke-linejoin": "round" }));
+  return svg;
+}
+// One reading per day: earlier days from the history, today from the scan on screen.
+function trendSeries(todayScore) {
+  const today = state.scan ? state.scan.scannedAt.slice(0, 10) : "";
+  const pts = dayPoints().filter(p => p.day !== today).map(p => ({ day: p.day, v: trendScore(ecoTotal(p.eco)) }));
+  if (today) pts.push({ day: today, v: todayScore });
+  return pts.slice(-14);
+}
+function trendChart(box, pts) {
+  box.replaceChildren();
+  if (pts.length < 2) { box.append(el("p", { class: "status", text: "The trend line appears after two days of readings." })); return; }
+  const W = Math.max(280, Math.round(box.getBoundingClientRect().width) || 560), H = 200;
+  const padL = 34, padR = 46, padT = 12, padB = 26;
+  const x = i => padL + i * (W - padL - padR) / (pts.length - 1);
+  const y = v => padT + (100 - v) / 200 * (H - padT - padB);
+  const last = pts[pts.length - 1];
+  const svg = svgEl("svg", { width: W, height: H, viewBox: `0 0 ${W} ${H}`, role: "img",
+    "aria-label": `Trend score for the last ${pts.length} days: ${signed(pts[0].v, 0)} on ${fmtDate(pts[0].day)}, ${signed(last.v, 0)} now (${trendWord(last.v).toLowerCase()})` });
+  const defs = svgEl("defs");
+  const clip = (id, y0, y1) => { const c = svgEl("clipPath", { id }); c.append(svgEl("rect", { x: 0, y: y0, width: W, height: Math.max(0, y1 - y0) })); return c; };
+  defs.append(clip("tcUp", 0, y(0)), clip("tcDown", y(0), H));
+  svg.append(defs);
+  // Recessive grid: ±50 and the zero line, plus plain-language ends of the scale.
+  for (const v of [50, -50]) {
+    svg.append(svgEl("line", { x1: padL, x2: W - padR, y1: y(v), y2: y(v), stroke: "var(--line)", "stroke-width": 1, "stroke-dasharray": "3 4" }));
+  }
+  svg.append(svgEl("line", { x1: padL, x2: W - padR, y1: y(0), y2: y(0), stroke: "var(--zero)", "stroke-width": 1.5 }));
+  const label = (txt, xx, yy, anchor, extra = {}) => { const t = svgEl("text", { x: xx, y: yy, "text-anchor": anchor, "font-size": 11.5, fill: "var(--muted)", "font-family": "var(--font-data)", ...extra }); t.textContent = txt; svg.append(t); return t; };
+  label("+50", padL - 6, y(50) + 4, "end"); label("0", padL - 6, y(0) + 4, "end"); label("−50", padL - 6, y(-50) + 4, "end");
+  label("▲ bullish", padL + 4, padT + 10, "start"); label("▼ bearish", padL + 4, H - padB - 4, "start");
+  // Area to the zero line, blue above and red below, then the line itself.
+  const line = pts.map((p, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(p.v).toFixed(1)}`).join("");
+  const area = `${line}L${x(pts.length - 1).toFixed(1)},${y(0)}L${x(0).toFixed(1)},${y(0)}Z`;
+  svg.append(svgEl("path", { d: area, fill: "var(--tail-tint)", "clip-path": "url(#tcUp)" }));
+  svg.append(svgEl("path", { d: area, fill: "var(--head-tint)", "clip-path": "url(#tcDown)" }));
+  svg.append(svgEl("path", { d: line, fill: "none", stroke: "var(--ink-2)", "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" }));
+  const color = v => trendSide(v) > 0 ? "var(--tail)" : trendSide(v) < 0 ? "var(--head)" : "var(--muted)";
+  svg.append(svgEl("circle", { cx: x(pts.length - 1), cy: y(last.v), r: 5.5, fill: color(last.v), stroke: "var(--surface)", "stroke-width": 2 }));
+  label(signed(last.v, 0), x(pts.length - 1) + 9, y(last.v) + 4, "start", { fill: "var(--ink)", "font-size": 13, "font-weight": 600 });
+  // Dates: first, middle and today.
+  const mid = Math.floor((pts.length - 1) / 2);
+  label(fmtDate(pts[0].day), x(0), H - 6, "start");
+  if (pts.length > 4) label(fmtDate(pts[mid].day), x(mid), H - 6, "middle");
+  label("Latest", x(pts.length - 1), H - 6, "end");
+  // Hover: crosshair and tooltip for the nearest day.
+  const cross = svgEl("line", { y1: padT, y2: H - padB, stroke: "var(--muted)", "stroke-width": 1, visibility: "hidden" });
+  const dot = svgEl("circle", { r: 4.5, stroke: "var(--surface)", "stroke-width": 2, visibility: "hidden" });
+  const hit = svgEl("rect", { x: padL - 10, y: 0, width: W - padL - padR + 20, height: H, fill: "transparent", style: "cursor:crosshair" });
+  svg.append(cross, dot, hit);
+  const tt = el("div", { class: "ttip", hidden: true });
+  const hide = () => { cross.setAttribute("visibility", "hidden"); dot.setAttribute("visibility", "hidden"); tt.hidden = true; };
+  hit.addEventListener("pointermove", e => {
+    const r = svg.getBoundingClientRect(), px = (e.clientX - r.left) * W / r.width;
+    const i = Math.max(0, Math.min(pts.length - 1, Math.round((px - padL) / ((W - padL - padR) / (pts.length - 1)))));
+    const p = pts[i], cx = x(i), cy = y(p.v);
+    cross.setAttribute("x1", cx); cross.setAttribute("x2", cx); cross.setAttribute("visibility", "visible");
+    dot.setAttribute("cx", cx); dot.setAttribute("cy", cy); dot.setAttribute("fill", color(p.v)); dot.setAttribute("visibility", "visible");
+    tt.replaceChildren(`${fmtDate(p.day)} · `, el("b", { text: signed(p.v, 0) }), ` · ${trendWord(p.v)}`);
+    tt.style.left = Math.min(Math.max(cx * r.width / W, 70), r.width - 70) + "px"; tt.style.top = (cy * r.height / H - 10) + "px"; tt.hidden = false;
+  });
+  hit.addEventListener("pointerleave", hide);
+  const table = el("details", null, el("summary", { text: "Show the daily readings as a table" }),
+    el("table", null, el("thead", null, el("tr", null, el("th", { text: "Day" }), el("th", { text: "Score" }), el("th", { text: "Reading" }))),
+      el("tbody", null, ...[...pts].reverse().map(p => el("tr", null, el("td", { text: fmtDate(p.day) }), el("td", { class: "n", text: signed(p.v, 0) }), el("td", { text: trendWord(p.v) }))))));
+  box.append(el("div", { class: "cap" }, el("span", { class: "eyebrow", text: `Trend score, last ${pts.length} days` }), el("span", { text: "−100 strongly bearish · +100 strongly bullish" })), svg, tt, table);
+}
+let trendPts = [];
+function renderTrend(ind, eco) {
+  const sec = $("trend"), V = $("trendVerdict");
+  const title = () => el("h2", { class: "eyebrow", id: "trendTitle", text: "Where Indian markets are trending" });
+  const items = activeItems();
+  if (state.scanStatus !== "ready" || !items.length) {
+    if (state.scanStatus !== "loading") {
+      V.replaceChildren(title(), el("p", { class: "status", text: "The trend appears once a scan is loaded." }));
+      for (const k of ["trendChart", "trendDrivers", "trendStrip", "trendFoot"]) $(k).replaceChildren();
+    }
+    return;
+  }
+  const total = eco.reduce((s, r) => s + r.net, 0);
+  const score = trendScore(total), word_ = trendWord(score);
+  const dir = trendSide(score) > 0 ? "up" : trendSide(score) < 0 ? "down" : "flat";
+  sec.className = "trend" + (dir === "flat" ? "" : " " + dir);
+  trendPts = trendSeries(score);
+  const prev = trendPts.length > 1 ? trendPts[trendPts.length - 2] : null;
+  const week = trendPts.slice(-8, -1);
+  const avg7 = week.length >= 3 ? week.reduce((s, p) => s + p.v, 0) / week.length : null;
+  let run = 0;
+  for (const p of [...trendPts].reverse()) { if (trendSide(p.v) === trendSide(score)) run++; else break; }
+
+  // What moves the reading: each story's summed gauge scores, weighted by confidence.
+  const contrib = items.map(it => ({ it, v: Math.round(weight(it) * it.economies.reduce((s, x) => s + x.score, 0) * 10) / 10 }));
+  const ups = contrib.filter(c => c.v > 0).sort((a, b) => b.v - a.v), downs = contrib.filter(c => c.v < 0).sort((a, b) => a.v - b.v);
+  const upSum = ups.reduce((s, c) => s + c.v, 0), downSum = downs.reduce((s, c) => s + c.v, 0);
+  const byNet = [...ind].sort((a, b) => b.net - a.net), best = byNet[0], worst = byNet[byNet.length - 1];
+  const lead = dir === "down" ? downs[0] : ups[0] || downs[0];
+  const balance = dir === "up" ? "Good news outweighs bad" : dir === "down" ? "Bad news outweighs good" : "Good and bad news roughly cancel out";
+  const one = el("p", { class: "oneline" }, el("b", { text: balance + ": " }),
+    `${plural(ups.length, "story", "stories")} push Indian markets up (${signed(upSum)}) against ${downs.length} pushing down (${signed(downSum)}).`,
+    lead ? [` The ${lead.v > 0 ? "biggest lift" : "biggest drag"}: `, el("button", { class: "linkbtn", type: "button", text: lead.it.headline, onclick: () => jumpToStory(lead.it) }), "."] : null,
+    best && best.net >= 1 ? ` ${IND[best.id].label} has the strongest tailwind` : "",
+    worst && worst.net <= -1 ? `${best && best.net >= 1 ? "; " : " "}${IND[worst.id].label} the strongest headwind.` : best && best.net >= 1 ? "." : "");
+
+  const tags = [];
+  if (prev) {
+    const d = score - prev.v;
+    tags.push(el("span", { class: "mtag" }, Math.abs(d) < 5 ? "About the same as" : d > 0 ? "Improving since" : "Weakening since", ` ${fmtDate(prev.day)} `, el("b", { text: signed(d, 0) })));
+  }
+  if (avg7 !== null) {
+    const d = Math.round(score - avg7);
+    tags.push(el("span", { class: "mtag" }, Math.abs(d) < 5 ? "In line with its" : d > 0 ? "Above its" : "Below its", ` ${week.length}-day average of `, el("b", { text: signed(Math.round(avg7), 0) })));
+  }
+  if (run >= 2) tags.push(el("span", { class: "mtag" }, `${dir === "flat" ? "Sideways" : dir === "up" ? "Bullish side" : "Bearish side"} for `, el("b", { text: String(run) }), " days running"));
+
+  const ageH = (Date.now() - Date.parse(state.scan.scannedAt)) / 36e5;
+  const stale = ageH > 36 ? el("p", { class: "stale" }, `This reading is from ${fmtDate(state.scan.scannedAt)}, ${Math.round(ageH / 24)} days ago. It updates when the daily refresh runs, so treat it as a snapshot rather than today's market.`) : null;
+
+  V.replaceChildren(title(),
+    el("div", { class: "verdict-line" }, el("span", { class: "arrow" }, arrowSvg(dir)),
+      el("div", { style: "display:grid;gap:4px" }, el("span", { class: "verdict-word", text: word_ }),
+        el("span", { class: "score-num", text: `Trend score ${signed(score, 0)} of ±100` }))),
+    ...[one, tags.length ? el("div", { class: "momentum" }, ...tags) : null, stale].filter(Boolean));
+
+  trendChart($("trendChart"), trendPts);
+
+  const drv = (list, up) => el("div", null,
+    el("h3", null, el("span", { "aria-hidden": "true", style: `color:var(--${up ? "tail" : "head"})`, text: up ? "▲" : "▼" }), up ? "Pushing markets up" : "Pushing markets down"),
+    list.length ? el("ol", null, ...list.slice(0, 3).map(c => el("li", null,
+      el("span", { class: "pill " + (c.v > 0 ? "pos" : "neg"), text: signed(c.v) }),
+      el("button", { class: "linkbtn", type: "button", text: c.it.headline, title: c.it.rationale, onclick: () => jumpToStory(c.it) }))))
+      : el("p", { class: "none", text: up ? "Nothing is lifting the gauges today." : "Nothing is weighing on the gauges today." }));
+  $("trendDrivers").replaceChildren(drv(ups, true), drv(downs, false));
+
+  const chip = (kind, r) => {
+    const def = KIND[kind].defs[r.id], s = r.net >= 1 ? "pos" : r.net <= -1 ? "neg" : "";
+    return el("button", { class: "tchip " + s, type: "button", "aria-haspopup": "dialog", "aria-label": `${def.label}: ${word(r.net).toLowerCase()}, ${signed(r.net)}`, onclick: () => openDrill(kind, r.id) },
+      el("span", { class: "ar", "aria-hidden": "true", text: s === "pos" ? "▲" : s === "neg" ? "▼" : "•" }), def.short || def.label, el("span", { class: "n", text: signed(r.net) }));
+  };
+  $("trendStrip").replaceChildren(
+    el("div", { class: "strip-row" }, el("span", { class: "eyebrow", text: "Sectors" }), el("div", { class: "chips" }, ...byNet.map(r => chip("ind", r)))),
+    el("div", { class: "strip-row" }, el("span", { class: "eyebrow", text: "Market gauges" }), el("div", { class: "chips" }, ...[...eco].sort((a, b) => b.net - a.net).map(r => chip("eco", r)))));
+
+  const nw = state.news ? state.news.categories.flatMap(c => c.articles) : [];
+  const nUp = nw.filter(a => a.tilt > 0).length, nDown = nw.filter(a => a.tilt < 0).length;
+  $("trendFoot").replaceChildren(
+    el("span", { text: `Based on ${plural(items.length, "story", "stories")} ${/rule/i.test(state.scan.model) ? "scored by keyword rules" : /claude/i.test(state.scan.model) ? "scored by Claude" : "scored"} · updated ${ago(state.scan.scannedAt)}` + (nw.length ? ` · headline tone: ${nUp} ▲ good, ${nDown} ▼ bad of ${nw.length} recent headlines` : "") }),
+    el("button", { class: "linkbtn", type: "button", text: "How the trend score works", onclick: () => { const d = document.querySelector("details.method"); d.open = true; d.scrollIntoView({ behavior: reduceMotion() ? "auto" : "smooth", block: "start" }); } }));
+}
+let resizeT = null;
+window.addEventListener("resize", () => { clearTimeout(resizeT); resizeT = setTimeout(() => { if (trendPts.length) trendChart($("trendChart"), trendPts); }, 150); });
+
+/* ---------- news pulse: NewsAPI headlines by category ---------- */
+function cleanNews(d) {
+  const str = (v, n) => typeof v === "string" ? v.slice(0, n) : "";
+  const cats = (Array.isArray(d && d.categories) ? d.categories : []).filter(c => c && typeof c.id === "string" && typeof c.label === "string").map(c => ({
+    id: c.id.slice(0, 30), label: c.label.slice(0, 40),
+    articles: (Array.isArray(c.articles) ? c.articles : []).filter(a => a && typeof a.title === "string" && /^https:\/\//.test(a.url || "")).map(a => ({
+      title: str(a.title, 240), url: a.url, source: str(a.source, 60), description: str(a.description, 260), publishedAt: str(a.publishedAt, 30),
+      tilt: Number.isFinite(a.tilt) ? a.tilt : 0, read: str(a.read, 120),
+      sectors: (Array.isArray(a.sectors) ? a.sectors : []).filter(s => s && IND[s.id] && Number.isFinite(s.score)).slice(0, 3)
+    }))
+  }));
+  return { updatedAt: str(d && d.updatedAt, 30), source: str(d && d.source, 40) || "NewsAPI", windowDays: Number(d && d.windowDays) || 3, categories: cats };
+}
+let lastNewsAt = null;
+async function loadNews() {
+  try {
+    const res = await fetch("data/news.json", { cache: "no-store" });
+    if (!res.ok) throw new Error("news " + res.status);
+    const d = await res.json();
+    if (d.updatedAt === lastNewsAt) return false;
+    lastNewsAt = d.updatedAt;
+    state.news = cleanNews(d); state.newsStatus = "ready";
+    if (!state.news.categories.some(c => c.id === state.pulseTab)) state.pulseTab = (state.news.categories.find(c => c.articles.length) || state.news.categories[0] || {}).id || null;
+  } catch {
+    if (!state.news) { const was = state.newsStatus; state.newsStatus = "none"; return was !== "none"; }
+  }
+  return true;
+}
+function renderPulse() {
+  const tabs = $("pulseTabs"), body = $("pulseBody");
+  if (state.newsStatus !== "ready" || !state.news.categories.length) {
+    tabs.replaceChildren();
+    if (state.newsStatus !== "loading") body.replaceChildren(el("p", { class: "status", text: "Headlines from NewsAPI appear here after the next news refresh." }));
+    return;
+  }
+  const N = state.news;
+  $("pulseMeta").textContent = `News pulse · ${N.source} · last ${N.windowDays} days · updated ${ago(N.updatedAt)}`;
+  const select = id => { state.pulseTab = id; state.pulseShown = 8; renderPulse(); const t = document.getElementById("ptab-" + id); if (t) t.focus(); };
+  tabs.replaceChildren(...N.categories.map((c, i) => {
+    const up = c.articles.filter(a => a.tilt > 0).length, down = c.articles.filter(a => a.tilt < 0).length, on = c.id === state.pulseTab;
+    return el("button", { class: "tab", type: "button", role: "tab", id: "ptab-" + c.id, "aria-selected": on ? "true" : "false", "aria-controls": "pulseBody", tabindex: on ? "0" : "-1",
+      onclick: () => select(c.id),
+      onkeydown: e => { const k = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!k) return; e.preventDefault(); select(N.categories[(i + k + N.categories.length) % N.categories.length].id); } },
+      el("span", { class: "tl", text: c.label }), el("span", { class: "tm", text: `${c.articles.length} · ${up} ▲ ${down} ▼` }));
+  }));
+  const cat = N.categories.find(c => c.id === state.pulseTab) || N.categories[0];
+  body.setAttribute("aria-labelledby", "ptab-" + cat.id);
+  if (!cat.articles.length) { body.replaceChildren(el("p", { class: "status", text: `No ${cat.label.toLowerCase()} headlines in the last ${N.windowDays} days.` })); return; }
+  const up = cat.articles.filter(a => a.tilt > 0).length, down = cat.articles.filter(a => a.tilt < 0).length, flat = cat.articles.length - up - down;
+  const seg = (cls, n) => n ? el("i", { class: cls, style: `flex:${n}` }) : null;
+  const lean = up > down * 1.5 ? "leans good for Indian markets" : down > up * 1.5 ? "leans bad for Indian markets" : up + down ? "is mixed for Indian markets" : "has no clear market reading";
+  const tone = el("div", { class: "tone" },
+    el("p", { class: "status", style: "color:var(--ink-2)" }, el("b", { text: cat.label + " news " + lean + ". " }), `Of ${cat.articles.length} headlines, ${up} read good, ${down} bad and ${flat} ${flat === 1 ? "has" : "have"} no clear market reading.`),
+    el("div", { class: "tonebar", role: "img", "aria-label": `${up} good, ${flat} neutral, ${down} bad` }, seg("p", up), seg("z", flat), seg("m", down)),
+    el("div", { class: "tonekey", "aria-hidden": "true" },
+      el("span", null, el("i", { class: "sw t" }), `${up} good`), el("span", null, el("i", { class: "sw z" }), `${flat} neutral`), el("span", null, el("i", { class: "sw h" }), `${down} bad`)));
+  const shown = state.pulseShown || 8;
+  const list = el("ul", { class: "news" }, ...cat.articles.slice(0, shown).map(a => {
+    const s = a.tilt > 0 ? "pos" : a.tilt < 0 ? "neg" : "";
+    const sect = a.sectors.map(x => `${IND[x.id].short || IND[x.id].label} ${x.score > 0 ? "▲" : "▼"}`).join(", ");
+    return el("li", null,
+      el("span", { class: "mark " + s, role: "img", "aria-label": s === "pos" ? "Reads good for Indian markets" : s === "neg" ? "Reads bad for Indian markets" : "No clear market reading", text: s === "pos" ? "▲" : s === "neg" ? "▼" : "•" }),
+      el("div", { style: "min-width:0" },
+        el("a", { href: a.url, target: "_blank", rel: "noopener noreferrer", text: a.title }),
+        a.description ? el("p", { class: "desc", text: a.description }) : null,
+        el("div", { class: "meta" }, el("span", { text: a.source }), el("span", { text: ago(a.publishedAt) }),
+          a.read ? el("span", { class: "rd", text: "Reads as " + a.read + (sect ? ` · ${sect}` : "") }) : null)));
+  }));
+  const more = cat.articles.length > shown ? el("div", null, el("button", { class: "btn ghost", type: "button", text: `Show ${Math.min(8, cat.articles.length - shown)} more`, onclick: () => { state.pulseShown = shown + 8; renderPulse(); } })) : null;
+  body.replaceChildren(...[tone, list, more].filter(Boolean));
+}
+
 let lastAt = null, lastOsintAt = null, firstLoad = true;
 async function loadOsint() {
   try {
@@ -1938,6 +2286,7 @@ async function loadExtras() {
 async function load() {
   const osintChanged = loadOsint();
   const extrasChanged = loadExtras();
+  const newsChanged = loadNews();
   let scanChanged = true;
   try {
     const [scanRes, histRes] = await Promise.all([fetch("data/scan.json", { cache: "no-store" }), fetch("data/history.json", { cache: "no-store" })]);
@@ -1955,8 +2304,8 @@ async function load() {
   } catch {
     if (state.scanStatus !== "ready") state.scanStatus = "error";
   }
-  const [o, x] = await Promise.all([osintChanged, extrasChanged]);
-  if (scanChanged || o || x) renderAll(); else renderHeader();
+  const [o, x, n] = await Promise.all([osintChanged, extrasChanged, newsChanged]);
+  if (scanChanged || o || x || n) renderAll(); else renderHeader();
   if (firstLoad) { firstLoad = false; openFromHash(); }
 }
 window.addEventListener("hashchange", openFromHash);
