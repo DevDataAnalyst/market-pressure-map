@@ -76,6 +76,12 @@ jobs:
         if: steps.due.outputs.run == 'true'
         run: node scripts/osint.mjs
 
+      # El Niño tracker: NOAA ENSO indices and outlook, IMF crop prices (via FRED) and IMF PortWatch
+      # Panama Canal transits. No key; a source that fails keeps its previous data.
+      - name: Fetch El Niño and trade indicators
+        if: ${{ !cancelled() && steps.due.outputs.run == 'true' }}
+        run: node scripts/enso.mjs
+
       # Latest financial, political, geopolitical and trade-deal headlines from NewsAPI.org for the
       # front page's news pulse; the keyword scan below scores them too. Needs the NEWSAPI_KEY
       # repository secret and skips itself without one.

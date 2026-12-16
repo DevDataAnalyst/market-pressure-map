@@ -23,6 +23,16 @@ Where the last 24 hours of news push Indian markets: tailwind or headwind, how h
 
 Everything here is calculated in the browser from `scan.json`, `history.json`, `memory.json` and `osint.json`; the daily job and the data format are unchanged.
 
+## El Niño and global trade tracker
+
+A panel on the front page (`/#enso`) tracks El Niño and La Niña and the trade channels they move. `scripts/enso.mjs` runs in the daily job, needs no key and writes `public/data/enso.json`; a source that fails keeps its previous data.
+
+- **Where the Pacific stands:** NOAA Climate Prediction Center's Relative Oceanic Niño Index (RONI, NOAA's official ENSO index since 2025; the classic ONI is the fallback), weekly Niño 3.4 readings, and the alert status and synopsis from NOAA's monthly ENSO diagnostic discussion. Phase and episodes follow NOAA's rule (five or more overlapping seasons at or beyond ±0.5 °C); strength is weak, moderate, strong (1.5+) or very strong (2.0+).
+- **How it reaches Indian markets:** six channels (monsoon and harvests, food export curbs, edible oil imports, RBI caution, power demand, drought-hit trade routes), each with sector and gauge scores on the stories' −3 to +3 scale for a strong El Niño. They are scaled by today's strength, reversed and damped for La Niña, and zero when neutral. These are a reviewed rule of thumb, labelled illustrative on the page, and are not added to the daily scores.
+- **Crop prices:** IMF Primary Commodity Prices from FRED (rice, sugar, palm oil, wheat, robusta coffee, cocoa): latest, 12-month change, change since the current El Niño began, and the median change across completed El Niño episodes since 1990.
+- **Panama Canal:** daily transits from IMF PortWatch, against a year earlier and the three-year median, with El Niño months shaded.
+- **In today's news:** stories, signals and headlines from the existing feeds that mention El Niño, the monsoon, drought or the Panama Canal.
+
 ## How it works
 
 The site refreshes once a day for free. There's no API key, no AI credit and nothing to switch on:
