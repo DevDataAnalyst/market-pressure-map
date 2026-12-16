@@ -28,6 +28,8 @@
   --risk-high: #d9622b;
   --risk-elev: #d99a0b;
   --risk-watch: #8a97a5;
+  --warm: #b8480e;
+  --warm-tint: #fbe9dc;
   --font-display: "Archivo", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
   --font-body: "IBM Plex Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
   --font-data: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
@@ -37,13 +39,13 @@
   :root:not([data-theme="light"]) {
     --bg: #0e1419; --surface: #151d25; --sunk: #1c2630; --ink: #e5eaef; --ink-2: #c1cad3; --muted: #93a1ae;
     --line: #2a3644; --accent: #e3a740; --accent-tint: #33270f; --tail: #4d93ea; --tail-tint: #142a44;
-    --head: #e86a69; --head-tint: #3d1d1e; --zero: #3b4755; --risk-high: #ec835a; --risk-elev: #fab219; --risk-watch: #6b7a89; color-scheme: dark;
+    --head: #e86a69; --head-tint: #3d1d1e; --zero: #3b4755; --risk-high: #ec835a; --risk-elev: #fab219; --risk-watch: #6b7a89; --warm: #f08a4b; --warm-tint: #3a2214; color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --bg: #0e1419; --surface: #151d25; --sunk: #1c2630; --ink: #e5eaef; --ink-2: #c1cad3; --muted: #93a1ae;
   --line: #2a3644; --accent: #e3a740; --accent-tint: #33270f; --tail: #4d93ea; --tail-tint: #142a44;
-  --head: #e86a69; --head-tint: #3d1d1e; --zero: #3b4755; --risk-high: #ec835a; --risk-elev: #fab219; --risk-watch: #6b7a89; color-scheme: dark;
+  --head: #e86a69; --head-tint: #3d1d1e; --zero: #3b4755; --risk-high: #ec835a; --risk-elev: #fab219; --risk-watch: #6b7a89; --warm: #f08a4b; --warm-tint: #3a2214; color-scheme: dark;
 }
 
 * { box-sizing: border-box; }
@@ -401,6 +403,32 @@ details.rest[open] > summary { margin-bottom: 12px; }
 .tchip .n { font: 500 12px var(--font-data); color: var(--ink-2); }
 .trend-foot { display: flex; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; font-size: 12.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 12px; }
 
+/* ---------- El Niño and global trade ---------- */
+.sw.warm { background: var(--warm); } .sw.cool { background: var(--tail); }
+.enso-top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: 24px; align-items: start; }
+@media (max-width: 880px) { .enso-top { grid-template-columns: minmax(0, 1fr); } }
+.enso-state { display: grid; gap: 10px; align-content: start; min-width: 0; }
+.enso-word { font: 800 clamp(1.8rem, 4.4vw, 2.6rem)/1 var(--font-display); font-stretch: 80%; text-transform: uppercase; letter-spacing: -.01em; }
+.enso-word.warm { color: var(--warm); } .enso-word.cool { color: var(--tail); }
+.enso-cpc { border-left: 3px solid var(--warm); background: var(--sunk); border-radius: 6px; padding: 8px 12px; font-size: 13.5px; color: var(--ink-2); display: grid; gap: 4px; }
+.enso-cpc.cool { border-left-color: var(--tail); } .enso-cpc.flat { border-left-color: var(--zero); }
+.enso-cpc a { color: var(--accent); font-weight: 600; }
+.enso h3 { font: 600 12px/1.3 var(--font-data); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+.enso-sec { display: grid; gap: 10px; min-width: 0; }
+.channels { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 10px; }
+.channel { border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; display: grid; gap: 8px; align-content: start; }
+.channel b { font-weight: 600; }
+.channel p { font-size: 13.5px; color: var(--ink-2); }
+.channel .chip b { font-weight: 500; }
+.enso-net { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; font-size: 14px; }
+.enso table td .sub { display: block; font-size: 12px; color: var(--muted); }
+.enso td.up { color: var(--head); } .enso td.down { color: var(--tail); }
+.enso .spk { width: 120px; height: 30px; display: block; }
+.enso-foot { display: grid; gap: 6px; font-size: 12.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 12px; }
+.enso-foot a { color: var(--ink-2); }
+.enso-srcs { display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.illus { display: inline-block; border: 1px dashed var(--muted); border-radius: 999px; padding: 0 8px; font: 500 11px/1.6 var(--font-data); letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+
 /* ---------- News pulse (NewsAPI) ---------- */
 .tabs { display: flex; flex-wrap: wrap; gap: 6px; }
 .tab { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 7px 12px; cursor: pointer; display: grid; gap: 4px; text-align: left; min-width: 9.5rem; }
@@ -482,6 +510,7 @@ details.rest[open] > summary { margin-bottom: 12px; }
       <p>The world map places each story and signal by the countries and sea routes its text names; a story that names none counts as India. A region's shading adds up the gauge scores of its stories, weighted by confidence. Signals are counted as events but do not change the shading. "Today's read" and the analysis panel are calculated from the same scores: total pressure is the sum of the seven gauges, conviction is the share of all scores that comes from high-confidence stories, and trends use one reading per day.</p>
       <p>The trend at the top turns the seven gauges into one number from <span class="num">−100</span> to <span class="num">+100</span>: their total, squashed so that a typical day reads between 20 and 60 either way and only the most lopsided days get near 100. Above <span class="num">+15</span> reads as leaning bullish, above <span class="num">+50</span> bullish, and the same below zero for bearish; in between is sideways. The line shows one reading per day.</p>
       <p>The news pulse lists the latest headlines from NewsAPI.org in four groups: financial, political, geopolitics and trade deals. Each headline is read with the same event rules: ▲ when it points to good news for Indian markets (its gauge scores add up above zero), ▼ when bad, and • when no rule fits, which is common for political news. These headlines also feed the daily scan.</p>
+      <p>The El Niño tracker reads NOAA's Relative Oceanic Niño Index (three-month sea surface temperature anomalies in the central Pacific), weekly Niño 3.4 readings and NOAA's monthly ENSO outlook, plus IMF world prices for crops El Niño has hit and IMF PortWatch counts of ships through the Panama Canal. Its market channels are a reviewed rule of thumb on the same −3 to +3 scale, scaled by El Niño's strength and reversed for La Niña; they are illustrative and are not added to the daily scores.</p>
       <p>Scores are a structured judgement about direction and size over each story's horizon. They are not price targets or investment advice.</p>
     </div>
   </details>
@@ -517,6 +546,17 @@ details.rest[open] > summary { margin-bottom: 12px; }
     <p class="status" style="max-width:95ch">Select a region or a numbered pin to see its events. Shading is the net pressure on Indian markets from today's stories tied to that region. The four pins are shipping chokepoints; the number counts their stories and signals, and the colour is the highest risk among them.</p>
     <div id="mapBox"><p class="status">Loading the map…</p></div>
     <div class="regionpanel" id="regionPanel" tabindex="-1"></div>
+  </section>
+
+  <section class="panel enso" id="enso" aria-labelledby="ensoTitle">
+    <div class="panel-head">
+      <div style="display:grid;gap:4px">
+        <span class="eyebrow" id="ensoMeta">Climate × trade tracker</span>
+        <h2 id="ensoTitle">El Niño and global trade</h2>
+      </div>
+      <div class="legend"><span><i class="sw warm"></i>El Niño (warm)</span><span><i class="sw cool"></i>La Niña (cool)</span></div>
+    </div>
+    <div id="ensoBody" style="display:grid;gap:22px;min-width:0"><p class="status">Loading El Niño data…</p></div>
   </section>
 
   <section class="gauges">
@@ -678,7 +718,7 @@ const CONF = { high: 1, medium: 0.7, low: 0.4 };
 const IND = Object.fromEntries(INDUSTRIES.map(x => [x.id, x]));
 const ECO = Object.fromEntries(ECONOMIES.map(x => [x.id, x]));
 
-const state = { scan: null, history: [], scanStatus: "loading", osint: null, osintStatus: "loading", sig: { cat: null, risk: "all", region: "all", shown: 12, mine: true }, filter: null, theme: null, tables: { ind: false, eco: false }, mxAll: false, world: null, worldStatus: "loading", memory: [], place: null, placeShown: 5, news: null, newsStatus: "loading", pulseTab: null, pulseShown: 8 };
+const state = { scan: null, history: [], scanStatus: "loading", osint: null, osintStatus: "loading", sig: { cat: null, risk: "all", region: "all", shown: 12, mine: true }, filter: null, theme: null, tables: { ind: false, eco: false }, mxAll: false, world: null, worldStatus: "loading", memory: [], place: null, placeShown: 5, news: null, newsStatus: "loading", pulseTab: null, pulseShown: 8, enso: null, ensoStatus: "loading" };
 
 const $ = id => document.getElementById(id);
 function el(tag, attrs, ...kids) {
@@ -1185,6 +1225,7 @@ function renderAll() {
   renderLens(ind, eco);
   renderBrief(ind, eco);
   renderMap();
+  renderEnso();
   renderAnalysis(ind, eco);
   if (state.scanStatus !== "ready") {
     const note = state.scanStatus === "loading" ? "Loading scores…" : "Scores appear once a scan is loaded.";
@@ -1516,6 +1557,7 @@ function openPair(indId, ecoId) {
   ], `pair-${indId}-${ecoId}`);
 }
 function openFromHash() {
+  if (location.hash === "#enso") { $("enso").scrollIntoView({ block: "start" }); return; }
   const rm = /^#region-([a-z]+)$/.exec(location.hash);
   if (rm) { if (PLACE[rm[1]]) { selectPlace(rm[1], false); $("world").scrollIntoView({ block: "start" }); } return; }
   const sm = /^#sector=([a-z-]+)$/.exec(location.hash);
@@ -2240,6 +2282,290 @@ function renderPulse() {
   body.replaceChildren(...[tone, list, more].filter(Boolean));
 }
 
+/* ---------- El Niño and global trade: NOAA ENSO indices, crop prices and Panama Canal transits ---------- */
+// Channels from El Niño to Indian markets. Scores use the stories' −3 to +3 scale for a strong El Niño;
+// they are a reviewed rule of thumb (illustrative), scaled by today's strength, and reversed for La Niña.
+const ENSO_CHANNELS = [
+  { id: "monsoon", title: "Weaker monsoon, smaller harvests", text: "El Niño years have often brought a below-normal monsoon: less kharif rice, pulses and oilseeds, weaker rural incomes and dearer food.", cool: "La Niña years have more often brought a normal or above-normal monsoon.", ind: [["agrifood", -2], ["consumer", -1]], eco: [["inflation", -2], ["growth", -1]] },
+  { id: "food", title: "Food prices and export curbs", text: "When harvests fall, India has curbed exports of rice, wheat and sugar (non-basmati white rice in 2023). That cools prices at home but cuts export earnings.", cool: "Good harvests make export curbs less likely.", ind: [["agrifood", -1]], eco: [["inflation", -1], ["fiscal", -1]] },
+  { id: "oil", title: "Costlier edible oil imports", text: "Drought in Indonesia and Malaysia cuts palm oil output six to twelve months later. India imports most of its edible oil, so the import bill rises.", cool: "Wetter palm-growing seasons tend to ease edible oil prices.", ind: [["consumer", -1]], eco: [["fiscal", -1], ["rupee", -1]] },
+  { id: "rates", title: "Food inflation keeps the RBI careful", text: "Higher food inflation makes rate cuts less likely, which weighs on government bonds and rate-sensitive lenders.", cool: "Softer food inflation leaves more room for rate cuts.", ind: [["financials", -1]], eco: [["bonds", -1]] },
+  { id: "power", title: "Heat lifts power demand", text: "Hotter, drier months raise electricity demand and lean on coal when hydro reservoirs run low: more volume for power producers, more fuel imports.", cool: "Cooler, wetter months ease power demand and refill reservoirs.", ind: [["energy", 1]], eco: [["fiscal", -1]] },
+  { id: "routes", title: "Drought-hit trade routes", text: "Drought at the Panama Canal cut daily transits and lifted freight costs in 2023–24. Costlier, slower shipping hits importers and exporters alike.", cool: "Rain keeps canal and river routes running at full draft.", ind: [["transport", -1]], eco: [] },
+];
+const ENSO_NEWS_RE = /\b(el ni[nñ]o|la ni[nñ]a|enso\b|monsoon|drought|heat ?wave|panama canal|rainfall deficit|kharif|rabi crop|reservoir level)/i;
+const ensoSide = v => v >= 0.5 ? 1 : v <= -0.5 ? -1 : 0;
+function ensoStrength(v) { const a = Math.abs(v); return a >= 2 ? "Very strong" : a >= 1.5 ? "Strong" : a >= 1 ? "Moderate" : a >= 0.5 ? "Weak" : ""; }
+const ENSO_SCALE = { "Very strong": 1.25, Strong: 1, Moderate: 0.75, Weak: 0.5 };
+const monthLabel = m => { const d = new Date(m + "-15T12:00:00Z"); return isNaN(d) ? m : d.toLocaleDateString(undefined, { month: "short", year: "numeric" }); };
+const pct = (a, b) => b ? (a / b - 1) * 100 : NaN;
+const median = a => { if (!a.length) return NaN; const s = [...a].sort((x, y) => x - y), h = s.length >> 1; return s.length % 2 ? s[h] : (s[h - 1] + s[h]) / 2; };
+
+function cleanEnso(d) {
+  if (!d || typeof d !== "object") return null;
+  const str = (v, n) => typeof v === "string" ? v.slice(0, n) : "";
+  const seas = arr => (Array.isArray(arr) ? arr : []).filter(p => p && /^\d{4}-\d{2}$/.test(p.m) && Number.isFinite(p.v) && Math.abs(p.v) < 9).map(p => ({ s: str(p.s, 3), y: Number(p.y) || 0, m: p.m, v: p.v }));
+  const roni = seas(d.roni), oni = seas(d.oni);
+  const index = roni.length ? "RONI" : "ONI";
+  return {
+    updatedAt: str(d.updatedAt, 30), index, series: index === "RONI" ? roni : oni,
+    weekly: (Array.isArray(d.weekly) ? d.weekly : []).filter(p => p && /^\d{4}-\d{2}-\d{2}$/.test(p.w) && Number.isFinite(p.v)),
+    outlook: d.outlook && typeof d.outlook === "object" ? { status: str(d.outlook.status, 60), synopsis: str(d.outlook.synopsis, 400), issued: str(d.outlook.issued, 30), url: /^https:\/\//.test(d.outlook.url || "") ? d.outlook.url : "" } : null,
+    commodities: (Array.isArray(d.commodities) ? d.commodities : []).filter(c => c && typeof c.label === "string" && Array.isArray(c.series)).map(c => ({
+      id: str(c.id, 20), label: str(c.label, 40), unit: str(c.unit, 20), why: str(c.why, 240), source: str(c.source, 80), url: /^https:\/\//.test(c.url || "") ? c.url : "",
+      series: c.series.filter(p => p && /^\d{4}-\d{2}$/.test(p.m) && Number.isFinite(p.v) && p.v > 0)
+    })).filter(c => c.series.length > 12),
+    panama: (Array.isArray(d.panama) ? d.panama : []).filter(p => p && /^\d{4}-\d{2}-\d{2}$/.test(p.d) && Number.isFinite(p.n)),
+    sources: (Array.isArray(d.sources) ? d.sources : []).filter(s => s && typeof s.name === "string").map(s => ({ name: s.name.slice(0, 80), ok: !!s.ok, url: /^https:\/\//.test(s.url || "") ? s.url : "" }))
+  };
+}
+// NOAA's rule: an episode is five or more overlapping three-month seasons at or beyond ±0.5 °C.
+function ensoEpisodes(series) {
+  const out = []; let run = null;
+  const close = () => { if (run) out.push({ side: run.side, start: run.pts[0].m, end: run.pts[run.pts.length - 1].m, n: run.pts.length, peak: run.pts.reduce((a, p) => Math.abs(p.v) > Math.abs(a.v) ? p : a, run.pts[0]) }); };
+  for (const p of series) {
+    const side = ensoSide(p.v);
+    if (run && side === run.side) { run.pts.push(p); continue; }
+    if (run && run.pts.length >= 5) close();
+    run = side ? { side, pts: [p] } : null;
+  }
+  if (run) { close(); out[out.length - 1].ongoing = true; }
+  return out.filter(e => e.n >= 5 || e.ongoing);
+}
+function ensoPhase(E) {
+  const last = E.series[E.series.length - 1];
+  if (!last) return null;
+  const side = ensoSide(last.v), strength = ensoStrength(last.v);
+  const eps = ensoEpisodes(E.series), cur = eps.length && eps[eps.length - 1].ongoing ? eps[eps.length - 1] : null;
+  const name = side > 0 ? "El Niño" : side < 0 ? "La Niña" : "Neutral";
+  const k = side ? side * (ENSO_SCALE[strength] || 0.5) * (side < 0 ? 0.6 : 1) : 0;
+  return { last, side, strength, name, word: side ? `${strength} ${name}` : "ENSO-neutral", cur, eps, k };
+}
+// Sum of channel scores at today's strength (reversed and damped for La Niña).
+function ensoReading(ph) {
+  const tot = { ind: {}, eco: {} };
+  for (const c of ENSO_CHANNELS) for (const [kind, key] of [["ind", "ind"], ["eco", "eco"]]) for (const [id, s] of c[key]) tot[kind][id] = (tot[kind][id] || 0) + s * ph.k;
+  const list = kind => Object.entries(tot[kind]).map(([id, v]) => ({ id, v })).filter(x => Math.abs(x.v) >= 0.05).sort((a, b) => a.v - b.v);
+  const ind = list("ind"), eco = list("eco");
+  return { ind, eco, gauge: eco.reduce((a, x) => a + x.v, 0) };
+}
+
+function ensoIndexChart(E, ph, box) {
+  const W = Math.max(280, Math.round(box.getBoundingClientRect().width) || 560);
+  const pts = E.series.slice(W < 480 ? -24 : -48);
+  const H = 210, padL = 36, padR = 12, padT = 12, padB = 26;
+  const lim = Math.max(2.5, Math.ceil(Math.max(...pts.map(p => Math.abs(p.v))) * 2) / 2);
+  const bw = (W - padL - padR) / pts.length;
+  const y = v => padT + (lim - v) / (2 * lim) * (H - padT - padB);
+  const last = pts[pts.length - 1];
+  const svg = svgEl("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `${E.index} for the last ${pts.length} seasons, from ${signed(pts[0].v, 1)} °C in ${pts[0].s} ${pts[0].y} to ${signed(last.v, 1)} °C in ${last.s} ${last.y}` });
+  const label = (t, x, yy, anchor, extra = {}) => { const n = svgEl("text", { x, y: yy, "text-anchor": anchor, "font-size": 11.5, fill: "var(--muted)", "font-family": "var(--font-data)", ...extra }); n.textContent = t; svg.append(n); };
+  for (const v of [0.5, -0.5, 1.5, -1.5]) {
+    svg.append(svgEl("line", { x1: padL, x2: W - padR, y1: y(v), y2: y(v), stroke: "var(--line)", "stroke-width": 1, "stroke-dasharray": Math.abs(v) === 0.5 ? "3 4" : "1 4" }));
+    label((v > 0 ? "+" : "−") + Math.abs(v), padL - 6, y(v) + 4, "end");
+  }
+  svg.append(svgEl("line", { x1: padL, x2: W - padR, y1: y(0), y2: y(0), stroke: "var(--zero)", "stroke-width": 1.5 }));
+  label("0", padL - 6, y(0) + 4, "end");
+  pts.forEach((p, i) => {
+    const side = ensoSide(p.v), x = padL + i * bw + bw * 0.12;
+    const r = svgEl("rect", { x: x.toFixed(1), y: Math.min(y(0), y(p.v)).toFixed(1), width: (bw * 0.76).toFixed(1), height: Math.max(1, Math.abs(y(p.v) - y(0))).toFixed(1), rx: 1.5,
+      fill: side > 0 ? "var(--warm)" : side < 0 ? "var(--tail)" : "var(--zero)" });
+    const t = svgEl("title"); t.textContent = `${p.s} ${p.y}: ${signed(p.v, 2)} °C`; r.append(t); svg.append(r);
+  });
+  const yrs = [...new Set(pts.map(p => p.y))];
+  for (const yr of yrs) { const i = pts.findIndex(p => p.y === yr && p.s === "DJF"); if (i >= 0) label(String(yr), padL + i * bw + bw / 2, H - 6, "middle"); }
+  const table = el("details", null, el("summary", { text: "Show the seasonal readings as a table" }),
+    el("div", { class: "tablewrap", style: "max-height:240px;overflow-y:auto" }, el("table", null,
+      el("thead", null, el("tr", null, el("th", { text: "Season" }), el("th", { class: "n", text: E.index + " °C" }), el("th", { text: "Phase" }))),
+      el("tbody", null, ...[...pts].reverse().map(p => el("tr", null, el("td", { text: `${p.s} ${p.y}` }), el("td", { class: "n", text: signed(p.v, 2) }),
+        el("td", { text: ensoSide(p.v) ? `${ensoStrength(p.v)} ${ensoSide(p.v) > 0 ? "El Niño" : "La Niña"}` : "Neutral" })))))));
+  box.replaceChildren(
+    el("div", { class: "cap" }, el("span", { class: "eyebrow", text: `${E.index === "RONI" ? "Relative Oceanic Niño Index" : "Oceanic Niño Index"}, last ${pts.length} seasons` }), el("span", { text: "°C from normal · El Niño at +0.5 or more, La Niña at −0.5 or less" })),
+    svg, table);
+}
+// Small sparkline for a monthly price, with past and present El Niño months shaded.
+function ensoSpark(series, warmMonths, label) {
+  const pts = series.slice(-36); if (pts.length < 2) return el("span");
+  const W = 120, H = 30, lo = Math.min(...pts.map(p => p.v)), hi = Math.max(...pts.map(p => p.v)), span = hi - lo || 1;
+  const x = i => 1 + i * (W - 2) / (pts.length - 1), y = v => H - 3 - (v - lo) / span * (H - 6);
+  const svg = svgEl("svg", { class: "spk", viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": label });
+  const step = (W - 2) / (pts.length - 1);
+  pts.forEach((p, i) => { if (warmMonths.has(p.m)) svg.append(svgEl("rect", { x: (x(i) - step / 2).toFixed(1), y: 0, width: step.toFixed(1), height: H, fill: "var(--warm-tint)" })); });
+  svg.append(svgEl("path", { d: pts.map((p, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(p.v).toFixed(1)}`).join(""), fill: "none", stroke: "var(--ink-2)", "stroke-width": 1.5, "stroke-linejoin": "round" }));
+  svg.append(svgEl("circle", { cx: x(pts.length - 1), cy: y(pts[pts.length - 1].v), r: 2.5, fill: "var(--ink)" }));
+  return svg;
+}
+// Months inside El Niño episodes (the middle month of each qualifying season).
+function warmMonthSet(eps) {
+  const set = new Set();
+  for (const e of eps) if (e.side > 0) { let [y, m] = e.start.split("-").map(Number); const [ey, em] = e.end.split("-").map(Number); while (y < ey || (y === ey && m <= em)) { set.add(`${y}-${String(m).padStart(2, "0")}`); m++; if (m > 12) { m = 1; y++; } } }
+  return set;
+}
+function commodityRows(E, ph) {
+  const past = ph.eps.filter(e => e.side > 0 && !e.ongoing && e.start >= "1990-01");
+  return E.commodities.map(c => {
+    const at = m => (c.series.find(p => p.m === m) || {}).v;
+    const last = c.series[c.series.length - 1];
+    const [ly, lm] = last.m.split("-");
+    const yearAgo = at(`${Number(ly) - 1}-${lm}`);
+    const moves = past.map(e => pct(at(e.end), at(e.start))).filter(Number.isFinite);
+    const since = ph.cur && ph.side > 0 ? pct(last.v, at(ph.cur.start)) : NaN;
+    return { c, last, yoy: pct(last.v, yearAgo), since, moves, med: median(moves), rose: moves.filter(v => v > 0).length };
+  });
+}
+function panamaStats(rows) {
+  if (rows.length < 30) return null;
+  const avg = a => a.reduce((s, x) => s + x.n, 0) / (a.length || 1);
+  const last7 = rows.slice(-7), end = rows[rows.length - 1].d;
+  const ago = new Date(Date.parse(end) - 365 * 864e5).toISOString().slice(0, 10);
+  const i = rows.findIndex(r => r.d >= ago);
+  const prev7 = i >= 7 ? rows.slice(i - 6, i + 1) : [];
+  const ma = rows.map((r, j) => ({ d: r.d, v: j >= 29 ? avg(rows.slice(j - 29, j + 1)) : null })).filter(p => p.v != null);
+  return { end, now: avg(last7), yearAgo: prev7.length ? avg(prev7) : NaN, typical: median(rows.map(r => r.n)), ma, low: ma.reduce((a, p) => p.v < a.v ? p : a, ma[0]) };
+}
+function panamaChart(st, warm, box) {
+  const W = Math.max(280, Math.round(box.getBoundingClientRect().width) || 560);
+  const pts = st.ma, H = W < 480 ? 150 : 180, padL = 30, padR = 10, padT = 10, padB = 24;
+  const hi = Math.ceil(Math.max(...pts.map(p => p.v)) / 5) * 5 + 5, lo = Math.max(0, Math.floor(Math.min(...pts.map(p => p.v)) / 5) * 5 - 5);
+  const t0 = Date.parse(pts[0].d), t1 = Date.parse(pts[pts.length - 1].d);
+  const x = d => padL + (Date.parse(d) - t0) / (t1 - t0 || 1) * (W - padL - padR), y = v => padT + (hi - v) / (hi - lo) * (H - padT - padB);
+  const svg = svgEl("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `Panama Canal transits, 30-day average: ${st.ma[0].v.toFixed(0)} a day on ${fmtDate(pts[0].d)}, ${pts[pts.length - 1].v.toFixed(0)} a day now, lowest ${st.low.v.toFixed(0)} on ${fmtDate(st.low.d)}` });
+  const label = (t, xx, yy, anchor) => { const n = svgEl("text", { x: xx, y: yy, "text-anchor": anchor, "font-size": 11.5, fill: "var(--muted)", "font-family": "var(--font-data)" }); n.textContent = t; svg.append(n); };
+  // Shade El Niño months.
+  for (const m of warm) { const a = m + "-01", s = Date.parse(a); if (s < t0 - 31 * 864e5 || s > t1) continue; const e = new Date(s); e.setUTCMonth(e.getUTCMonth() + 1);
+    const xa = Math.max(padL, x(a)), xb = Math.min(W - padR, x(e.toISOString().slice(0, 10))); if (xb > xa) svg.append(svgEl("rect", { x: xa.toFixed(1), y: padT, width: (xb - xa).toFixed(1), height: H - padT - padB, fill: "var(--warm-tint)" })); }
+  for (let v = lo; v <= hi; v += 10) { svg.append(svgEl("line", { x1: padL, x2: W - padR, y1: y(v), y2: y(v), stroke: "var(--line)", "stroke-dasharray": "3 4" })); label(String(v), padL - 5, y(v) + 4, "end"); }
+  svg.append(svgEl("path", { d: pts.map((p, i) => `${i ? "L" : "M"}${x(p.d).toFixed(1)},${y(p.v).toFixed(1)}`).join(""), fill: "none", stroke: "var(--ink-2)", "stroke-width": 2, "stroke-linejoin": "round" }));
+  const yrs = [...new Set(pts.map(p => p.d.slice(0, 4)))].slice(1);
+  for (const yr of yrs) label(yr, x(`${yr}-01-01`), H - 6, "middle");
+  box.replaceChildren(el("div", { class: "cap" }, el("span", { class: "eyebrow", text: "Panama Canal: ships a day, 30-day average" }), el("span", null, el("i", { class: "sw", style: "background:var(--warm-tint);margin-right:6px;vertical-align:-1px" }), "El Niño months")), svg);
+}
+
+function renderEnso() {
+  const body = $("ensoBody");
+  if (state.ensoStatus !== "ready" || !state.enso || !state.enso.series.length) {
+    if (state.ensoStatus !== "loading") body.replaceChildren(el("p", { class: "status", text: "El Niño data appears here after the next daily refresh." }));
+    return;
+  }
+  const E = state.enso, ph = ensoPhase(E), wk = E.weekly[E.weekly.length - 1];
+  $("ensoMeta").textContent = `Climate × trade tracker · NOAA, IMF · updated ${ago(E.updatedAt)}`;
+  const cls = ph.side > 0 ? "warm" : ph.side < 0 ? "cool" : "";
+  const sinceTxt = ph.cur ? ` since ${monthLabel(ph.cur.start)}` : "";
+  const peak = ph.cur ? ph.cur.peak : null;
+
+  // 1. Where ENSO stands.
+  const stateBox = el("div", { class: "enso-state" },
+    el("span", { class: "eyebrow", text: "Where the Pacific stands" }),
+    el("div", { class: "enso-word " + cls, text: ph.word }),
+    el("p", { class: "oneline" }, el("b", { text: `${E.index} ${signed(ph.last.v, 2)} °C` }), ` in ${ph.last.s} ${ph.last.y}`,
+      ph.cur && ph.side ? `, ${ph.name} conditions${sinceTxt}${peak && peak.m !== ph.last.m ? ` (peak ${signed(peak.v, 2)} °C in ${peak.s} ${peak.y})` : ""}.` : "."),
+    el("div", { class: "momentum" },
+      wk ? el("span", { class: "mtag", title: "Raw weekly anomaly from NOAA's OISST, not the relative index" }, "Niño 3.4 week of " + fmtDate(wk.w), el("b", { text: signed(wk.v, 1) + " °C" })) : null,
+      ph.cur && ph.side ? el("span", { class: "mtag" }, "Seasons in a row", el("b", { text: String(ph.cur.n) })) : null,
+      el("span", { class: "mtag" }, "Episodes since 1950", el("b", { text: `${ph.eps.filter(e => e.side > 0 && e.start >= "1950").length} El Niño · ${ph.eps.filter(e => e.side < 0).length} La Niña` }))),
+    E.outlook && (E.outlook.status || E.outlook.synopsis) ? el("div", { class: "enso-cpc " + (cls || "flat") },
+      el("span", null, el("b", { text: "NOAA outlook" + (E.outlook.status ? `: ${E.outlook.status}` : "") }), E.outlook.issued ? ` · issued ${E.outlook.issued}` : ""),
+      E.outlook.synopsis ? el("span", { text: E.outlook.synopsis }) : null,
+      E.outlook.url ? el("a", { href: E.outlook.url, target: "_blank", rel: "noopener noreferrer", text: "Read NOAA's ENSO discussion ↗" }) : null) : null);
+  const idxBox = el("div", { class: "tchart" });
+  const top = el("div", { class: "enso-top" }, stateBox, idxBox);
+
+  // 2. How it reaches Indian markets.
+  const R = ensoReading(ph);
+  const chip = (kind, x) => { const k = KIND[kind]; return el("button", { class: "chip " + (x.v > 0 ? "pos" : "neg"), type: "button", title: `Open ${k.defs[x.id].label}`, onclick: () => openDrill(kind, x.id) }, el("b", { text: signed(x.v, 1) }), k.defs[x.id].short || k.defs[x.id].label); };
+  const month = new Date().getMonth() + 1;
+  const season = month >= 6 && month <= 9 ? "The monsoon is under way, so the farm channel is live now." : month >= 10 ? "The next monsoon starts in June: what matters most is whether this phase lasts into it." : "The monsoon starts in June: watch whether this phase lasts into it.";
+  const verdict = ph.side ? `${ph.word} reads as ${word(R.gauge).toLowerCase()} for Indian markets (${signed(R.gauge, 1)} across the market gauges).` : "The Pacific is neutral, so the El Niño channels below carry no pressure today.";
+  const channels = el("div", { class: "enso-sec" },
+    el("div", { class: "panel-head" }, el("h3", { text: "How it reaches Indian markets" }), el("span", { class: "illus", title: "A reviewed rule of thumb, not a forecast", text: "Illustrative rules" })),
+    el("p", { class: "status", style: "color:var(--ink-2);max-width:90ch" }, el("b", { text: verdict }), " ", season,
+      ` Scores use the stories' −3 to +3 scale for a strong El Niño, scaled by today's strength${ph.side < 0 ? " and reversed (and damped) for La Niña" : ""}.`),
+    ph.side ? el("div", { class: "enso-net" }, el("span", { class: "eyebrow", text: "Net, today" }), ...R.ind.map(x => chip("ind", x)), ...R.eco.map(x => chip("eco", x))) : null,
+    el("div", { class: "channels" }, ...ENSO_CHANNELS.map(c => el("div", { class: "channel" },
+      el("b", { text: c.title }), el("p", { text: ph.side < 0 ? c.cool : c.text }),
+      el("div", { class: "chips" }, ...[...c.ind.map(([id, s]) => ["ind", id, s]), ...c.eco.map(([id, s]) => ["eco", id, s])].map(([kind, id, s]) => {
+        const shown = ph.side ? s * ph.k : s;
+        return el("button", { class: "chip " + (shown > 0 ? "pos" : "neg"), type: "button", onclick: () => openDrill(kind, id), title: ph.side ? `Today, at ${ph.word.toLowerCase()} strength` : "For a strong El Niño" },
+          el("b", { text: signed(shown, ph.side ? 1 : 0) }), KIND[kind].defs[id].short || KIND[kind].defs[id].label);
+      }))))));
+
+  // 3. Trade prices El Niño moves.
+  const warm = warmMonthSet(ph.eps);
+  const rows = commodityRows(E, ph);
+  const pctCell = (v, extra) => { const r = Number.isFinite(v) ? Math.round(v) : NaN;
+    return el("td", { class: "n" + (r > 0 ? " up" : r < 0 ? " down" : "") }, Number.isFinite(r) ? (r ? signed(r, 0) : "0") + "%" : "—", extra || null); };
+  const nPast = ph.eps.filter(e => e.side > 0 && !e.ongoing && e.start >= "1990-01").length;
+  const prices = rows.length ? el("div", { class: "enso-sec" },
+    el("h3", { text: "Crop prices El Niño has moved" }),
+    el("p", { class: "status", style: "max-width:90ch" }, `Monthly world prices from the IMF. "Past El Niños" is the median change from the first to the last month of the ${nPast} completed episodes since 1990, and how many of them saw a rise. Weather is one force among many: demand, policy and the dollar moved these prices too. Shaded sparkline months are El Niño months.`),
+    el("div", { class: "tablewrap" }, el("table", null,
+      el("thead", null, el("tr", null, el("th", { text: "Commodity" }), el("th", { class: "n", text: "Latest" }), el("th", { class: "n", text: "12 months" }),
+        ph.cur && ph.side > 0 ? el("th", { class: "n", text: `Since ${monthLabel(ph.cur.start)}` }) : null, el("th", { class: "n", text: "Past El Niños" }), el("th", { text: "Last 3 years" }), el("th", { text: "Why it matters for India" }))),
+      el("tbody", null, ...rows.map(r => el("tr", null,
+        el("td", null, el("a", { href: r.c.url || "#", target: "_blank", rel: "noopener noreferrer", style: "color:var(--ink);font-weight:600", text: r.c.label })),
+        el("td", { class: "n" }, `${r.last.v >= 100 ? Math.round(r.last.v).toLocaleString() : r.last.v.toFixed(2)}`, el("span", { class: "sub", text: `${r.c.unit} · ${monthLabel(r.last.m)}` })),
+        pctCell(r.yoy),
+        ph.cur && ph.side > 0 ? pctCell(r.since) : null,
+        pctCell(r.med, el("span", { class: "sub", text: r.moves.length ? `rose in ${r.rose} of ${r.moves.length}` : "" })),
+        el("td", null, ensoSpark(r.c.series, warm, `${r.c.label}, last 36 months`)),
+        el("td", { style: "min-width:16rem;font-size:13px;color:var(--ink-2)", text: r.c.why }))))))) : null;
+
+  // 4. Shipping: the Panama Canal.
+  const st = panamaStats(E.panama), shipBox = el("div", { class: "tchart" });
+  const ship = st ? el("div", { class: "enso-sec" },
+    el("h3", { text: "Trade routes: the Panama Canal" }),
+    el("p", { class: "status", style: "max-width:90ch" }, "The canal's locks run on rainwater from Gatún Lake. El Niño droughts lower the lake, and the canal then caps daily transits and ship drafts, as it did in 2023–24. Ship counts are from IMF PortWatch satellite tracking."),
+    el("div", { class: "kpis" },
+      el("div", { class: "kpi" }, el("b", { text: st.now.toFixed(1) }), el("span", { text: `ships a day, week to ${fmtDate(st.end)}` })),
+      el("div", { class: "kpi" }, el("b", { text: Number.isFinite(st.yearAgo) ? signed(pct(st.now, st.yearAgo), 0) + "%" : "—" }), el("span", { text: "against the same week a year earlier" })),
+      el("div", { class: "kpi" }, el("b", { text: signed(pct(st.now, st.typical), 0) + "%" }), el("span", { text: `against the ${Math.round(E.panama.length / 365 * 10) / 10}-year median of ${st.typical.toFixed(0)} a day` })),
+      el("div", { class: "kpi" }, el("b", { text: st.low.v.toFixed(1) }), el("span", { text: `lowest 30-day average, ${fmtDate(st.low.d)}` }))),
+    shipBox) : null;
+
+  // 5. In the news.
+  const hits = [];
+  if (state.scan) for (const it of state.scan.items) if (ENSO_NEWS_RE.test(`${it.headline} ${it.summary || ""}`)) hits.push({ t: it.headline, u: it.sources[0] || "", meta: `Scored story · ${it.theme}` });
+  if (state.osint) for (const s of state.osint.signals) if (ENSO_NEWS_RE.test(s.title)) hits.push({ t: s.assessment && s.assessment.headline || s.title, u: s.link, meta: `Signal · ${s.source}` });
+  if (state.news) for (const c of state.news.categories) for (const a of c.articles) if (ENSO_NEWS_RE.test(`${a.title} ${a.description}`)) hits.push({ t: a.title, u: a.url, meta: `${a.source} · ${ago(a.publishedAt)}` });
+  const seen = new Set(), uniq = hits.filter(h => { const k = h.t.toLowerCase().slice(0, 60); if (seen.has(k)) return false; seen.add(k); return true; }).slice(0, 6);
+  const news = el("div", { class: "enso-sec" }, el("h3", { text: "In today's news" }),
+    uniq.length ? el("ul", { class: "news" }, ...uniq.map(h => el("li", null, el("span", { class: "mark", "aria-hidden": "true", text: "•" }),
+      el("div", { style: "min-width:0" }, h.u ? el("a", { href: h.u, target: "_blank", rel: "noopener noreferrer", text: h.t }) : el("span", { text: h.t }), el("div", { class: "meta" }, el("span", { text: h.meta }))))))
+      : el("p", { class: "status", text: "No story, signal or headline in today's scan mentions El Niño, the monsoon, drought or the Panama Canal." }));
+
+  // 6. Past episodes.
+  const past = ph.eps.filter(e => e.side > 0 && e.peak.v >= 1.5).slice(-6).reverse();
+  const hist = past.length ? el("details", { class: "enso-sec" }, el("summary", { class: "status", style: "cursor:pointer", text: `Strong El Niño episodes since ${ph.eps[0] ? ph.eps[0].start.slice(0, 4) : "1950"} (${past.length} most recent)` }),
+    el("div", { class: "tablewrap" }, el("table", null, el("thead", null, el("tr", null, el("th", { text: "Episode" }), el("th", { class: "n", text: "Seasons" }), el("th", { class: "n", text: "Peak °C" }), el("th", { text: "Peak season" }))),
+      el("tbody", null, ...past.map(e => el("tr", null, el("td", { text: `${monthLabel(e.start)} – ${e.ongoing ? "now" : monthLabel(e.end)}` }), el("td", { class: "n", text: String(e.n) }), el("td", { class: "n", text: signed(e.peak.v, 2) }), el("td", { text: `${e.peak.s} ${e.peak.y} · ${ensoStrength(e.peak.v)}` }))))))) : null;
+
+  const foot = el("div", { class: "enso-foot" },
+    el("div", { class: "enso-srcs" }, el("span", { text: `${E.sources.filter(s => s.ok).length} of ${E.sources.length} sources answered at the last refresh:` }),
+      ...E.sources.map(s => s.url ? el("a", { href: s.url, target: "_blank", rel: "noopener noreferrer", text: (s.ok ? "" : "✕ ") + s.name }) : el("span", { text: s.name }))),
+    el("span", { text: `El Niño and La Niña follow NOAA's rule: five or more overlapping three-month seasons at or beyond ±0.5 °C on the ${E.index === "RONI" ? "Relative Oceanic Niño Index, NOAA's official index since 2025" : "Oceanic Niño Index"}. Prices, transits and index values are as published and can be revised. The market channels are an illustrative rule of thumb, not a forecast or investment advice.` }),
+    el("span", null, el("a", { href: "#enso", text: "Link to this tracker" })));
+  body.replaceChildren(...[top, channels, prices, ship, news, hist, foot].filter(Boolean));
+  // Charts are drawn at their measured width so text stays readable on phones.
+  ensoDraw = () => { ensoIndexChart(E, ph, idxBox); if (st) panamaChart(st, warm, shipBox); };
+  ensoDraw();
+}
+let ensoDraw = null, ensoResizeT = null;
+window.addEventListener("resize", () => { clearTimeout(ensoResizeT); ensoResizeT = setTimeout(() => { if (ensoDraw) ensoDraw(); }, 150); });
+let lastEnsoAt = null;
+async function loadEnso() {
+  try {
+    const res = await fetch("data/enso.json", { cache: "no-store" });
+    if (!res.ok) throw new Error("enso " + res.status);
+    const d = await res.json();
+    if (d.updatedAt === lastEnsoAt) return false;
+    lastEnsoAt = d.updatedAt;
+    state.enso = cleanEnso(d); state.ensoStatus = state.enso ? "ready" : "none";
+  } catch {
+    if (!state.enso) { const was = state.ensoStatus; state.ensoStatus = "none"; return was !== "none"; }
+  }
+  return true;
+}
+
 let lastAt = null, lastOsintAt = null, firstLoad = true;
 async function loadOsint() {
   try {
@@ -2287,6 +2613,7 @@ async function load() {
   const osintChanged = loadOsint();
   const extrasChanged = loadExtras();
   const newsChanged = loadNews();
+  const ensoChanged = loadEnso();
   let scanChanged = true;
   try {
     const [scanRes, histRes] = await Promise.all([fetch("data/scan.json", { cache: "no-store" }), fetch("data/history.json", { cache: "no-store" })]);
@@ -2304,8 +2631,8 @@ async function load() {
   } catch {
     if (state.scanStatus !== "ready") state.scanStatus = "error";
   }
-  const [o, x, n] = await Promise.all([osintChanged, extrasChanged, newsChanged]);
-  if (scanChanged || o || x || n) renderAll(); else renderHeader();
+  const [o, x, n, en] = await Promise.all([osintChanged, extrasChanged, newsChanged, ensoChanged]);
+  if (scanChanged || o || x || n || en) renderAll(); else renderHeader();
   if (firstLoad) { firstLoad = false; openFromHash(); }
 }
 window.addEventListener("hashchange", openFromHash);

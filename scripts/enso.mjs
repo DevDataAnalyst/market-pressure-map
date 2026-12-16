@@ -68,7 +68,9 @@ export function parseWeekly(text) {
 // The monthly ENSO diagnostic discussion: issue date, alert status and synopsis sentence.
 export function parseDiscussion(html) {
   const text = html.replace(/<script[\s\S]*?<\/script>/gi, " ").replace(/<style[\s\S]*?<\/style>/gi, " ")
-    .replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&[a-z#0-9]+;/gi, " ").replace(/\s+/g, " ");
+    .replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&ntilde;/g, "ñ").replace(/&Ntilde;/g, "Ñ")
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n))).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/&[a-z]+;/gi, " ").replace(/Ni\uFFFDo/g, "Niño").replace(/Ni\uFFFDa/g, "Niña").replace(/\s+/g, " ");
   const status = /ENSO Alert System Status:\s*([A-Za-zñ\- ]+?(?:Watch|Advisory|Not Active|Final [A-Za-zñ]+ Advisory))/i.exec(text);
   const synopsis = /Synopsis:\s*(.+?\.)(?=\s+[A-Z])/.exec(text);
   const issued = /issued by\s+CLIMATE PREDICTION CENTER[^0-9]*?(\d{1,2} [A-Z][a-z]+ \d{4})/i.exec(text) || /\b(\d{1,2} (?:January|February|March|April|May|June|July|August|September|October|November|December) \d{4})\b/.exec(text);
@@ -103,7 +105,7 @@ async function fetchPanama() {
   for (let offset = 0; offset < 5000; offset += 1000) {
     const q = new URLSearchParams({
       where: `portname='Panama Canal' AND date >= DATE '${since}'`,
-      outFields: "date,n_total,n_cargo,n_tanker,capacity", orderByFields: "date ASC",
+      outFields: "date,n_total", orderByFields: "date ASC",
       resultOffset: String(offset), resultRecordCount: "1000", f: "json",
     });
     const j = await fetchJson(`${base}?${q}`);
@@ -113,7 +115,7 @@ async function fetchPanama() {
       const a = f.attributes || {};
       const t = typeof a.date === "number" ? new Date(a.date) : new Date(String(a.date));
       if (isNaN(t) || !Number.isFinite(a.n_total)) continue;
-      rows.push({ d: t.toISOString().slice(0, 10), n: a.n_total, cap: Number.isFinite(a.capacity) ? Math.round(a.capacity) : null });
+      rows.push({ d: t.toISOString().slice(0, 10), n: a.n_total });
     }
     if (!j.exceededTransferLimit && feats.length < 1000) break;
   }
@@ -157,9 +159,10 @@ async function main() {
 
   const data = {
     updatedAt: new Date().toISOString(),
-    index: roni ? "RONI" : (oni || prev.oni) ? "ONI" : (prev.index || "RONI"),
+    index: (roni || (prev.roni && prev.roni.length)) ? "RONI" : "ONI",
     roni: roni || prev.roni || [],
-    oni: oni || prev.oni || [],
+    // The classic ONI is kept only as a fallback when the relative index is unavailable.
+    oni: roni ? [] : (oni || prev.oni || []),
     weekly: weekly || prev.weekly || [],
     outlook: outlook || prev.outlook || null,
     commodities,
