@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-18T10:15:42.767Z",
- "assessedAt": "2026-12-18T10:16:56.934Z",
+ "updatedAt": "2026-12-19T09:49:15.722Z",
+ "assessedAt": "2026-12-19T09:50:25.441Z",
  "sources": [
   {
    "name": "UN News",
@@ -17,8 +17,8 @@
   {
    "name": "GDACS",
    "type": "Disaster alerts",
-   "ok": true,
-   "count": 5
+   "ok": false,
+   "count": 0
   },
   {
    "name": "Crisis Group",
@@ -35,8 +35,8 @@
   {
    "name": "RBI",
    "type": "Central bank",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "count": 0
   },
   {
    "name": "SEBI",
@@ -54,19 +54,19 @@
    "name": "US EIA",
    "type": "Official",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "name": "USGS earthquakes",
    "type": "Disaster alerts",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "name": "Google News searches",
    "type": "Media monitor",
    "ok": true,
-   "count": 253
+   "count": 262
   },
   {
    "name": "GDELT",
@@ -111,12 +111,12 @@
  ],
  "signals": [
   {
-   "id": "all-15-indian-nationals-safe-shipping-minister-on-oil-tanker",
-   "title": "All 15 Indian nationals safe: Shipping Minister on oil tanker attack in Strait of Hormuz",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa3puYnAxcXlpb1Q0eWUxbExsZ0J1WnNERV90TzBFYWxnMFRsNWo5OGlwVWlaWF9xZ3NYeXNvdkk2N0xhYmwxUmlSMGNER2ZWQ1Z0TFlLSDhPdnN0bzBYcXBMdUFmOTZDWGhKdHpZcGJRdjJmdGRaazBuRGtWTnhhMEd5c0l1bmtFaE1QQjl2UEF4cXdOTVdwSjl5TnZWSXIyNjhPNmVfRnJfazZjSlljOWxIaTQyNVQ3dmNBeWVUdlVQcnEt0gHEAUFVX3lxTE5rem5icDFxeWlvVDR5ZTFsTGxnQnVac0RFX3RPMEVhbGcwVGw1ajk4aXBVaVpYX3Fnc1h5c292STY3TGFibDFSaVIwY0RHZlZDVnRMWUtIOE92c3RvMFhxcEx1QWY5NkNYaEp0ellwYlF2MmZ0ZFprMG5Ea1ZOeGEwR3lzSXVua0VoTVBCOXZQQXhxd05NV3BKOXlOdlZJcjI2OE82ZV9Gcl9rNmNKWWM5bEhpNDI1VDd2Y0F5ZVR2VVBycS0?oc=5",
-   "source": "Social News XYZ",
+   "id": "all-15-indian-seafarers-safe-after-oil-tanker-targeted-in-st",
+   "title": "All 15 Indian seafarers safe after oil tanker targeted in Strait of Hormuz attack: Shipping Minister Sonowal",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSjFuY1VwcXZQcjluWGRWaVFmMHFLd3VHMlFwTnZFenctVFI2aXplUDBXYWFMdE5TZk9tazFZSmhod2dNWVRGWWcyWnZZT1I1RWwxRUJTVUlidDBKbjhZUEZaTWhHZVN6MnR5Njhyb1g2RzJXWHpGOFRCcVh4QWx5Tkg1bkJhQUF1WkVKTDBvS3BDTkRTOFJjLS16aXpyU2pUeFpoSDZKV1FKclBaMUp4V3BTLVRuckExMWJULUQ0NzM3T1dCbm5tWUxBQ0JseXBtYVg2eWlIbHNKdTN2OHQ4?oc=5",
+   "source": "Times of Oman",
    "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T08:18:50.000Z",
+   "published": "2026-12-18T11:59:00.000Z",
    "category": "shipping",
    "categories": [
     "conflict",
@@ -141,20 +141,136 @@
    "reports": 4,
    "also": [
     {
-     "source": "The Tribune",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdWpwbkxCamQtZmZMYUo1Z0FJQ3NnYTM1TTFLemd3UHFUQ3FuSWNUZHdzaVcyU1hoREtENjZ5N0R2Ymk5VlVzZThpWWxvTW1VbmpSay1wRmM3dlNZT01yaE1xQ2xzeTJvMGV3MS1DRk5TeW90aU02N2JRSk9zMEtzblhUcTJycGo2VXJRVkRtME5UX01ETU1BZGZMb09JR0Vtc1NQR21aNmE2X0o4UkRrODRQdnVCZXhkZC15SXpraFE4V3dXeFo5aGZXU1A5Ri0xMTBLWHQzZzRCYlkxTkwwRi13ZHIzVXNGeEdrQnFiQdIB5gFBVV95cUxQdnVEY2xMN3Bxa1ZRMmp6cFBad3dFRWZ6ZFQyaUdzaWRFNFhjSHMyQURKZDA2N2lVdm8zemFLcnJNb1owZ3lWcXFVc3NZTHZfSmQzVDZ1MmM3RDdScGgxSk5ZYjA1UGNSQXhUcWYyMEliZ0tXVlZ5dlJXU3R4bHExT1JNQkJiVjFzUFR4OGpJZWpwT0pkZG0tRS1FSmFkVGw2ZVQ2S21GejZmQ0Nobl9NRG1qOENVQVVHR0JxeHFKSS1mZlJ4X1lkWnM1dXNsUXhXQ05kZnRHS0l0bnltOEZHa1Yza3JVQQ?oc=5"
+     "source": "IndiaPost NewsPaper",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOHo2dFlyMnlzRGlncFBjWFFheHJMVXVsaV9adnpDekZ5VGpMSTdVTGFIWG9ZS1JMaVBobWplSTE3N1NhbUtVM0xmaVdzY0ctN19rZlBvdTgzaFlIa0U1R0VHeHpVR2l1UldDcnFJYzNpUElkUUxkS3dPWkpqTGp4UmotRFFGVHFRMk1FVWJwVDlRSjZnTFpnaXlTY2taNnJvN0R2aTZlVzBKRkdVd1Yw?oc=5"
     },
     {
-     "source": "Telangana Today",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNXZ1cVczYjlrVXlMU1hwVFNCbkJUYXFkWGtIbGNlSm12MnV0THUyc045Z0dTc05TY1VCcXBoOVFxQVJWV1lIUS16NHVVQUxuUVhLQ2RxZ0FmT0U0UUZzNlgzNWxQa21MeWhPb3cyOVhuam5GNWpDNThHa3NyR1JIa1hlQkRQS1VBXzF6cVZfcw?oc=5"
+     "source": "Dynamite News",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLWE5WjJxbjVveEZIam05U2h6dl91WFNqcmQ3NmNnZWFxWkE2YmVjb2F1ZVVxM3NUdTlLZm92bThraXJ2emZPN2VaU0I1OXFsWmw3dDNCZlNoTlJHbVZKTjdNaVVqZldDaVA0ejJUeEx0SEhoWW00dUZONVpnZWFSbkxsaFpETTBOaFoyTl9EbEtXSmJo0gGaAUFVX3lxTE5DV1FYanJ6T3VNRzZzaWtlRDZENlNvcDl6aHhTTFd5c2RRVmp5ZmZjc0pscTRFQi0zZ1BlbzZmN0dScm5JRV8xSmR4U2U0S0xkaXFXa1BUVXU5RGNUclVlN2JPaHZHZTBZOGs2eDFxOTYwMjZoSXdvRGNQeFl0Q25xa1FMaGh6b1RDbGhZVGdseWIzZHB6dExDVXc?oc=5"
     },
     {
-     "source": "Gulf News",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa09ud292cjg0a044Vmt0WWlfZ2FQbWJSaHdVelU2N2JiZkUzdDJkVVdrZl9zbUVNem52WjN2RjJEY3V1SlNBZHBaZ0I2X3lSWEhNT3oxV0hPNlpseE9BQTh5ZEM0OWRUcHBRSElscnpRSzEtVklWY0lhNkQ0WV9tYlVQNjhRM0pGOXdYZndUTFVvN2xJeUswUWx2alhldmZmMWNXdmlxWmFpcjVDRlZIVE1HdmJaeEXSAcwBQVVfeXFMTjRIeTJvY1JNMlpBSHVGTGNObW1GQk9TZWxEUHd0SUYwTTZMM2otN1ZyWXg3VVRWVEdmOUNRTFNkVDZlZEN5YTY4a0JZbU43S1dReDhwazI5ZEpUSUN5UEJsV3J4cjZFdGtMc3pvRm4wejYtU3RLUVpqakpCUTlhRTBLR3d0TzZsaVhITGxhR1hYWC1ab2xuRXFRckZxSHlpekppZXBuU21fWU4wSGNfc0hyUk11d1ZjVTVXNXJTbE9sclQ5SzNfaWF4M0Nf?oc=5"
+     "source": "Daily Times",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN3lod1FOVHdpOElEbDBFNkFTVzZ4dmJBTURXN1EwNnh6cXVFQ1FlV3JQYXZtVGd4X3h5cFlxc2I0Si1CS2p0R1JWQ3ZSSVFQZlMtMHdBQTVKNVNqWDBWU2huNmt4WUhjSVdHUkJrT05WbGxScC0zT3lNS094SjdGdkN0b01hOTk4MG9pVzYwWnpRSWRpSDFFc2VtNDRWbS1nZ0E?oc=5"
     }
+   ]
+  },
+  {
+   "id": "us-sanctions-two-indian-firms-over-iranian-oil-trade-shippin",
+   "title": "US sanctions two Indian firms over Iranian oil trade: Shipping agency and customs broker accused of facilit...",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOekppYTNyYUhnTzJHQ3NnLXFUMURCNlUtNjk5OXExdHFzU0dTUWFTNm9BLXdwMV9nVnBQdXJkVEZfaHNOVEl1dUswVWRGc1dsZlFtZmpzcGFLYVlCcTVSUUhqd0dCWktpMDBtYkVqY0lpTnR6Q1RYZFp4STBIWkVXd1hrV3k1UjdEZmFmNkNYTllMbzBJc2lrSWZTWEQ1em1PWHBBZ3ZGZW11ZUlTRVRqaWhrSHlRZmgwSlRTd0IzSGN6c09la3VZOGV3Z9IB0AFBVV95cUxOZkJqbnlqQk85cjdHNmpwUl9kRlBOVWd1WS1sZi1VQXFnMmRyTC00ZERocDFTdFN3cXlDVzRrNWVwN3ZsVTVJUTJGSXFTSkRvbjM1UGNmRGRyVjA2d1N3YnpjNGFrdmlORFFsaXhUazBkREdEV00zVzBqVERDOU5nbl9EWGV2dVZfZjFKVWlzQU1pUEtibUhXWjQ2Y0JGbUt5U3Exa0ZScjBDdmFjbTB3ZjNWUnZlWlFZMFkyZkkwUm82dEdHM0tla0I4MDM0MENt?oc=5",
+   "source": "Bhaskar English",
+   "sourceType": "Media monitor (Google News)",
+   "published": "2026-12-19T04:20:58.000Z",
+   "category": "shipping",
+   "categories": [
+    "shipping",
+    "sanctions",
+    "energy"
    ],
+   "places": [],
+   "industries": [
+    "transport",
+    "energy",
+    "consumer",
+    "industrials"
+   ],
+   "countries": [
+    "us",
+    "india"
+   ],
+   "economies": [],
+   "severity": "high",
+   "severityScore": 7,
+   "reports": 11,
+   "also": [
+    {
+     "source": "NiftyTrader",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbHFjelJHOEp2cjQ1ME5Jd1VFUlJsYS05YUpvQ0R0V3h4TnlPOHllOXNsdnl0bHhRWEZNSHdHNUdpbjc5ZFgtOGJvMFZ0ZWtOdDc3d19vbW50djRzMjJrUWx1YlJkWmRFNzJoUVFvODBSaUNHVUFwOTJkWXpMS0MwQVZR?oc=5"
+    },
+    {
+     "source": "India News Network",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV25nT1g2M0dqT0x4aGZHT3Y2dnFHVTFlWk5KcnVwdi04UWRDSXplejhSTkhLc1pSU0tkWEJaWkE3WjN0eW1EQ3dBR0djb01QSFZfSk5UMTdOSWl0cmlzNmVxNzcyVFBQc3V1c1l5TmdYcVMxY05JTEpObXBXMFJQZDk2Nml5SkxUaU4yUXZXQTVTSkduSEk3RHU3UlZldnFlYmRR?oc=5"
+    },
+    {
+     "source": "DNA India",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOGlyem5VV210a1ZJRWJ5eVlsUXZTcGlBMEhYeGtMR290MFNpUmxZWEVNX0RTR3I5ZDI4cDJvdzBtNm5PaGpJdjdtT1FnWlU1aWpKV1U5MmVBZ09zekZBMDFrM3piVDBPb0tjcHRWUGw5Y0tjVDBPVUQ5UmtzRXdnZk0tSFhwbWdsLWJXR0VPYXJzTWR3QXZaY3MxSGYzUWlzUkJFUnppQlZrNHB4TkZTMFRiUU1wblh1cVFmLWZhX1hkOWlrbk5kSG90aEbSAdIBQVVfeXFMTjkyNUVJWUJPNm85ZnpBeUlaN2lIeXItMFlfcUdZNldmUzBtZHFJQTFJRkgzbUtuV2dNb2RtTkJlVVh4N0lrN195cE4yUDJiYUpkcG1IbUNtaW8yRndkQ3hXMHlZWklIblZadTNadm1xMWF1UVdvNkdJX3prVGxnUk80YVUwRzlJQXN2TnpzRkk1VVVGXzNrNXdJQUlJaGtKdUgyRlFUbUozTWhNSlpfQkVveWN6NVVLVEpNcDNfcVZzV0xBa0NDWjVxLUM5VXRNREhB?oc=5"
+    },
+    {
+     "source": "Times Now",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMm9uNHN6cl96UTd1NlZHaTdlRXlXVWhlS2ozNEdvTmUxRzVmcE1UR1AxUl9OM2hSNHh4Q3dLaG1SZ1gtM2Y0Y2lWNHF4dDlMV0xfeU91QVhjZ0wzYlVkdXZLU3FuV2g1Y1I2M1hoQjgtTDlobzh5cEhoQUxPNWRrS1JyNnMtWmlzNGJ1OVh3aHI4d0NzODRHNkhMeFI4NGJQVGJqRElpZ3MwSTJsRGJub1Y5bm9kYTll0gG-AUFVX3lxTE9PMF9mU1EwZTdNcW91RzNQSGtkZmRra1V4UlVCcDdzWW4zeGc3QjVYT1NUcndSX0dtX3p2RFA3TTkydnNhM2NSU1E1Nk1qU0ZsU2pJX2V6X21KZENHYjFxWnpYbzk2OXU3Yjc0U19Bem0xQkhHWnA4SlNNQ0tndWszNFFxb3B3ZUl3TmFFTEoyM2xJYTlQd1VLRzh3UkRCMVFvR2c0T2FDemdjUXR3bGhUTkFVR2JsLXJ2XzBRaGc?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "suez-canal-authority-strengthens-maritime-tourism-ismailia-y",
+   "title": "Suez Canal Authority strengthens maritime tourism; Ismailia Yacht Marina welcomes cruise ship ASTORIA GRANDE for second time",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOZGZrb1lWNmZjaVJ3VXk2cnlBOWxwTEdCalF6WGQtWHhYZHFLTW9xdkM2ZGprU1haejBmNV9Ielp4WGJFY0lnckNTTVdZZngtYTdiVkxSN1pVdzNkVnVac20tbHhiaW8yUDZvR2FsS2R6dU9Ed0ZaOXNVcklUR2tHZGkwdEFaSnJZUzdNUThlVzFxMlBaWGNxYmE1Sm03LU5Wc0VxdVRyOFlUT0dDQkN5VDhXYVl6RV9HVTZhYV9UNVgyQncyU082MWEyek9YaGM4RFBYYlgxSUc4WjhqYWxSZGU4M3JrLWY5V2Z5cC00WWpEV25IUFVndUFqM0NqdlM2SkZfRW82M1Y?oc=5",
+   "source": "India Shipping News",
+   "sourceType": "Media monitor (Google News)",
+   "published": "2026-12-19T03:31:14.000Z",
+   "category": "shipping",
+   "categories": [
+    "shipping"
+   ],
+   "places": [
+    "Suez Canal"
+   ],
+   "industries": [
+    "transport",
+    "energy",
+    "consumer"
+   ],
+   "countries": [
+    "india"
+   ],
+   "economies": [],
+   "severity": "high",
+   "severityScore": 7,
+   "reports": 3,
+   "also": [
+    {
+     "source": "Sada Elbalad English",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT2tfendySld0alY2RnFBM000bVV1TmxVb2Y3NkN3djdER1MzU1VXcGxwNjRlZHQ3c211aFRuNFBOYzhNWXdMSTlWQ0RCZHJrVV96Vi15OWpvWnJLcEozTTZoRDBPdWJ1alJDejctRlM4SmxFUDlHWmw5a0JvWUtlTnF0LXd3WjBmSFZ0cUhGU3YzdjFmSklaeFNMcEJPRlRR?oc=5"
+    },
+    {
+     "source": "Egypt Today",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNemNjTFhybWRVZ2ZSWnN6dFlZNVJEQUhseW5NOC0teHl1aGFNYnVTY2E0aXRKYUMzQk5lOExDMlhtX25teEpFZTgtVjNjOFhmb0dVOFFuUFN1VDMtdFg5N0E0OGlwR3MySDFoelg4Qk8wQ3NEUzZDMm1XOW5NVC1vQ0VoMTNfUFZ0d2lUWm9sTkJtSk90cXBucjFaN2JuMXBrcjJaclA4cjY?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "blockade-smashed-iran-linked-sanctioned-ship-transits-hormuz",
+   "title": "BLOCKADE SMASHED: Iran-Linked Sanctioned Ship Transits Hormuz SUCCESSFULLY Despite U.S. Curbs",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdlNMSE9YQktxZHJ6dU1BTVZ5YXd6N1A1LVZNTk5EbXliNW54XzgzNzBFd3pfZXFzZ3lkb0JSODAyeTlBcHhabFc4WDZRZXpyNEYwZzlfSUVTMm9tLTc4bldvSnY4OG1sQklWWGxFemlKR2ZIOGozWk9hYk1qbUtZaGhpM3p6RkFFc0VVc3l1UmhTMk5zMkc5bGw3aFlYVENtbk1sMUZZU2VHTDlJTjBadWVTajQtZ29lRXZ5OHFCWWZpVnlDVWxIMWZmdGlSbHNqLTB5Q0xpTGxkUllSVFU1ckp0andNYWN1SkV3MlBwVWJGbVp5V2fSAfsBQVVfeXFMTjRzM25oWURGYTRzUWZEOTRDb3NOSUVjVjU0bWhEOVh2WkdGS3pTUmxKT2dDLTlQbk03WTRBQ25YT2Zocm5Sa3NDYl95TkdhOTN3YWJ6TjVXa0FlcE1LRFVSWS1sVnVQQUdsbEpyZzd1bDc1VHl6NVF1QzZkZGVKUzN0TktyVHFzdnl1X3hqbXdsQlYxcHZXbE9xTXNYeG9ybl9tZEhnY3lVREN3RjV1Q1E4cEV0RU9XbFVacHp5eDg4QnRrdlQ5QlFnWVB4YkZxbDJNMEg5eUhrQXJ4SU9qdXlwc1o5UEE3SjRyWmNKRWFzQ2RkdXBXQ1lmUGM?oc=5",
+   "source": "The Times of India",
+   "sourceType": "Media monitor (Google News)",
+   "published": "2026-12-18T18:36:02.000Z",
+   "category": "shipping",
+   "categories": [
+    "shipping",
+    "sanctions"
+   ],
+   "places": [
+    "Iran"
+   ],
+   "industries": [
+    "transport",
+    "energy",
+    "consumer",
+    "industrials"
+   ],
+   "countries": [
+    "us",
+    "india",
+    "gulf"
+   ],
+   "economies": [],
+   "severity": "high",
+   "severityScore": 7,
+   "reports": 1,
+   "also": [],
    "assessment": {
-    "headline": "All 15 Indian nationals safe: Shipping Minister on oil tanker attack in Strait of Hormuz",
+    "headline": "BLOCKADE SMASHED: Iran-Linked Sanctioned Ship Transits Hormuz SUCCESSFULLY Despite U.S. Curbs",
     "risk": "high",
     "note": "Keyword rules read this as shipping chokepoint disruption.",
     "industries": [
@@ -201,53 +317,66 @@
       "why": "Risk premium on Indian assets"
      }
     ],
-    "at": "2026-12-18T10:16:56.934Z"
+    "at": "2026-12-19T09:50:25.441Z"
    }
   },
   {
-   "id": "zelenskyy-tells-modi-russia-is-blocking-india-s-black-sea-fo",
-   "title": "Zelenskyy tells Modi Russia is blocking India’s Black Sea food shipping proposal",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTFczWTk2VkJiMWNpZF9LWUNrQXNlcmw4NllvaXJTYThFbFVZRXM0SWlFQWVZUzFvaVA4R3U1dDF2UGdYSWg2ZEtWaHA5aE5Oai1PaEIzMmNjLW93UVN6OVZCOHhTRlVWYmtfYzhXYUV5cVFYQUhOWkFtUy1GdlRyM1plSDF4RmtxaHNnR1NPbV9oVjJZSmVIYjN1VF83Q0RqcUlJblhKX0FPY2NuNE5MZDRR?oc=5",
-   "source": "PRESS Insider",
+   "id": "us-sanctions-2-indian-firms-3-executives-for-trading-with-ir",
+   "title": "US sanctions 2 Indian firms, 3 executives for trading with Iran in latest crackdown amid war",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaEY2MWlKcVVhLTdEVVVzUGlEQ2NnUEQzazB1UjlVV3FoWDV1Q0lWakM2aDB2NXlVOVFOeWRYbG5BMVdWTFZRSVJ0U3F4dXJVWGdtSlZBUlZWd3cwVUFuZExoaVR5d1BuQS1VcGZQOTdRVUR4dFVkLWdfbUJ3WVJmYm95MGNUcGF0c0p5b2hPQ29CU2VYZl95Q3lMZ3ZkSmZNT2RoZTEzNDlpaktEQWhWUFJKR0g4RmFOSXdOV2k4NWdTZ0J0Szc1S2VWSVQ2RF84elF30gHYAUFVX3lxTFBlT0EzVk02bUtqZG13WXFwMDBSWFFWRm9UYlRxV2pfdHNnNGtHTTd0NTdwTFF3T2xVS3ZaWUtId3lEY2ROTlk2a01RaEVreVdpNlBEbWpvUFpoZVRETWphU19HV21GUUtHdlpmdElkdF93NERieFYyazRkdjBGbmhuTWpTZnhEN3hhaVBoakhxTFdybmxycFBySm5zeGNncmNZczBrbUdOY09HMWt5SW5PYS1SZkhKcTlpRi1SNTdQS2xvLXlSVm1CbVFIdm9hejFfX2NiU2lIdg?oc=5",
+   "source": "Firstpost",
    "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T09:45:00.000Z",
-   "category": "shipping",
+   "published": "2026-12-19T09:39:50.000Z",
+   "category": "conflict",
    "categories": [
-    "shipping"
+    "conflict",
+    "sanctions"
    ],
    "places": [
-    "Russia",
-    "Black Sea"
+    "Iran"
    ],
    "industries": [
-    "transport",
     "energy",
-    "consumer",
-    "agrifood"
+    "transport",
+    "industrials"
    ],
    "countries": [
+    "us",
     "india"
    ],
    "economies": [],
    "severity": "high",
    "severityScore": 6,
-   "reports": 2,
+   "reports": 7,
    "also": [
     {
-     "source": "Press Trust of India",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQeERPT2UxWVhHdUxyQktYbHhZb256NmlkV1YxdXJkVDZsWTVwWEs1YmNGc256TXdfTGpwQ21uS0ptQUNJUUw4RDI1TVk1WGhuZDgzUnhOT193XzdfV3YyNWJ4Z3pzS1NlUlZ2cGJGOS1BVjZpUGJFbFJWZjFpMW5fb0Z6Y1VVYU1yMzRiOEozUUlDY1JZUnhKQzhPR3VRYTJXWXlfcGd0YmI4VTk1d2I0VnE4M3doQnJNY3Ytd3JnS0xncVZPWkNKZHhNOF9vZ3ozR3d2eVNsWkdKejYwemlvNjJyXzEzMGhBa0JSNGRqM1pCUQ?oc=5"
+     "source": "www.oneworldnews.com",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd0xJRFpyOGh1cjRsQ1V2SVJSZGdwSEdqTDNqdExSQ3ZGOXVEVEVtdXVLYTRYTFpZRmpkS19rN21iejNKcHp1c2plc0JERHZEcjVIdldjY2Z0dUp4UTFmMEE2NU5NZWl3dFlIcjR3bVJISVhXdng0WHQ1Um5sQ2ZETmVoRlNQUzMwc09TX2thblBGdkJZQVliWGpidEw3TkN6RVVGNl96dUZaR19XZHFB?oc=5"
+    },
+    {
+     "source": "NDTV Profit",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNGx1cU1TQm5OTDVfMTBKTW1QZEZwMFJ1Vy03d05OZnlVcXZTandQX0xQYzIzOWZ1aXZGSUd1RGFJR01PeTcwRFpkbVFYZDRVZkZGV3FCc1BaTFRNUFBJb2NTM0c1MUQ2WVptNDZONFZJUmNXdkd3ZThTbHFTMG1IQ1phU1NUdUlIajZ6LXJtUlJLSUdsR0d6Rm9YMm4ybnRRa1NkbFJCdmEwT2MtUjZuQ0luaHNMQzdTa1ZoT3l3Zm4?oc=5"
+    },
+    {
+     "source": "News24Online",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYWVPYUFRNXQzOEtyNV9PRXVGcEwtaDNWRnJ4a1VHWVpkOFpyeWxkb1diellha05NaUFCLWZNTlZKQlg0Uks3SnVJcXlhcGQ1ck1qc2RXU3pMNUJ4RGlycm9iV01IOGVDZkZNbmNtSmlOQUF4d0EtRFpyVHB2Q2lwdTFEbmdZLWNjWXFlYmJwZHVkOFBzdllWcEZ3XzJDR21ZU1pndVpXSzMydGhqMllNcXUwQ1pveTdObldseGJB0gHCAUFVX3lxTFBveXVEekh2NnN4N3praTZ4TTN2eF9HNDQ0dll5ZmgtNG1nRzFqZ0pMamhSVkFQZDF4OFJIRHRlYTc4bXpyazJLWWNQVGtkVmF6NENZYTE4UUFpYV9Lb0tVbEswcW9jc2JqNVFHWXF1YjV3NW9PaW9UVGh1RjFsTXhKSlY5VDA3V2VWcW5yTU9IR09CN3RMR0xBOU9NcnZoT1ZXQ0FfMWpYOVM5c2FtUWxGODRheElxNXVyS3FLS3IzSmhR?oc=5"
+    },
+    {
+     "source": "ABP Live English",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRk1sLWE1eU9VLW1jS0p5NHJyTjg2c1J5WUhRSGpYQ2Nwa3IwOUFCNVNlQU1RS0F0d25fVzNHMWdJN1QxNVZTal9mMmRIOWF5eWdpT3ZqWXhONkJoR2hxTWViMFJrQ0hJSEtPd2txZXRFVDh3Y3Rjdk9aYXJaWmp2N1otZnlNTjI3WlhPXzZtR1ZDVHZnZVZWYjhuczlaUEllLUJtYXB6OVBnNk1Ic3RRTWJ0N055RU5kX0txLWhEVmpWVHd1Y2lyY3dUX0d2T1VGb1ZzMEprbTlGMjJVOHZtSDgyQ2ZEcE1tNXfSAe8BQVVfeXFMT3BLazNWTHBFT3gzellFbVAxV3dGR2Nlc1FEbVpwQldZSkNaNUFmMngwZTY3NHFycklRMGxOUndobkFEMjgxTUJMOWVmV2E4RjJ3ZFZDN2NGQnAyaktBMDlpWDB2X2hYVVYzN3E5TW8tQktlc2tUQnIxblRISGpWMWo2LVFCQWpMV2l6dzJHWjVzdUo5VHVCMGI0QTVtWXNVT3lpX2xQWFdscUluQW5jM2U5RjFTMWVvWWpDejYxc2VFYUxqQ0pINHpTeFVkcG9yUU1vT0tBYm5zVXZLU25BY1JoQ2d4U21jc0hNaHJzbU0?oc=5"
     }
    ]
   },
   {
-   "id": "singapore-flagged-oil-tanker-targeted-in-strait-of-hormuz-al",
-   "title": "Singapore-flagged oil tanker targeted in Strait of Hormuz; all 15 Indian seafarers safe",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcl96OEJPd0tPcXV4a1h4X3M1Y0FULVl6anloLXBDdkVWQ3FJN0NkM2I4ZG1iUzZ4SW95RnI0bFlCSUdYUHlMRUU3RjJEUkNYd2N1bXBwY0h0OXZlSVNHcTFkTy1WQWYwQVlLTzFoVW54OE93RkNFaWpwZncxMlFxeU4ydjJiQ2l0OU0yajRILVZ6b2UyZlJqeWxpZzFHT1ZkWWgzNlVVWjBqa1BWMlo1SEJkSUZmRDVWUDJaZmVzaVh2a01lVm5la3dyeW5objlRT2dCQnBSREpaRkRwQXfSAeQBQVVfeXFMTVNCd3RxXzZoVjVPTXpqMEFVSlRQVjVtd0ExM1FFSW1tRFBQUmJ5ajh0a1c0eU4wYk9rVUt4V3RKOVNLRlVFVkNHSmJGdloyOEEzZE9kcXM2ZHVJN0VSelJhaFhCVnNRV3cxd21qeEN0ckFrYXRuVERYQ3lxaXYwd3RHQjcyT0ozU05ZTE8xOFo2TXYya1hsVUZSQ2gzb004cU1wdDYtMDRhbHZfc0o4clJaS2w0aERPcDJoR1lTRXNsSlhac2pETUFyUUJGa0dIbXlxMDVGb19GcGtxQWVkWHJVWm95?oc=5",
-   "source": "The Hindu",
+   "id": "two-oil-tankers-catch-fire-in-strait-of-hormuz-iranian-navy",
+   "title": "Two oil tankers catch fire in Strait of Hormuz: Iranian navy",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Vck12eHZwYjRJOHh0Z1A3TFRsWHR6Nnk3MEIwZFhjeWVaQXdjSlVkM01scGxJYk1FSmt1VkVRTzc0dGpHNDRabUNoWQ?oc=5",
+   "source": "The New Region",
    "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T09:03:03.000Z",
+   "published": "2026-12-19T09:13:49.000Z",
    "category": "shipping",
    "categories": [
+    "conflict",
     "shipping",
     "energy"
    ],
@@ -260,62 +389,73 @@
     "consumer"
    ],
    "countries": [
-    "india",
     "gulf"
    ],
    "economies": [],
    "severity": "high",
    "severityScore": 6,
-   "reports": 1,
-   "also": []
+   "reports": 4,
+   "also": [
+    {
+     "source": "PressTV",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY3RoVTV4Y2ZCMXN3TThrUjJxN3lLeERkT3ExRjQxTDhTVFE0NHdiTzRSYUR6bFU4MEFqTWE2aC1RMzg4RXFTOGpEMlpYMFdjVWFEYWlLang4SlB6Nll1dldXVlYyUXVxWDB4d1BlaVR3MUI1YWZFWjI2UzJfZ3E3THRuaE9TcWlOX1p3YmhYejA3c1hueEdVVHlkY3NEb0NxQUdNQ1NOWUZQMHpGN05lbm1tSU5ra3ZmZXVReS10UWJzTThNS3FGOHdKWmZ6Zy1PVFZWV0gtcUJfRVhWMHc?oc=5"
+    },
+    {
+     "source": "The Siasat Daily",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ3k4SU9iSENZajJHMzdwOXc2UjRLVnJ2V3UxQjNpSkRsY2VuUzRSRUlnVUpxNWdvYnhrM25NSDBLZ2dkRFlkSWE4RFpaV0l6X01WWGpFQ3hfRVhKYkhxdjVaMUJ2R3FlMm9XTnFHcUtrU2VINUJtZ0RocExweUZsd3VtR3FrcDBVRjcyZkRmaTQ5bHNMbTc5bTlR0gGfAUFVX3lxTFB0UjIzT3dURnI1blRtYlVsX1d0a3pnQVk0aVdCZVE2TXpvdFphWkhGUl8xQS1jVU40aXNFcUt0UUdjaFdpSXg0aFdYNlk1WVpabXhKaE95V2JCNDY2UDgtWk8wRElRZ3JWZTJSbFEyS3FaZDZuNE9WTEk3R0ltTGZQTVloZ0FZd2QtQVhVbFlSZWtTYktyZklOcUNrUXdSRQ?oc=5"
+    },
+    {
+     "source": "Daily Times",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbElnV2U2Y3d3WWVhRGVub3d3TnBma0p3QWpSMWtYRGdqNUhRV0d5M3RlUkRYWFQtbmRSckxhRlpnOXMxNm1JM1k2SlNOYnp3dmdKT2RCMUI5LTQ2YXVKZUtSM01lZXZwRmF3OFV4bDVDeXR6cjlFX3R1QlhDSVFmNWxuVHdlV00?oc=5"
+    }
+   ]
   },
   {
-   "id": "four-tankers-hit-mines-in-strait-of-hormuz-as-iran-tightens-",
-   "title": "Four Tankers Hit Mines in Strait of Hormuz as Iran Tightens Waterway Blockade",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT1ZKbGRZUGFjei1vSDMzQzVna1VGQzlDZW5mNF9IM2RGZTdER292TERic2FrZHFabjhhYjkxX0dVVWx1SG5ZU0x6bGxtYjlWREFVVkhoWDlMSjJMTzFJX284eXZKdmUtUldFVTRxcFdFTldiZXVabk8xWDRfUk1oV2poR011R3RFUV95SkNuWlU2VjFESXJzRUZYdEJ2N19H?oc=5",
-   "source": "Head Topics",
+   "id": "black-sea-escalation-three-ships-hit-by-drones-near-romania-",
+   "title": "Black Sea Escalation: Three Ships Hit By Drones Near Romania; Russia And Ukraine Trade Blame",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZ1VyLXZ6Y2h1YVFtTzFXWWxZX0JCaGZvNVpQMmJ5R201azVRT2RrcDN4UXVIalpnYXZzM3J4anZoNXpYNll1ek9JWUktU3B3ZUhzbGtHVXYzMkh5aDBTb3NPWUFDU2VHTkhaZFJrbWlMdUV0T01lZlBXbjF6ZzJ4VTBqczB2bG5pWTU1OXpGZHVybTdxUG9GUzVOeUpzVVRVVkhjYXhzbUFmTTlTVExhN2hfOHdiTHFxV3ZfM04zS2lQYjJEMDFNSnQwMGFRa0RZZThuMVZrYmVDanBIb1VLT05TZW3SAeoBQVVfeXFMTmt6UWpCYW1pZnA2WnBPSDNUY1NNT3ktVTVNcTVsMkNQRVVUUDhOMndtcVdCcmw3eWNBYlRPamcwZ2ptTjNjZzdJVnpxU05NdG8tRFFmQjhKd2E2eDJiaDFuQmZxZVZlQ1AxSTFQcnVJS251SlhLRURzc3dySXIyZVlEQnl3VEpXbUNWaVRSMXRqdnJqbC1nbUhkcmRyQUxRQm1MN1VkUzRobmNUUnphU3JPeFR0aHgyaGhyWkNuOGVwY2tsaEhJYTdScW0tX1V3a19KQmZVQlhYbW9jaE5MX0haOHJlWEhMYUp3?oc=5",
+   "source": "Times Now",
    "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T08:46:00.000Z",
+   "published": "2026-12-19T08:52:14.000Z",
    "category": "shipping",
    "categories": [
     "shipping"
    ],
    "places": [
-    "Iran",
-    "Strait of Hormuz"
+    "Russia",
+    "Ukraine",
+    "Black Sea"
    ],
    "industries": [
     "transport",
     "energy",
     "consumer"
    ],
-   "countries": [
-    "gulf"
-   ],
+   "countries": [],
    "economies": [],
    "severity": "high",
    "severityScore": 6,
    "reports": 6,
    "also": [
     {
-     "source": "News24",
-     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNY01PRi1xbC0wWFB4T3RUdkdUYThGUWJvS0Q3ZlpLVzBJUUFnMnhBekl0Zk1CWEUwamRYbUI5RDhfOUZPb1RxREEtMThNM1F4RzNTblUwRVJKSUVhZWZvWEM1M09UWEYzalctdW5HdzhWUjNhaVBiTldQTDh0WlY3T2F2UzFQa3Z5TUFldmRsa2ZGeVo3T1RsZjlBczFyM3QwT0tEbXdZeTI1UDVuU0xjMWdRYWZWVnNSdE5zaVdCdnd6S3NYRDhuZjBDNGo0cDJXWkdic0taUEVZZDFiclFBVVM5T0gwYW85WW1Ia2puay1BWHVWMjdieGdNMzNMak85dEdOODhQTzZtellsdlHSAZMCQVVfeXFMUDJocV9EUXM2UWt2aTU0c1lrQVdYR1kzZGIwR2R1YnZvWkJ2U2FicjVRSlc0QUFWUVJ4SlhZaHFQSzdKQmNPM0hpblZiYUdzM1AzYmd5WDZuS0RWZW41Nldxd29QZjhuNEEtZ3RWSzl3THlrR2RtWlA1OWw1bHo4SnktN2dWV0diNDZHSU5kaTRiRFQwZTRUSnpka2o3QVItVF9Kb3hrM1FjaVVhVVc1LWJkeG1KQnBWWTJRUWhfYVJfbFRHUEJ1NHo4enNiczUtT1ota09MT3JtTEkyQUgtLWhmYk92LW5SOURPM1F6OXF6OXlzVnc4akdwUFhmT3FPWmd1RTZJWWh5T2luQkhpLUtzLXM?oc=5"
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjN1OGlNQktwY3hxZGJDUnJMX18taDU1ZVRIcHBoTjFDMDFVM1BCMlJTQk55QXktdzAtNmJCaGlKQTNlczlFR3lfS3NONnRUOHRiMXJfV1VqNjZlcEQwQWNlX000UGFJTy1VclQ1YXRVVnlUWUNRMm5MM3pXV1hxdWd3Z094VER0WUZMZlJn?oc=5"
     },
     {
-     "source": "Daily Times",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbElnV2U2Y3d3WWVhRGVub3d3TnBma0p3QWpSMWtYRGdqNUhRV0d5M3RlUkRYWFQtbmRSckxhRlpnOXMxNm1JM1k2SlNOYnp3dmdKT2RCMUI5LTQ2YXVKZUtSM01lZXZwRmF3OFV4bDVDeXR6cjlFX3R1QlhDSVFmNWxuVHdlV00?oc=5"
+     "source": "The Kyiv Independent",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbERPRlJiaV83dHA5ZW9XZTNYY1NRVlE2ZWRUSWJKdTFsUWtUZ0d6MzZkblo5S1MzSS1jQTJtU01HOGtRbTE4aTJBak5FN0ZRaDZCRGlaSlRqV3c1Z096WmJ0czVwMko3YkdwQXNBb0FCOWR4M3dKMHRicldfdkpqNV9IeS1LZw?oc=5"
     },
     {
-     "source": "HUM News English",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNamFMWFZyd1p4Uktzd09FVExPVXRxN1hzV1NXZDZPVGJoalpoZDdTV2lqSUtQeW4zbXN3VW8zdGZZZ25OWDQ2czM1T1RidjdyUzUyTHp1M3BUM1Q0UnJRd0JRTHkzQm8wQU5pR2xaV1VJbndlZzRpaktlc2pneG9VYWU3OEhyRWxFMVlfc3dUakdLWUx4RlNIbUlrWGcya1V3ZVA5LVM2NGJjTzRCSU9wTUl2UULSAVZBVV95cUxNM2tUX2xfV09TbE5HcVM3Sl8tQWdHLUtYSGpoZmp4bF94UFdpcms4SkFWaElhRXJWZmk5djFQYk5yREU4VW9ra3VtaUpYWnh1ZjBSSWFkUQ?oc=5"
+     "source": "Gulf Daily News (Bahrain)",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Hc2tqaWhyWi13VE5JUHhyc1UwMFNMRHdLZ2tndXNBWjR1V25XRGxZLTRyUjdoSU5oLS1Kc2VzSmNYSVhOU0hkcjlldFYwUGR6aHNPa3ZmSTduRlFSS1pQZHZtYjU2SThPcS1mdV9EY0RpTGdsZFE?oc=5"
     },
     {
-     "source": "Samaa TV",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUjV3aTdBSXE4QkRPc1AwWTFabkpaUDh4Vm1fRzZncTl2aU8xc19BLWJ2b1BCNzRXZkVFbjRtUXlZeW9vSHh4dVlQTEtmeUVua2ZSdVBnN2VfU2JPclZFejRUaFBXbXdRZXJkRDREblI3NkQwclY5OGUyaFMwMmVBR2Q0TWdYY1ctZkpISkxaeTlHM3NqY0E?oc=5"
+     "source": "Arab News PK",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUjRaSEdrQm0tV2VFVGRSMElicEpvcldBSWxfVXhoNWdZU2R5LXVKcG5GbGpLQUh1NWhESFBNbjVtQmJTQmJ0alplYk1MMHVHY0FlZlphVjJtOEFkWHNZSGtyb1B4VG9zRmxPQnF4S2huWmZ6b2Q1aWVVSXd1ZWN4eGtpR2t6NnN5X0RyWThQWkd4WDg?oc=5"
     }
    ],
    "assessment": {
-    "headline": "Four Tankers Hit Mines in Strait of Hormuz as Iran Tightens Waterway Blockade",
+    "headline": "Black Sea Escalation: Three Ships Hit By Drones Near Romania; Russia And Ukraine Trade Blame",
     "risk": "high",
     "note": "Keyword rules read this as shipping chokepoint disruption.",
     "industries": [
@@ -362,87 +502,21 @@
       "why": "Risk premium on Indian assets"
      }
     ],
-    "at": "2026-12-18T10:16:56.934Z"
+    "at": "2026-12-19T09:50:25.441Z"
    }
   },
   {
-   "id": "can-india-help-end-the-russia-ukraine-war-and-restore-securi",
-   "title": "Can India help end the Russia-Ukraine war and restore security in the Black Sea?",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPakNKUjZzcTBzcUhLVnpZam1TaS1pTVY2Zm5XLXYyU1dPOWpwd182UmxqWDRnT29xVXBUcnRNTEFSR2p5ejRPdFo3MmsyeFd1dUlpeFhQSjhzbTFuazF2OGh1UmpwMWN4X3ZGekRCT0JZR3lOeEhEZjRlbld1YUs1cjgyY2lwNnpFXzJNRE9QcEpOZlpYbDR0enpYYjdUM3JGZFE?oc=5",
-   "source": "Latest news from Azerbaijan",
+   "id": "eu-appreciates-india-s-efforts-to-ease-tensions-over-black-s",
+   "title": "EU appreciates India’s efforts to ease tensions over Black Sea shipping routes and ensure food supplies",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVlNGSXRlaGlvdjlqanFLRFFJQUI4MnRvem9XQ2o4QURqWHFOSkRmU0hpTThiXzJyblFNNjBzcWxDdVpoNGlBU3M3QlUtVTA3djl3T2FPcUhWUmcxUVNlMzZuNTRwdnQxX2lSQ3l1cU9ha0JYQTR5TXgwdnN0Sm9wb2VEbUg5SDYwY3FURlVXalRkV0d0LUxpcW5KcHZsandNWEVybE9Eb0JkWjc0Q0JZTkJlaEdWaFZsLTZQWGctY0ZHc2FoMm1J?oc=5",
+   "source": "News On AIR",
    "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T01:07:31.000Z",
-   "category": "shipping",
-   "categories": [
-    "conflict",
-    "shipping"
-   ],
-   "places": [
-    "Russia",
-    "Ukraine",
-    "Black Sea"
-   ],
-   "industries": [
-    "transport",
-    "energy",
-    "consumer"
-   ],
-   "countries": [
-    "india"
-   ],
-   "economies": [],
-   "severity": "high",
-   "severityScore": 6,
-   "reports": 1,
-   "also": []
-  },
-  {
-   "id": "china-houthi-deal-beijing-traded-red-sea-safe-passage-for-ar",
-   "title": "China-Houthi Deal: Beijing Traded Red Sea Safe Passage For Arms Parts, Report Says",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa05QUlRkaEZWSlhxWU1yZzkzalY1RW10aDhqbUxjZldvVFZQT1VtVG1kSngyVFhaa3hhcURWV2Y4MnJUa01PZ2h0enpwekZYMkdJeFBmZ2hYbmpXSE1Ec0lVWmxKdjdlSUVBdHR5dklpMUFOa0VsMzZ3VkRBb0F6ZmptUmkyRVdPTWpKWXdOcEFJUG5uSDFKanhOTUhkbkRzUXlkdmdYTFB3N1JIZHJtSjJLeENXM1VoR2h2aklweTE1Q05vczhHV3NJRFTSAdoBQVVfeXFMUGtleWdjN0M4VTFLLUdDTE9KWmFUQk12U25EN0ZyV1ZlamZreHFwbDNTMEd0WGd6bmNpUFp4ZGxzSW9EU25aR3g4a05lVXIyQ0tGNVpiZl92S3hqQlJwcVFjaVB6ZnEzcDVVRFRaejRYLTNSSmtDNUt1Um81b3hKcmxsV2E3cktPaXhiM21mUWgzbXpPZXpPcDljRnZWSDdoZk9aekRMMndfZElPU3NjOXJHTDJXQUZ6dkh0djdNZTVVcGxZbVVkX1FWM3d6U0pUZW1OMlpsU3h2NGc?oc=5",
-   "source": "Outlook India",
-   "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-17T19:14:34.000Z",
+   "published": "2026-12-19T08:07:58.000Z",
    "category": "shipping",
    "categories": [
     "shipping"
    ],
    "places": [
-    "Red Sea"
-   ],
-   "industries": [
-    "transport",
-    "energy",
-    "consumer"
-   ],
-   "countries": [
-    "china",
-    "india"
-   ],
-   "economies": [],
-   "severity": "high",
-   "severityScore": 6,
-   "reports": 2,
-   "also": [
-    {
-     "source": "gCaptain",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSlV6bnRxZ2pNbFI5eXdJcEdVUmN5dmRWV3FGeUh0WE5VMVg4RXotVGMyUDdWSERiNmxRQlJneTVwa0JLMjNIOV9yNzd6SXJ0QllCV3ZWX2drNFQxWGlZbl9NbjlfSlJkRmVQTWNhV2JsVDNLOVRadzQ5TU1Tay01b3VyVmhXVzlLVUE?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "pm-modi-invites-zelenskyy-to-india-as-ukraine-seeks-support-",
-   "title": "PM Modi invites Zelenskyy to India as Ukraine seeks support for Black Sea food exports",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT0oySU1VR3hvdzhsY3ZBTHhRNHczcE95OThOZTYwa1k3T0tmc1dTQjAzUDB1QkdYTTJldVhpU195dGE5T3E4MkJfbk1nRUkxUWhIYTk3eDlIbUprUUlfVklwakVhbHNBNl8xLUNZa1V2NEZGbnpZUHJHWjFKbjFkQ3llaW9Dam5VZGNMcW1wVUNiUnpGRTM3ZGtyeTlRaUd1Sk11UUVZelpnSGNXQkNnb1ZxeF9GY0dXVkdEag?oc=5",
-   "source": "Open Magazine",
-   "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-17T13:42:54.000Z",
-   "category": "shipping",
-   "categories": [
-    "shipping"
-   ],
-   "places": [
-    "Ukraine",
     "Black Sea"
    ],
    "industries": [
@@ -452,6 +526,7 @@
     "agrifood"
    ],
    "countries": [
+    "eurozone",
     "india"
    ],
    "economies": [],
@@ -461,47 +536,149 @@
    "also": []
   },
   {
-   "id": "india-expands-global-role-with-trade-deals-and-black-sea-pea",
-   "title": "India expands global role with trade deals and Black Sea peace initiative",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSmVVUm9FM3JrR1hmYV9Dc0ticlc1aU4wMEs1dHJpOUgxbHhRamVoLUt4YkhqN2lNZjFEdldCWjUxN05BZVFNWl9lY2pnWE5IdDhxcXBNQXlIMmhpQVpVNWYyYVRtV3pHcXprSDhBRFByWE94alpSRzU3Q2FCamF5NXNmV09ocm1TMG1YTHFKdjJyMHJFZkR5YW9MLXF6NGxrbjY5QTBrM3NrTDZUdk5RdEZB?oc=5",
-   "source": "Newsband",
+   "id": "us-sanctions-indian-firms-in-major-iran-oil-crackdown-across",
+   "title": "US sanctions Indian firms in major Iran oil crackdown across seven countries",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSjhCRkRDeHdocUZvQXV2ZkNXcGxNLWNTRkJlYXVmQ05ocEY2cXF6WVE2eldjdGRsWGg5R1lQbEZ2XzhEMU1tLU00c2J0QzlJaldaSktoQ3ZYWVplRlpNVVVQN1cxNHVPMm8zR1VWTHlraUROOV9hSTRIZUY4cjdhNjJIS1YwV0VYb0hIcmRtUHpSN2loS3VOdWpYcU5qVDB3UWNzbG9WeDZPOGxkbzV6NjF2bE5FYl95aUHSAb8BQVVfeXFMT0JoN21wSmZZR3JDTjhXcmI1R0RET3VPOVRBQXpnQ0RCMUdPMFNFZ0ZjOFZJMDFJUmRNckIzaGJMclNkeUdHZmNxRVZIM2VQdkNhOEpwak84X05DUWhtcU80ZGxnS3RWVjlvQnpwS3VpT2dnRFBqXzBWZkJhbTRDNVNNR2hvUmVKZkZTZmpzUm55REFhVUMzbzVyVjhoZnQweWpNQy0wZFJQMGdtNklFeHRnNm9MMWpwb3hZeHBQZWc?oc=5",
+   "source": "Free Press Kashmir",
    "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-17T11:57:56.000Z",
-   "category": "shipping",
+   "published": "2026-12-19T07:41:15.000Z",
+   "category": "sanctions",
    "categories": [
-    "shipping",
-    "sanctions"
+    "sanctions",
+    "energy"
    ],
    "places": [
-    "Black Sea"
+    "Iran"
+   ],
+   "industries": [
+    "industrials",
+    "tech",
+    "autos",
+    "agrifood",
+    "energy"
+   ],
+   "countries": [
+    "us",
+    "india"
+   ],
+   "economies": [],
+   "severity": "high",
+   "severityScore": 6,
+   "reports": 3,
+   "also": [
+    {
+     "source": "The Times of India",
+     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSmtJSWJRUmVXU2Q3TERKSThaS0o1UTBXZnZvTEFRSS1DUVQ1a1ZqYW85U3pKSjRCaEY3UzF4SzVCblBfU0NTSWt6TTI1SzVudFdoT0VTLWlObENYRmFqUmlhbTFMWTB6TkVZUTVYVWYyMUpiOGN1UGtndXM2Tm8wUlFSTktoWkRTeHphdEt5Q1J5TjFuOUpwTUNUUS1kRDkwWE9WcmdXNWRmVEc4X2NfbEkzSS15LVdhX010UHF6c1B6RmRySVh1aWdWbmVLUGUyTDFDMXNVd1cyQ0RvUUZPRGY1T1l0bHpQN0hGQ09ERW1aM0V5aDdOaHJSQ1dnemRV0gGGAkFVX3lxTE5tSWs5c2dUVmJwSEpCX2FlcGVRTTMwZWZFUGx4VWNmYmdQMEJ1ODRlLTQ2ZWZqNFdKclFXdy1OV0FqaDJXSzd6NGNOQi14T1RKWHpPUUVFdnZxVjNNYVJ1QWgtSW5HQ25iWkkycEJNNjZRY3h2MVVaNUV4cElfM1JvblBiNTVCMGpUeGM5Y2pQR3pVNndhVy1QNjhSRnc1WEpUWHh5dFZhM2ZoWkZadVhoeU8tdzlLUGE0RXczQlhaZ01rcllBeTNMVHJVNGFpSk5ZejY2UHFjdU8tdkp2Y2kzbXBHS09zWFNxMW9icWFtUG5yd0ZYWV92dy0yVkNnZW9zeXBWenc?oc=5"
+    },
+    {
+     "source": "Moneycontrol.com",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMXNzcDR0MXc4MERWckI2VW5kZ1Jjb0VrNmdXejN3R0NQcDU2OG1FYWszZ1M5WXczcDZmb2U0SzE1Tk5uU3dFREE0RjY0b01NaFBOb2FpNXlvaU96ZzRvZnFXR0RyQUM4WXNLMWwzakF1akRmQ3Z4MTgzOHB2b3Z3d0pVaDVvcHJrLV8ySXA1VnNrWHREUktadWQtUmxpTWliZVFvc21mU1BjckdoMHBjUmxUWGl0cVFZOXBqOXA4cGI4R0F6b3AtNHJIelZTX1pYb25iNDV3X1HSAd4BQVVfeXFMUER3QzN1ZS1WYXRna0xnanI4UjdJNU5oZXBoaVRVWnhoZndWS2R1bEpwX0NhcHk0QTJ3TmlCRWFaeDR2dnFVTzZkanFEN2lxM0Q2UUNiM1VlYnFUWlo5Y3VPLVhBZ21MX3FyRjI4NW9ZT2U2ZHpWRVc5V0tVdWk5UlhWbGltcGZSVnpOcmJOZTdGdWRKQU9DR2N6V3g5ck41SmhHT3NXSTFva3oxRDc1SFJ2MFZPcS0xbktVQklNYjMxWmhxOGxhR05aSzZTNXMyYUpSRExoM0x1UGd0LU1B?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "strait-of-hormuz-attacks-drive-oil-tanker-insurance-premiums",
+   "title": "Strait of Hormuz attacks drive oil tanker insurance premiums higher",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM0tRT2VIUXZvZ3Q3RWx6dlBxWl9PLWptRGprN3k5UWhfSFo1QkQ3TExoMnRQdVpoTUt2SloxX0xTSWhCcGZnOUxVZ3R3ZGZPTS1YWHFIR1o1bjdxZ202anh2TEFrczhPUGcwRzAydkFnS1Vmdjhyd2M4LWhZZXZ4aUtOdW40SlFLQjBLZWdFX2JUTFQ0RXVOeWRMNHdNTzRjU1RkQ2tNbDBsT1lVeExGQ2NrTklPdw?oc=5",
+   "source": "NewsBytes",
+   "sourceType": "Media monitor (Google News)",
+   "published": "2026-12-19T05:23:33.000Z",
+   "category": "shipping",
+   "categories": [
+    "conflict",
+    "shipping",
+    "energy"
+   ],
+   "places": [
+    "Strait of Hormuz"
    ],
    "industries": [
     "transport",
     "energy",
-    "consumer",
-    "industrials"
+    "consumer"
    ],
    "countries": [
-    "india"
+    "gulf"
    ],
    "economies": [],
    "severity": "high",
    "severityScore": 6,
-   "reports": 1,
-   "also": []
+   "reports": 3,
+   "also": [
+    {
+     "source": "cwibc.co.id",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvUWxTOUp2LWVvdU1lekxNSHkxUVctS1NEczJsNy14WFllQU9QLU52ekZzaWZLUlRvSUJLLWpfQXliYW00OHo0bkxJZ1VIVVU3eW15WHVweVc4b0VDS2s4WHdWRmMxU2VC?oc=5"
+    },
+    {
+     "source": "gCaptain",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRE1XT0xjOGlIMTNTOWd1anNFaV9FSHo0a0VrR2hHblkxUkIwRWNZczRUQVloZ1k1NDFIM1ZkSXpmNExZRTViNGJMZDZwS2NDQ25hc0lWQThVamZyU0lKQzZaNnpSUVBZd29yMXlnLXZlbUJGUmUyN2tERDVRR3VnYU9temcwa1dLdVE?oc=5"
+    }
+   ],
+   "assessment": {
+    "headline": "Strait of Hormuz attacks drive oil tanker insurance premiums higher",
+    "risk": "high",
+    "note": "Keyword rules read this as shipping chokepoint disruption.",
+    "industries": [
+     {
+      "id": "transport",
+      "score": -2,
+      "why": "Freight, insurance and fuel costs rise"
+     },
+     {
+      "id": "energy",
+      "score": -1,
+      "why": "Fuel marketers' margins squeezed"
+     },
+     {
+      "id": "materials",
+      "score": -1,
+      "why": "Crude-linked inputs costlier"
+     },
+     {
+      "id": "consumer",
+      "score": -1,
+      "why": "Imported inputs costlier"
+     }
+    ],
+    "economies": [
+     {
+      "id": "fiscal",
+      "score": -2,
+      "why": "Oil import bill swells"
+     },
+     {
+      "id": "inflation",
+      "score": -1,
+      "why": "Fuel and freight costs"
+     },
+     {
+      "id": "rupee",
+      "score": -1,
+      "why": "Importers' dollar demand rises"
+     },
+     {
+      "id": "equities",
+      "score": -1,
+      "why": "Risk premium on Indian assets"
+     }
+    ],
+    "at": "2026-12-19T09:50:25.441Z"
+   }
   },
   {
-   "id": "is-trump-telling-lies-on-india-us-trade-deal-has-delhi-reall",
-   "title": "Is Trump telling lies on India-US trade deal? Has Delhi really agreed to zero tariffs and $600 billion in purchases?",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdnJfZFpXQmdHakd5X3J1OGpmbzRxalBEWjRjYnZ1d1gyeTlvcjhUalVzX3RKTVd1TzN0emotX1NoMjdBNFA0dFFrR1AtdGtoMVZJWFVSeDdVUGhta1RhdVRLZ0p4UTFlWk9mSzhFMHlEaE1YT1A1cU9WUGNYa0dsSVlOX3FwNnlaYTdua3pfYU5rV2tPMVBwY2w0TnhMb2pXbjUtOFF1R3F1c0lyMnk3U2J1QlM4eFJCYkZpNk8tcWNIZ1cySW5Z0gHMAUFVX3lxTFAtVmVmYlF1aVVjQi1MdGpFamM2NlpZaGhlRHFUTnBscTlmNVdFNUpKSGQ1Vk5OQm5KWURnMmlpRWp2VnpwXzdFdGR4bkZQNTJzTE14T3BmZENOVHh1NnlWc2tFWGc5bzd3Sm95dW45S1ZhVWkwS1JFejZtS0drLW5jeExzVkFSYlVfblFaVF9TVkE1NHJTLUZuWGtNbTlkWmhPNmdFSVFjX3NCUFB3Y19CelQ3SzJpWHRpNUQ4ejVkN1lHNEdTUmV6cXFBQw?oc=5",
-   "source": "DNA India",
+   "id": "us-sanctions-2-indian-firms-4-executives-over-alleged-iran-p",
+   "title": "US Sanctions 2 Indian Firms, 4 Executives Over Alleged Iran Petrochemical Trade",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSkoybGo4R3paajNNYXVLQlR6SFVIaXZpT1dvMlNqMWFjLUZNRy1iU0lMNzVILXhaeU9jcTJKR2ZsblVFcnhXWGJ5bV9PS19MVW03ZFJjT2hMUDVvYm9DUzdzUkk5dmM2eFZhWm9sX3J0dWFWMzFpb0dPUWtGNnB5VUFVOHRRcktlLVlwMXBDQjhXUVJDS2g5aHBPbUt6QlRIblZNZzNnRWJVei1PdklkYmJER1ZYajV4MWVfWURHUQ?oc=5",
+   "source": "Oneindia",
    "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T09:39:19.000Z",
+   "published": "2026-12-19T05:14:52.000Z",
    "category": "sanctions",
    "categories": [
     "sanctions"
    ],
-   "places": [],
+   "places": [
+    "Iran"
+   ],
    "industries": [
     "industrials",
     "tech",
@@ -513,35 +690,230 @@
     "india"
    ],
    "economies": [],
-   "severity": "elevated",
-   "severityScore": 5,
-   "reports": 13,
+   "severity": "high",
+   "severityScore": 6,
+   "reports": 3,
    "also": [
     {
-     "source": "The Week",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVFUtZjlXRTY0NW1OODJzNFRDYXhwVkhxU3hHM2xkdkpCdUpBQmtidXVlVnpjd3h2bmhCM1pMRm5qNzRFb2gzbXJWQWJQVDR1aV96SlotNHV5SmVMMU5yaTAwV0tUWXhNbFZDSWtiT3VEaFo1Qy1PNGNuZTJsMTktMWxZQmoyUnl3Ml9VeWVNSGNHR2_SAZgBQVVfeXFMTzlEb1N6bmV0U3VLbnlZQnF5OEtBUkpQdFR0U200RlRteVJFd2FsQ3FoWjZfckpJQ0RLb2x2dGl5b2FPVG9pZnlQem01NFBiUmViSHYyU193UW00ZGE0Um53RWVfSUlYTTlwOVJGRVBhVmpqSnRkMzdMRktZa0p5c0JERFl4Y2lMR2c2ZlRCaU1MaU1VazlkYVU?oc=5"
+     "source": "The Pioneer",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeDFpSzRPeV9zcHdCU1ZHQWRpWi12X2VUZnpZcFp3b0V5c19RUk9pWjhVWDNMbnA0YlB1WkZQaGpqUXJKdVhzOVJJRWV1Qmdza094Q3dha0V1RkdRNDRIMlB2LU8tZVdLQzh2VnZrN0FBSThDeDJjd3VzQnZKb096akJLbEQxQlg5N0JnUjQ4cjA2STZFOHBwd0VWeGVjSW9scEQ3NElyOG1IeGdPdXFnRXpkQ0ZOR3ZMSDdz0gHIAUFVX3lxTE85ZHhKRG80UzNIQlFFT1g1bWc4OEhSWXY0RTRTWV9EcXlHSVEzQ0hkTHVVT2V1V3A5and3aGpmdi1iSFlhT052V19aMm93SWZyN2VHS3MwUUszZnJZdXI4NEVSX3Q0S01NMmkxeThpT3A3MjZBNS00SDJCenp4d3p3bkQtejZoVUhvRUdyOHZfX3haYklaQ052TVA4WUg0SXJOaVZwS3pCb3NhVmtTXzZCRjJjVzlzTlItVWszN2pwT1IxV0ZodnQ2?oc=5"
     },
     {
-     "source": "Dailyhunt",
-     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOMHdOUzZndHExcFA0eHpxVVdhTUd0Rmg4MjRNcXZtN3NGN2tQaEMweENrU1hYQlAyUVUyTVN0T25sbXY3M3dWWjJrOWpqXy1mSHNFZ3Z6bklOTWJxT0h2V0kzcHNoYTVYXzBpV09OazNFdnRoangxaTRKUkN0blZ1d0VMSnhyVVNaQUZqNDZ6ZFEwVGFVVGJOcHZVT0JyOVlLUldidEw4ZXRqLTNNM182Q2xZUWxIZkZ1N3lYR2o0SGVIdmRXNWMtaHoyQUJrVFU4YUdjWm82T21OcWlwYk9mOEVEdUlPLTZ3OEhxbm1BZ29ZRktaTTczSjRHcnJ4TURmMG40ZTRseC1hRjZzTHE5V2Zn?oc=5"
-    },
-    {
-     "source": "Construction World",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQlhDU0ttQ0NFSE9ndFlwV1ZNNFV5LWdSbUpsb3hwWnRvc3ZVcGt2MXRsQzhQSDg4SXNYR2hnWHN1QnBmZVhMRUhQOFc2QlJzVmZFdUlUQmFlNndMUFREZWh0cVR4U2oycGtaTmtXMU1jRU51Q1NsU3ZodHF3R1pvNGVlaVlGeW9jakt5a05xYXJ2MWhoUGoxdjBLYnpGU00zMXplbFU1WHhmcDcwclBFWnFtbFE1Um5aeWptLVBEOWZmVXR4WVN2eQ?oc=5"
-    },
-    {
-     "source": "ABP Live English",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQXI5OUo2MWdlS3k1MjcyWVBiNGJwYTd5aDliS3NlYXBpM2Y4SlJhcERhZ0JqWi10aDdad0c5bUdtUjhXNHRhY083blZ1RFpidnNzQ1Z2bm8xdkVRSllFUDlPUlFZN2NnQnhiRktpUktvUkxnLU5PdjlUWmNfLUdaX01yRW1nQTc4RkhLRGVndk1Wemxxa1FoYjZBVk9mcFpUZzBoNl85ZFFOUGhpY3FWbVhXbEXSAboBQVVfeXFMTUhSRlBVbm52YWdlWWFlLTU0VFNkbjNPU3lQeUhPamRNdzQ5bVdGTV9RQVNidGZPUG9JZ21vUXlpb3hKeTRwVHU3dEQwQlU0elB3bXdTZ25uaC1aUzNodVVZOGxITUI0WWExc3dISmlNX1pzcWF6Qy0zQUtZY3A2Y1M3UnU4RlFHb0t4bWpRNjRwVjNCbFNkMG9XV1VyQ2VBM1g4MV83NHZRVl80VHRVTmo3UUllaDZZNWZR?oc=5"
+     "source": "Odisha Bytes",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX05xZjhCc1hxT0ZIQzJZckxhY1kzeVdJLVNSNGhQMmVKMUZtdTAtR1BaOXVvbkFVX0l6ckRBblozUHJjUjBnaTd2emtkS29Uc2xEbHh0d3REbnRXc2JUNHFCZW9mV1pVSVZmdjdNZGItVDAzYU1hNC1oZ0lhWnFQR0hYdmFZUm9haTh0eEN6cnBZUTk3MzJxWm9BNkUyR3lYcER4MFIxajEyUERQQnfSAbMBQVVfeXFMTkU4NkJEY3Vuc0Q3cUhIbWsxTHhJVDVINWRIbU1ERWdIVlRrY3VRNHpIVFJnTlk5Ry00TFI3N3hmUjZVRURXdG1oVDlZYlBMTHM0T2JIZ0tBSC1RNTRVT2pMdWFBMVFnWVRMd0V2OWVOMnl5MTk5YjRLTndUY2p4R09lVlFYYVUzalkwM0lyb0xOYVpKZjU5NEhsY1lRMWtwTURERGt5MDAtc3htREdrNU9xT00?oc=5"
     }
    ]
   },
   {
-   "id": "kremlin-holiday-truce-to-extend-to-the-black-sea",
-   "title": "Kremlin: Holiday truce to extend to the Black Sea",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRG4yNWxadkFaRjFqTXlacmZKbWVjRDQ3aDhRRUpmX09rOVN0Q1B2dXNvaVRxNEpLam5sWXVzZnU2SGtPLWNzeUNwNFprRFY0Y0lhYnVvMXVrSWlydVFDSk9YMHNSS3ZaQU1pb29tc1kzc2szVFQ0SVhfaXR0OElrOGswR2VMR2g1ZWcw?oc=5",
-   "source": "Baltic News Network",
+   "id": "iran-s-hormuz-trap-shakes-trump-s-strategy-us-forced-to-remo",
+   "title": "Iran's Hormuz Trap Shakes Trump's Strategy; US 'Forced' To Remove 9 Tankers From Sanctions List",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUExXbG50YmstRXNxNXRjX1BhamdxNnpGbFpGMlFMSm4tQVVuQ3dHMTNqbnp0SW5KRW9oa25WZzE4WmZoQ1BNRHRxdTRhd1hLSzgtUHN4eXM4b28zRUNONXRBdlBOVE5XOGVWT1FvRmVXVWlLNVROeTA0WmNIbG5yblYtYzllVVpKUUFWQWxNUUZJN2ktUmUwX3h4MnN5RVFjWlJXTFB2MnoxS1dWdlRKLWxzLVh4TE9qRGVFNXMwZWVEaUdWWDRkc3pXTldiZXE1Z2I5eW5ubFpxWVcxOWZyeGI3OEFxRWZaY3k2bzBYMThTbk500gH6AUFVX3lxTE80b0hITDlYOG1pS2czT1BYSzJadlpGVFVBYWpCTUliQ2FtaGxCcE5ZYmgtWVVZb0M2Mkw5NkJRekJLTFhkTDNrbGYwZ3U0WXZYejkyN1plX3pqcHNzR1BXWEhCSXNteUdiRWxsamoxYklKUWR0TzZnWllMdWp2U2RGSV9RRjZPSWM3NDU2Q2pXS3dZc3I2MEc4OTJBcVJnNWsycU1GZkg2Zk9VYTNRaVlsNzhsLTdLZkFLZHVIMGo2RkJVNDVsY1JJamFGQlQzSTdRcWl3ckxDbzdnZC1Cak1tVTBuUGJjcnZKMk9uaEF6NmZ5ZGV0N1VybUE?oc=5",
+   "source": "The Times of India",
    "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T07:56:32.000Z",
+   "published": "2026-12-19T05:02:02.000Z",
+   "category": "shipping",
+   "categories": [
+    "shipping",
+    "sanctions"
+   ],
+   "places": [
+    "Iran"
+   ],
+   "industries": [
+    "transport",
+    "energy",
+    "consumer",
+    "industrials"
+   ],
+   "countries": [
+    "us",
+    "india",
+    "gulf"
+   ],
+   "economies": [],
+   "severity": "high",
+   "severityScore": 6,
+   "reports": 1,
+   "also": [],
+   "assessment": {
+    "headline": "Iran's Hormuz Trap Shakes Trump's Strategy; US 'Forced' To Remove 9 Tankers From Sanctions List",
+    "risk": "high",
+    "note": "Keyword rules read this as tighter energy sanctions.",
+    "industries": [
+     {
+      "id": "energy",
+      "score": -1,
+      "why": "Refiners lose discounted crude"
+     }
+    ],
+    "economies": [
+     {
+      "id": "fiscal",
+      "score": -1,
+      "why": "Costlier replacement barrels"
+     }
+    ],
+    "at": "2026-12-19T09:50:25.441Z"
+   }
+  },
+  {
+   "id": "us-sanctions-firms-in-china-india-uae-pakistan-over-iranian-",
+   "title": "US sanctions firms in China, India, UAE, Pakistan over Iranian oil trade",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQTMzWnBaY2x4SGJ2YUJiSUVOVUFhZXhNUF9GbmNoOHFUUi10SmhZMzFuc2hzSkNlU24wMTVOdGtkckVQYmt5dndsbDM4RFVDbi1Vdml4R1g2dFZqdklkTzRTMXpwRnA1UmlaVk00TVVjMVlCSzVxd29HUHA0Qlp3TklPb0VMZmh6UkZCZWl3amtkenBzRkxTY3dxUjZOTF9SeXctV2hkV2sxcDhGYzdXcUZmWQ?oc=5",
+   "source": "Daily Finland",
+   "sourceType": "Media monitor (Google News)",
+   "published": "2026-12-19T02:14:44.000Z",
+   "category": "sanctions",
+   "categories": [
+    "sanctions",
+    "energy"
+   ],
+   "places": [
+    "Pakistan"
+   ],
+   "industries": [
+    "industrials",
+    "tech",
+    "autos",
+    "agrifood",
+    "energy"
+   ],
+   "countries": [
+    "us",
+    "china",
+    "india",
+    "gulf"
+   ],
+   "economies": [],
+   "severity": "high",
+   "severityScore": 6,
+   "reports": 3,
+   "also": [
+    {
+     "source": "Lokmat Times",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSTRwa2w3Qk1nbXJXV0xVcXhSZU0yVVBKcmllTDNUNlVMdUthbmd4Wms3VERaaGtySHFWaU9vZjF5MHFBNHRkeXJUb3FwalRuVUNYRkJEb3lMLUFQVmxEOHBSSDNmQmNBN0pONUFqdE1ZSmt5NTZoMURvQnZsQnphcjFfLVUydk1tMG9QYlhNZjJDaXJLa2lrcUM2VXQtV3ZrcHp2dGhNaTFkOW9uQzFZc3p3UTdfNnBWYnBiUWVqZE9aeWx3UUVTUGZUY1MxWk9WNlHSAdcBQVVfeXFMUHBmYnZTcTQzQVltbGVHem5QeDdHT01Ic0ZOWV9oOGNuSHlvY0EydUhtVndrREh5WU83YkZoSWRJSmZIall5UHc5QVlqX0UzLWh5STA4Z2xudG80bjJJMEdZWGlFcVBXRjc2VC1oVHpFakVWUWo2Y3QzZmY3dmxycGRVNFZETFRHdWo3SzJ0NnZnQU5hc3ZVSUh3eVVnVUpuanJaVENvdnpJTDQ1Zm9UbUtxZkFFbEZ5Z1RDdlhiTXpjbFJtakk5eFJhVHpBZmFRc3R6ODAzV1U?oc=5"
+    },
+    {
+     "source": "Open Magazine",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeHg2bkJZMWdtR0dCcFRYZUxzR3FDekhkU21xQmJKbGJzTkJMM1o5Sm5ReFVIUDZqR2FpN1FSNjlCbFB6Y01jakd2M3Vfc0xxRmZNVnNPVlV5UW1zejRZMEpTb0FHOXZYVXFlbEQxM1JoWnB0WDNMczRSQkNLLTFESHZkVTl4d09QNGNwQmRCUmU5akVvTk42R2ZaUW1vbXpkRHhSRE93a0Q4VDdQbWgya2FMRkZIX2RjQXJMWnRZc0NtdzVhYzNUSTh1MHRnRDEyczFqbmYxWHpNQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "singapore-flagged-oil-tanker-carrying-15-indians-hit-by-proj",
+   "title": "Singapore-Flagged Oil Tanker Carrying 15 Indians Hit By Projectile In Strait Of Hormuz",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTF9sTjdvTVNPRkFDY3BUN2Q3bGd6TEZGVkJ1ZFJ4RWdXdGVibllTel84RTZ4a2xTamhLbVZOTHJ0cDdYOUo5UGE1ZWNncFkyNWxGY3hLTnFaanFlZlZZVS1UcE1NdTl3RG05cHotVlo4Zi1LQWFuU0dnUHdsb3JtUGNMTUxjcURpa20xT0hZQTRNS3JhYm9FUlJJV3VyV0V6U3RwQ3cxYi1pNUc5ZXFZSW1GMXNCaFFYeXJKUllPNjJOd1d5SllwV1pWLWY4LUlyemJrNnNBN0xTb2fSAeABQVVfeXFMUDIyelJaVEFEaE1nNnN6bXI5ajh3akhSeTd3UXNUd2xrSUozWTk3LTZLTmZQTE1ac0VVZ3hpbVVMRGtYWEh3RGM4RnBxeWh0WFZnR2VqVFpObnVxNFhzelktX1JfUnp3YmtCR1hYdUUtZXVwMnZsb0FFRHlQOWZpY1NTUk0zcnZrMFEzQTNQSG1qOXIyeWFrWDhOM1VTYlRRYS1lUXNVT29oME5iMVBIQWJTcmEyeDBBZVAzdHJmR2k5eWI1am9NLU8tQy1EajVvREt2dlRPQ3BlaHhRbGlkbG8?oc=5",
+   "source": "ABP Live English",
+   "sourceType": "Media monitor (Google News)",
+   "published": "2026-12-18T10:42:28.000Z",
+   "category": "shipping",
+   "categories": [
+    "shipping",
+    "energy"
+   ],
+   "places": [
+    "Strait of Hormuz"
+   ],
+   "industries": [
+    "transport",
+    "energy",
+    "consumer",
+    "autos"
+   ],
+   "countries": [
+    "india",
+    "gulf"
+   ],
+   "economies": [],
+   "severity": "high",
+   "severityScore": 6,
+   "reports": 1,
+   "also": []
+  },
+  {
+   "id": "pakistan-s-strategic-retreat-in-balochistan-economic-blockad",
+   "title": "Pakistan’s Strategic Retreat in Balochistan: Economic Blockade, Military Strain and the Crisis of State Authority",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYlpSZUJOLUh5QVBhSE5sUnoyUy1DZzFaQnRYZ3ZfT0ZrZ2ljNWdQRVFiSHdsemRFRXZuTzRXSVF3U0lpOWdaT2hra3RWNHpnM1FpU3ZRLXRqQUY0cmo5RGlPRlJuWUl5RjdQQjRCNmJORVNvWmxUN2RiaUltZGpNZWlCTFZCb0NNSmhyajN0dDBmeExpc3RtMDhORldGZGdPd2xJNUtrMVNLTGp5dFBfRUVkajRvRURxQWtBTXpvSUE2Tmc4TjV3Mm9MUWE2VUQxcG53bXNBeXg4VWpwRkRUaA?oc=5",
+   "source": "Countercurrents",
+   "sourceType": "Media monitor (Google News)",
+   "published": "2026-12-19T09:44:47.000Z",
+   "category": "shipping",
+   "categories": [
+    "conflict",
+    "shipping"
+   ],
+   "places": [
+    "Pakistan"
+   ],
+   "industries": [
+    "transport",
+    "energy",
+    "consumer"
+   ],
+   "countries": [],
+   "economies": [],
+   "severity": "elevated",
+   "severityScore": 5,
+   "reports": 1,
+   "also": [],
+   "assessment": {
+    "headline": "Pakistan’s Strategic Retreat in Balochistan: Economic Blockade, Military Strain and the Crisis of State Authority",
+    "risk": "elevated",
+    "note": "Keyword rules read this as shipping chokepoint disruption.",
+    "industries": [
+     {
+      "id": "transport",
+      "score": -2,
+      "why": "Freight, insurance and fuel costs rise"
+     },
+     {
+      "id": "energy",
+      "score": -1,
+      "why": "Fuel marketers' margins squeezed"
+     },
+     {
+      "id": "materials",
+      "score": -1,
+      "why": "Crude-linked inputs costlier"
+     },
+     {
+      "id": "consumer",
+      "score": -1,
+      "why": "Imported inputs costlier"
+     }
+    ],
+    "economies": [
+     {
+      "id": "fiscal",
+      "score": -2,
+      "why": "Oil import bill swells"
+     },
+     {
+      "id": "inflation",
+      "score": -1,
+      "why": "Fuel and freight costs"
+     },
+     {
+      "id": "rupee",
+      "score": -1,
+      "why": "Importers' dollar demand rises"
+     },
+     {
+      "id": "equities",
+      "score": -1,
+      "why": "Risk premium on Indian assets"
+     }
+    ],
+    "at": "2026-12-19T09:50:25.441Z"
+   }
+  },
+  {
+   "id": "captain-missing-after-drones-strike-three-merchant-ships-in-",
+   "title": "Captain missing after drones strike three merchant ships in Black Sea",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSTkyU29SZnFicUJCcWVKV2pHSzFOT0lPY0Y0Q1ZZaWhxTmdVQU1aTVFNWkluQkF4d3RBYzRmV1M4LUFFTGJwcDlGcHhhOGNVTk5JSlFNaS1OMDFqMGRfS0VPWnNpaVZwMGhtcnhlaEVNWEl1VEpTR3l6RDVwOFppdl9kN1hkTkRzaWhlcXNDRlJ4MWtKRUhQa2U5c2MyOWJadGtHZ1FwdWlGYkstOUxN?oc=5",
+   "source": "Newswav",
+   "sourceType": "Media monitor (Google News)",
+   "published": "2026-12-19T08:51:02.000Z",
    "category": "shipping",
    "categories": [
     "shipping"
@@ -561,16 +933,283 @@
    "reports": 3,
    "also": [
     {
-     "source": "DNE Africa",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEanFWbS1zd2xSUmNObjlFRVEyTUZIMlhNN0Jkcm5xYXdPME1MT0x0YWNKeEZHblliVjB3LUh5RDZFakI0dXRIZ21FRERzVG82bzYyLWR3VFhha1cyVW1EbGJaUzl5bjdK?oc=5"
+     "source": "Marine Insight",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43QUpYdFVkR01PcTZJMk9Xd3dMM0g5UlItQnJEaktJX2R0TzZGMVlyR2FHem91Sl8wZGpqQ3RZMXVoR3JTeFpZZXRXNGExRDlqUUZTMjBMc19GczNodV80czJ4RnpteXBiZWp1d0JhbDBJYmVUTGxKRE1zMXQtOWc?oc=5"
     },
     {
-     "source": "The Moscow Times",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdGtES1lPbHZYZ3pVbWcwWDFkLXJMUWgxaFlKY3NUMENBU1UteUdjMVUtVFFwelRjTjhaU2FIREt6LTJqTVM5NlRCUjhYRGZMNm5qdjBfaG1WTTJEX19rQ2gyYVBhWEMtUng1T1NDeXp2V0JyUUVUMXNaendiNC1va2RTQmFyNVh2NTVTdkRpbDRjaHRiUWRXdFhQNm44WndF?oc=5"
+     "source": "eKathimerini.com",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTHVNODA1WEF0d3hMbEl1TWJMV3dnRUY5YklodHBlWE1ReDdQaFlnd3FLTTNVUVFidXBTUmctLVhsclhQN1Fuby1TZkg3cUU1OTlaX0FtUEw0cTBMT2x1a2l0VHNjZ09xaGt2Z1hUZ0xlaE1IYmFfRnZfajFybGZ1dVpIa3JfNVM5dVFmT3l3YVpZM2Q1dlZkd0NNTlR5Sl9NREJvZi1pbGU0d3pHaEVKTUZVTktjUmQ0aFNibVNQeTktWWZUWUlQZmdIQmJreDBrU1llN0swNjVPS3p4SVRB?oc=5"
     }
    ],
    "assessment": {
-    "headline": "Kremlin: Holiday truce to extend to the Black Sea",
+    "headline": "Captain missing after drones strike three merchant ships in Black Sea",
+    "risk": "elevated",
+    "note": "Keyword rules read this as shipping chokepoint disruption.",
+    "industries": [
+     {
+      "id": "transport",
+      "score": -2,
+      "why": "Freight, insurance and fuel costs rise"
+     },
+     {
+      "id": "energy",
+      "score": -1,
+      "why": "Fuel marketers' margins squeezed"
+     },
+     {
+      "id": "materials",
+      "score": -1,
+      "why": "Crude-linked inputs costlier"
+     },
+     {
+      "id": "consumer",
+      "score": -1,
+      "why": "Imported inputs costlier"
+     }
+    ],
+    "economies": [
+     {
+      "id": "fiscal",
+      "score": -2,
+      "why": "Oil import bill swells"
+     },
+     {
+      "id": "inflation",
+      "score": -1,
+      "why": "Fuel and freight costs"
+     },
+     {
+      "id": "rupee",
+      "score": -1,
+      "why": "Importers' dollar demand rises"
+     },
+     {
+      "id": "equities",
+      "score": -1,
+      "why": "Risk premium on Indian assets"
+     }
+    ],
+    "at": "2026-12-19T09:50:25.441Z"
+   }
+  },
+  {
+   "id": "india-rides-out-historic-hormuz-oil-shock-through-deft-diplo",
+   "title": "India rides out historic Hormuz oil shock through deft diplomacy, but pays $41 billion price",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdU1TR2tBNGx1OFpYN0xKNDVMMEp0ZEsxMFVFdnF1eWFkZUtrZHdEd01Nc0VHZTFwZ2JJUDNidGxvMFJHejh0THJ3b29kVVpZNVJiTkhsUXRyTVR1TU9ZNjRtVE13d0JUY3IzSnJYU180SUlVX2dBQmowM0p6VDNRa0xraXRQNzFPeU5zbDMxYl9adzhQN0V4TldoQ1ZqTWZsU0N6bmI4d0lNN281X2FLeGg5cjUzX3I3eW5hTC03WnhnUjNzazRJOG10M0l4Njc2cGFrTk5aQWtCYW1IQlhxZnpzQQ?oc=5",
+   "source": "The Hindu",
+   "sourceType": "Media monitor (Google News)",
+   "published": "2026-12-19T08:50:03.000Z",
+   "category": "shipping",
+   "categories": [
+    "shipping",
+    "energy"
+   ],
+   "places": [],
+   "industries": [
+    "transport",
+    "energy",
+    "consumer"
+   ],
+   "countries": [
+    "india",
+    "gulf"
+   ],
+   "economies": [],
+   "severity": "elevated",
+   "severityScore": 5,
+   "reports": 2,
+   "also": [
+    {
+     "source": "Urban Acres",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90WldNNkZOeUNVdDBJaFdaaFVMN29JV0EteHV4V1Vac3NpV2RieUp1S2JzOEw1N3NiZ0VOYnlWMVRLbjcwTEhuWTItMk9mREtLU2NZV0I4eFJKblJFcUUxQ0tSeU0yNXdCaUlId3FjdVdDZ1B5Q3c2RWFB?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "pakistan-condemns-killing-of-farmer-by-indian-bsf-warns-of-d",
+   "title": "Pakistan condemns killing of farmer by Indian BSF, warns of ‘dangerous path’",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR0pyN2diN0ZZNUJKckRBNklrUk9URHB2WktnVTk2LV9tRnlCblF1ekdBMHVrNWhKYUJPZWNWZ1ZBZXcyd0VvUEhJSXB5QVNqRk1KNGpsZHV3Wll0eHZ4S1lEdUF2NEdEVzc0cHRVY3ZMSXAwSVZ5RG5zTmppeHh6Xy1mVFV2Z3ZTRUEtSjhDNnlGRTJwWnh4NFpwQ20tbGRSZWlDaDAwYVJWTEs2MjF3ZHdtVdIBVkFVX3lxTFBmZTVLc1RyNkNoY2lWbkhmS2xBX0hDc18yTWYxQ20zc3RIQWI0UTdXSEZ5SDcySnh5VjlCZTZyUnEyNEcyQWd1X2dEUU1Uc0w4SFRTQ0Fn?oc=5",
+   "source": "HUM News English",
+   "sourceType": "Media monitor (Google News)",
+   "published": "2026-12-19T08:38:47.000Z",
+   "category": "conflict",
+   "categories": [
+    "conflict"
+   ],
+   "places": [
+    "Pakistan"
+   ],
+   "industries": [
+    "energy",
+    "transport",
+    "industrials"
+   ],
+   "countries": [
+    "india"
+   ],
+   "economies": [],
+   "severity": "elevated",
+   "severityScore": 5,
+   "reports": 1,
+   "also": []
+  },
+  {
+   "id": "analysis-drones-sabotage-and-grain-russia-s-black-sea-war-at",
+   "title": "ANALYSIS: Drones, Sabotage and Grain – Russia’s Black Sea War at NATO’s Doorstep",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92Rm5WYjNGbzA5ZWotOWphaGRlNWhJeEhDd3V6S0VMZWNuZU5ZNkpXV2tEaHM5cXk2SWxnZWh5WFNBQmpqand6aG1xSG9QdlRL?oc=5",
+   "source": "Kyiv Post",
+   "sourceType": "Media monitor (Google News)",
+   "published": "2026-12-19T08:15:00.000Z",
+   "category": "shipping",
+   "categories": [
+    "conflict",
+    "shipping",
+    "food"
+   ],
+   "places": [
+    "Russia",
+    "Black Sea"
+   ],
+   "industries": [
+    "transport",
+    "energy",
+    "consumer",
+    "agrifood"
+   ],
+   "countries": [],
+   "economies": [],
+   "severity": "elevated",
+   "severityScore": 5,
+   "reports": 1,
+   "also": []
+  },
+  {
+   "id": "two-indian-companies-their-three-officials-target-of-us-iran",
+   "title": "Two Indian companies, their three officials target of US’ Iran-related sanctions",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOR2syM3k2R3ZtdEloUXA0ZU5nUXBHMnBqRENsWnNpd1BSUXVFR2tPN1gxbk5oWE1zNlRBbEtZUUFXcDdFV2p6dTZ0MEk3OUhOU1VrOWp6T1VsQk5aMVJJLVpjVUZKc1VLN1RJZC1udEkxNDFKT2dveFZOY0RySzFhT2d6TnBtNGp5OFFXckVPZ1IwRUUzZl9XcExLVUVjU1dQVVJQVEpETWpybFo5eVVLLWR3Z2ZwYnh2eVBudnF4ZlA5bFRPMGFGSkM1R3NSLWxTVWp2SWVEM1B4dnFlSVHSAeQBQVVfeXFMTnNnWFZ6WE1LSW54eTctQ2dBdWZvS21SSVFOOElQX2Zzd1BxNk8yNDFoekxQcE9DZF9ZMmtqRFhSQkhiUUhFNVNYb1N2RHMxQWtUclRBZjAyemhZSXZ1YURtc0x1TS03RmNJWlYxNzNoZldNVDlFUmJGYzd0enhHWWI1ZGkwU0c1Qzc1VmdvMUlNNzl5VENDTFpoa2xVb3hGN1RSQmk1YV9BbzNRR01UTGhWTUlMcVI0SUlCbVBya3FTNVQ4SHJ0ekRfemlnOEVLUjdGT0dhemNheUM2LWpFTDBDWGNw?oc=5",
+   "source": "BusinessLine",
+   "sourceType": "Media monitor (Google News)",
+   "published": "2026-12-19T07:27:46.000Z",
+   "category": "sanctions",
+   "categories": [
+    "sanctions"
+   ],
+   "places": [
+    "Iran"
+   ],
+   "industries": [
+    "industrials",
+    "tech",
+    "autos",
+    "agrifood"
+   ],
+   "countries": [
+    "us",
+    "india"
+   ],
+   "economies": [],
+   "severity": "elevated",
+   "severityScore": 5,
+   "reports": 2,
+   "also": [
+    {
+     "source": "The Hindu",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVUJ5NVdJeWlIMFk3cVJfTER5WmdXc2k4Y2VmSXJhbV9QbS1JN1U2eGhuVF9jQ3BZYWswR2dMeTR0X0t4WnQ2UFh4aE1lNWhaRXBvRDV1M0c5dVUzQnZidXotX2lZMzdUXzItamhfcmsyTkptdHBXa1psME1FLU1NYTduX0tDY293UEdjdHB4a1VmX2d4X0JSZ2puYWNEeE40Tms2UjJhdzBzanVEdjd5VTdhVExiZ1dqVWxJaUpoczVub1lxTXpRcjY2OUxEcTjSAdYBQVVfeXFMT2NSZ0FMNENpZUktLUVKLU4xeGE4RnExM1JzWHNiekR1eElmVFktUGpyQTJFVGsxUEY5LVZQeEU4RW9pbDF4ZHFzVy04SnA4aEZhQ1lVcV9SVzVvVloxUkJ4WldRcm9BSlEtbDNzdklxMWVRSGticC1nMHJxYnhjenNSTlJ0N2ZCc3llamhUbWI2aEtrZkZXMXE1RHJfZjRncGt5YzgtOGpIOFl2ajdlRlRqV2lYZlMxSEs5eThWcldtby1TZEtiZWNKN2xlRFdSY01pUEU2QQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "us-sanctions-indian-turkish-and-pakistani-firms-over-iran-pe",
+   "title": "US sanctions Indian, Turkish and Pakistani firms over Iran petroleum trade",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUmNOdlJSbWRCdXFaVjg0RktVN2hyUDZ2eWg0ZWdVaTBUN0J0M2NGUWVjSlhFR2FxN20zNEZVSV9oYVd1ODRBV1hSdUdfZHA3RHFiMTJWZ1lMWTEydE0zOVp0SUZZY210Q1gtWFRYaFI4bnNzc0JKTlY1UnVRdF9RQUVnV19hUW9QSWo3ai1VR2xKNHQzTC1MSlNR?oc=5",
+   "source": "MLQ.ai",
+   "sourceType": "Media monitor (Google News)",
+   "published": "2026-12-19T07:26:07.000Z",
+   "category": "sanctions",
+   "categories": [
+    "sanctions"
+   ],
+   "places": [
+    "Iran"
+   ],
+   "industries": [
+    "industrials",
+    "tech",
+    "autos",
+    "agrifood"
+   ],
+   "countries": [
+    "us",
+    "india"
+   ],
+   "economies": [],
+   "severity": "elevated",
+   "severityScore": 5,
+   "reports": 1,
+   "also": []
+  },
+  {
+   "id": "us-sanctions-firms-in-india-6-other-nations-over-iran-oil-tr",
+   "title": "US sanctions firms in India, 6 other nations over Iran oil trade: What it means",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb2gzNlVpQTdrOHNzc3NsSmhkMUVVNEJLS2FBcGN0cW43YjRiLXpOSjNMZ1h4OUxYV0pWelB2eTROUTlCZmNTOTVSeVliUWh2a2Y2MWFhR3UyeVNYLXR6MHk2bkYweG9MQ3N4S0tFSnZ6QTZlRVVZRUx0YjNXOFhfVzViQXhMZjVZdmc2WEJOZ20xUDJfcVprSUI1YmJxZVFfLWVNN0NBU2dmclpnZTN1TGx0UFJKZjhnN2c?oc=5",
+   "source": "Zee Business",
+   "sourceType": "Media monitor (Google News)",
+   "published": "2026-12-19T07:20:56.000Z",
+   "category": "sanctions",
+   "categories": [
+    "sanctions",
+    "energy"
+   ],
+   "places": [
+    "Iran"
+   ],
+   "industries": [
+    "industrials",
+    "tech",
+    "autos",
+    "agrifood",
+    "energy"
+   ],
+   "countries": [
+    "us",
+    "india"
+   ],
+   "economies": [],
+   "severity": "elevated",
+   "severityScore": 5,
+   "reports": 1,
+   "also": []
+  },
+  {
+   "id": "8-nations-urge-black-sea-grain-ceasefire-as-ship-attacks-mou",
+   "title": "8 nations urge Black Sea grain ceasefire as ship attacks mount",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc1NnT3hWR2VTXzlkLXNvMlBGUGVBYnVNcjZpSG5RV3FyTmNPVUIweGpTenVsT0kwbnYwTjF6b2ZmSGdLTGcxSlpNVzg3a3phejF2ZW5ZTHEtclp1eHpqSjFMMk5nWkFEQ3lvOTVJWVZzOUswa2hra3kxampjYm1yenlWMGc1RGZIRmpEUFR0VFNNejZGcGN3bTNEMFZTVzJnU0ZpdHh5Tk4?oc=5",
+   "source": "Türkiye Today",
+   "sourceType": "Media monitor (Google News)",
+   "published": "2026-12-19T06:33:18.000Z",
+   "category": "shipping",
+   "categories": [
+    "conflict",
+    "shipping",
+    "food"
+   ],
+   "places": [
+    "Black Sea"
+   ],
+   "industries": [
+    "transport",
+    "energy",
+    "consumer",
+    "agrifood"
+   ],
+   "countries": [],
+   "economies": [],
+   "severity": "elevated",
+   "severityScore": 5,
+   "reports": 1,
+   "also": [],
+   "assessment": {
+    "headline": "8 nations urge Black Sea grain ceasefire as ship attacks mount",
     "risk": "elevated",
     "note": "Keyword rules read this as shipping lanes reopening.",
     "industries": [
@@ -607,16 +1246,16 @@
       "why": "Less dollar demand"
      }
     ],
-    "at": "2026-12-18T10:16:56.934Z"
+    "at": "2026-12-19T09:50:25.441Z"
    }
   },
   {
-   "id": "strait-of-hormuz-latest-news-update-iran-hits-8-tankers-in-a",
-   "title": "Strait of Hormuz Latest News Update: Iran Hits 8 Tankers in a Day as Oil Jumps 5% and Shipping Grinds to Halt",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeWMtdTZHbDdvaUdOdkNRQ0dDbkRvWmVCMFpVQVhPbUF5NW1pQWlaQ3paaGkydnNjVEhSRUQtdWQ2T2FuUWJyQVN4TE9VUURvY25xYlRyYXlQUS1CM2hyeXdEV2MzZXF6Q2s2US1ZRkY2LUdoNl9uTHlYeU0tcDRWaS01OGdZdWtMc1RkZjFLcFdPdw?oc=5",
+   "id": "strait-of-hormuz-latest-iran-hits-record-eight-ships-in-a-da",
+   "title": "Strait of Hormuz Latest: Iran Hits Record Eight Ships in a Day as Mines, Fires and Oil Fears Shake Shipping",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdE83czFxbUNPVHJDTHBtcndlN0dRMm5kTjMzR0ozX1dvT3p6aFlFQzA4Sm5YNUdYcGxXZVBJOVAyUEl2aVFfSjVLai1Cakl5ckRuaHFhOXg4SUVRWHo1RGVubzJsMnJVQlZwcEc4dUc3d3NtcWpySUYzYlhmWUpTZGdSY2NWd0U?oc=5",
    "source": "International Business Times Australia",
    "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T07:12:29.000Z",
+   "published": "2026-12-19T06:06:13.000Z",
    "category": "shipping",
    "categories": [
     "shipping",
@@ -638,159 +1277,21 @@
    "economies": [],
    "severity": "elevated",
    "severityScore": 5,
-   "reports": 1,
-   "also": [],
-   "assessment": {
-    "headline": "Strait of Hormuz Latest News Update: Iran Hits 8 Tankers in a Day as Oil Jumps 5% and Shipping Grinds to Halt",
-    "risk": "elevated",
-    "note": "Keyword rules read this as shipping chokepoint disruption.",
-    "industries": [
-     {
-      "id": "transport",
-      "score": -2,
-      "why": "Freight, insurance and fuel costs rise"
-     },
-     {
-      "id": "energy",
-      "score": -1,
-      "why": "Fuel marketers' margins squeezed"
-     },
-     {
-      "id": "materials",
-      "score": -1,
-      "why": "Crude-linked inputs costlier"
-     },
-     {
-      "id": "consumer",
-      "score": -1,
-      "why": "Imported inputs costlier"
-     }
-    ],
-    "economies": [
-     {
-      "id": "fiscal",
-      "score": -2,
-      "why": "Oil import bill swells"
-     },
-     {
-      "id": "inflation",
-      "score": -1,
-      "why": "Fuel and freight costs"
-     },
-     {
-      "id": "rupee",
-      "score": -1,
-      "why": "Importers' dollar demand rises"
-     },
-     {
-      "id": "equities",
-      "score": -1,
-      "why": "Risk premium on Indian assets"
-     }
-    ],
-    "at": "2026-12-18T10:16:56.934Z"
-   }
-  },
-  {
-   "id": "donald-trump-pitches-india-as-zero-tariff-haven-claims-600-b",
-   "title": "Donald Trump pitches India as zero tariff haven, claims $600 billion US spending pledge",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQnQtRE93RVdQa2FaMGtpc29ZeDNGX1luMzNEM3FFR3JuY2VVdmNJelAtcmhrbU41Q05ySF9LbENoTDEwVExacVRTVlNnTE02aXpUSGt4N3pYVWpqal92Rk9FRXd5LUF3REVYdDdDMkV3MTlVNGdkMzk2R0hTaWpZRm5OUmtRVktNVXY4ZWJZVi1HclNfbkVnMU9UejVWVFg2dTQxelhpQ05wamZsbmMteHJ3ek02Z3ExMUhr?oc=5",
-   "source": "News9live",
-   "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T07:07:07.000Z",
-   "category": "sanctions",
-   "categories": [
-    "sanctions"
-   ],
-   "places": [],
-   "industries": [
-    "industrials",
-    "tech",
-    "autos",
-    "agrifood"
-   ],
-   "countries": [
-    "us",
-    "india"
-   ],
-   "economies": [],
-   "severity": "elevated",
-   "severityScore": 5,
-   "reports": 3,
+   "reports": 2,
    "also": [
     {
-     "source": "India Today",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY3hGaHdTMnp1QnNCYlAtS2tudFdjYUJzb1JBT09JUGgyaDJIQTJ0bEJYTE03dVhzMkdRbmRLVTNtWWVySVUtV2xyWFh1SHBBcWRMdzhROXhRZWpUQkxHcndIbk5yYVpPbDRPUGh1N2RBR0wwbVBPR3pSZDF1VUt6V1NINnZRSzBWQTBkb1lhVlZKRjNvdWFWODNmN3FSSUt6UHpqTDhYQ1NqR3ZsMFFmdHptOXYyLXR4ZjdkRWxfcWJjc1lza21fejZMVTnSAcwBQVVfeXFMTWN4Rmh3UzJ6dUJzQmJQLUtrbnRXY2FCc29SQU9PSVBoMmgySEEydGxCWExNN3VYczJHUW5kS1UzbVllcklVLVdsclhYdUhwQXFkTHc4UTl4UWVqVEJMR3J3SG5OcmFaT2w0T1BodTdkQUdMMG1QT0d6UmQxdVVLeldTSDZ2UUswVkEwZG9ZYVZWSkYzb3VhVjgzZjdxUklLelB6akw4WENTakd2bDBRZnR6bTl2Mi10eGY3ZEVsX3FiY3NZc2ttX3o2TFU5?oc=5"
-    },
-    {
-     "source": "NDTV",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcW9FT0NTUmFacDBUdnQ4elkyR09JWmxWU3lYS0wxNXpLekh3Y204dFlOQjNteG1Zb0ZTdGh6cGxHSklwMFg3UHl3SUxKQ2ZmZUp4eTNnRWhidGp6MTBxd0tsSzBlYVA0al9OcnVJaVRGeHJ4QVZoZWowa24tMVhPb0tKNlpneVlnVXBGU3ZHYzBvTjdLNGNPdjFtczFTaWdTX3R4RFRoc3NsMTNObWVfUjNR0gG6AUFVX3lxTFBqdE00bkREUVBEVGY0bURGT2Z1OVhvbktuY2QtTnBYakF2VzVjbjdpdzBSSTFIeDNuMmZUckI3RnpFdk9TOUpSZWxzRUpfX0FfYjBRc1BuTk84eG5aSV9waTZEeXVEZmU4d016SGpBNUk4SkFsaGVmN3lRRGFZM29qVHZWT0JCU09jdTJicUlpUGc5azRqSXFqWmFZbFgzYzAxQy1hRDM3Wkpvamh1aXhXUVJ1dWpYV3hXZw?oc=5"
+     "source": "The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc0VYOE1YN3pOOEFVazNDVDNtMHgxUUJYbndocHl6aXNwY1NIclJRMGxvR0RCT2l6bG9rR3ZDNXZjR3BQOW5reFc0aHExcHdhWDlNbzFsVmpXUWZGOXU3ckl3a0xXMmRPUkxWSm5PX3ZwTjhwRHpabjBKek5Sb1doTnNuOUxMNDd0algyYlhLelpzamdoRzVNdWR2VzdhdkZ5N3VRR2ctQkVvU1RpeHl1VHdnZzZRQ1FMd3NKQkR0cmlHUWxveWpTUHZjTUIyOTRh0gHQAUFVX3lxTFBzRVg4TVg3ek44QVVrM0NUM20weDFRQlhud2hweXppc3BjU0hyUlEwbG9HREJPaXpsb2tHdkM1dmNHcFA5bmt4VzRocTFwd2FYOU1vMWxWaldRZkY5dTdySXdrTFcyZE9STFZKbk9fdnBOOHBEelpuMEp6TlJvV2hOc245TEw0N3RqWDJiWEt6WnNqZ2hHNU11ZHZXN2F2Rnk3dVFHZy1CRW9TVGl4eXVUd2dnNlFDUUx3c0pCRHRyaUdRbG95alNQdmNNQjI5NGE?oc=5"
     }
    ]
   },
   {
-   "id": "pakistan-is-recalibrating-its-deterrence-posture-to-counter-",
-   "title": "Pakistan is Recalibrating its Deterrence Posture to Counter India’s Limited-War Strategy",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUFdzdVB6eHVKeFhHZDRsWjRiQUljS1NERWhFMDNST1pmemYyd0VKeUQ2Q2ZEXzZkRVl1V0d1UGRDbDBxUXQ3eFZqbDR5dFFaYTdpSHFJU1JZTDRnLUdieUpzMUdKdXpHRmdKUXJDdzZsU3VTVlkyTEpEQTVjLTZub1hXelZKMmNJTE1PcW5VX1lXckpuSVJYYw?oc=5",
-   "source": "South Asian Voices",
+   "id": "us-sanctions-indian-firms-and-companies-in-six-other-countri",
+   "title": "US sanctions Indian firms and companies in six other countries over Iran oil trade",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVk5LNkpvaTBvYmxHTUMxUGNJSmtmWEVQQTFuWVMydE56Znc0T1l4Qm04bmItY2NNTTdZYU5wX3YxdmZfRVhNaE0xZl9kdmFHN0tiRDVBZ0tRbEFMWW15TE5xYjhaY0xucFdKVDAzX3VWUnRFR1RmRGlRQ09JOE9zS2RIZTM4bnFlTkVuQ0NoTEZfZDJ4VEwzNEMzS2pBVXJMSC1IUDhQV05pcko3dVhiTQ?oc=5",
+   "source": "Kalinga TV",
    "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T06:30:38.000Z",
-   "category": "conflict",
-   "categories": [
-    "conflict"
-   ],
-   "places": [
-    "Pakistan"
-   ],
-   "industries": [
-    "energy",
-    "transport",
-    "industrials"
-   ],
-   "countries": [
-    "india"
-   ],
-   "economies": [],
-   "severity": "elevated",
-   "severityScore": 5,
-   "reports": 1,
-   "also": []
-  },
-  {
-   "id": "ukraine-s-zelenskiy-says-he-discussed-peace-efforts-with-ind",
-   "title": "Ukraine's Zelenskiy says he discussed peace efforts with India's Modi",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ0xGNkFZUWM4aUtSSGV5RDJUQzk1cGIxNjFlWWo5ekVLVmtVOFZYRk1raDBaN0YzZnp2cGw0MHYzSTlWTm5aUWFyUmdFRHpuUDBuckh0N1AxaDVnd2I2ak1CY3pPeUxld3B3MHJpSE1IbUNpa2RzNjJaaW5wa1VGakJJaWZUNmN0bUM0eEU3VGJJdWU4M0NGcktRelM1ajhiNlJtalJ5dl9TNlBRbTJGdjVDZnVmeS1ac2xvWmRFRQ?oc=5",
-   "source": "The Straits Times",
-   "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T00:26:00.000Z",
-   "category": "shipping",
-   "categories": [
-    "shipping"
-   ],
-   "places": [
-    "Ukraine"
-   ],
-   "industries": [
-    "transport",
-    "energy",
-    "consumer"
-   ],
-   "countries": [
-    "india"
-   ],
-   "economies": [],
-   "severity": "elevated",
-   "severityScore": 5,
-   "reports": 1,
-   "also": []
-  },
-  {
-   "id": "india-s-iran-crude-oil-purchase-plan-in-a-fix-trump-declares",
-   "title": "India’s Iran Crude Oil Purchase Plan In A Fix; Trump Declares To End Peace Deal, Sanctions Waiver: Reports",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQME44QmtzUkJEbU96THlncjBaeUpDa0RPMzBDeTUxYjZ3RmRBYm9VSGtrQURvSklndmtVZ1hPbmc2TTdlV3NubFpNV3dOb2ZSRHM0a3hCYU04aDNWNlVPbnp6QVVsU25mbV9rZXFNNF9DRzFPdko1X2VsYnBPeS1VZ3FVTy1GaXlhNzUxejBKM0Zhd011SWY4ZWdCYUJXN3JiYmVrSDIzUE9Ib2l1amtpcjh2SzVwUE1wRTVIYl9SNTR5VmNqUFVpdWtHSHVIb3QtOElLU2hn?oc=5",
-   "source": "Industry Odisha",
-   "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T00:00:05.000Z",
+   "published": "2026-12-19T05:22:38.000Z",
    "category": "sanctions",
    "categories": [
     "sanctions",
@@ -807,6 +1308,7 @@
     "energy"
    ],
    "countries": [
+    "us",
     "india"
    ],
    "economies": [],
@@ -816,114 +1318,15 @@
    "also": []
   },
   {
-   "id": "iraq-secures-u-s-agreement-to-resume-oil-exports-through-str",
-   "title": "Iraq Secures U.S. Agreement to Resume Oil Exports Through Strait of Hormuz as War Losses Reach $60 Billion",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdS1Ea1puUkR4MDZodjZmbVhxVktINGk0c0M1WURZZ3UwMDlhOUZvZHpOaXFfQVBzQlZGR2Z5YVlpbjNCWEtfSS1MWHVxRUJBU0RnejEzaVZMbkhpWlNObzJwdE9SOFQwVHZaajVXX01QWTh6Y0tfa29ucG5xOXlvcFEwWDNfVzBEdHYxc0J1SmJPdnJzVzNkaEhKdVhqeTR3YWpEQkI4UlR3eHA4a2s3MUljRTdHd1BZeU9ZUEFtTnd1aURocEZiaU9EeFB5Q1dJ?oc=5",
-   "source": "EnergyNow.com",
+   "id": "iran-expands-attacks-beyond-the-strait-of-hormuz-threatening",
+   "title": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmNNdEJmV1VhTzFBTjNhSS1GOVdCcmdiV0V6OTF1S3ZFZUE1UWw0ZGs1Ulk2dWxzOGp3Zi10X3ZLNzhoMzNDTTZLdXBXamV3UWVXcldxQW9ESl9TSUxMOUp3eWtFaTIxTmR5UmJjMmhQWEpRRzFBY1ZDejh4MG93X2ZtVFVva0drY0wzU3dxMnJNVUhDWnc?oc=5",
+   "source": "CNN",
    "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-17T23:17:56.000Z",
+   "published": "2026-12-19T05:01:21.000Z",
    "category": "shipping",
    "categories": [
     "conflict",
-    "shipping",
-    "energy"
-   ],
-   "places": [
-    "Iraq",
-    "Strait of Hormuz"
-   ],
-   "industries": [
-    "transport",
-    "energy",
-    "consumer"
-   ],
-   "countries": [
-    "us",
-    "gulf"
-   ],
-   "economies": [],
-   "severity": "elevated",
-   "severityScore": 5,
-   "reports": 1,
-   "also": [],
-   "assessment": {
-    "headline": "Iraq Secures U.S. Agreement to Resume Oil Exports Through Strait of Hormuz as War Losses Reach $60 Billion",
-    "risk": "elevated",
-    "note": "Keyword rules read this as shipping lanes reopening.",
-    "industries": [
-     {
-      "id": "transport",
-      "score": 2,
-      "why": "Shorter routes, lower insurance"
-     },
-     {
-      "id": "energy",
-      "score": 1,
-      "why": "Marketers' margins recover"
-     },
-     {
-      "id": "consumer",
-      "score": 1,
-      "why": "Input costs ease"
-     }
-    ],
-    "economies": [
-     {
-      "id": "fiscal",
-      "score": 1,
-      "why": "Import bill eases"
-     },
-     {
-      "id": "inflation",
-      "score": 1,
-      "why": "Fuel and freight costs ease"
-     },
-     {
-      "id": "rupee",
-      "score": 1,
-      "why": "Less dollar demand"
-     }
-    ],
-    "at": "2026-12-18T10:16:56.934Z"
-   }
-  },
-  {
-   "id": "india-widens-oil-supplier-base-to-over-40-countries-as-hormu",
-   "title": "India widens oil supplier base to over 40 countries as Hormuz crisis exposes energy vulnerability",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNmp2blduMHlBUXgxNlFUZXpESmNMY0czWmpfaDlVM3RfRXdzdHFpVndlWDExTWtqQWFVVWtUamYzZ2ozWC1zMTEzNDA1WE5hT2VFTTNuVzZncGNVYnM3cHpYN2ZzbVFaYk5mWjREMmN2cWktckI5VjlZVDVtTGQ4eGZKMVN2SlRIektiTFppQ3pJQXRsb1dLNnRTVWZtR3fSAZ8BQVVfeXFMUGFoQ2hmUlBSRHZBRDlna3hjS25GeFZpYW9kXzFOMEZ1a1YzSF9hcUNYSEVvT0JCUWhxWndUVEpFSjdUQTZvbnlhb1hTYUtXWEVHUzZyYUU0V3RsV1V6XzVGTlBwSzl3WHJHb1JleHFWRVVLLWF6dEdxaFgyVERCbW1NNExFVmtjUlBELVV2WmFjdmxKVU9ueDYwNW9ab1Mw?oc=5",
-   "source": "DW.com",
-   "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-17T21:08:26.000Z",
-   "category": "shipping",
-   "categories": [
-    "shipping",
-    "energy"
-   ],
-   "places": [],
-   "industries": [
-    "transport",
-    "energy",
-    "consumer"
-   ],
-   "countries": [
-    "india",
-    "gulf"
-   ],
-   "economies": [],
-   "severity": "elevated",
-   "severityScore": 5,
-   "reports": 1,
-   "also": []
-  },
-  {
-   "id": "iran-hits-record-eight-oil-tankers-in-the-strait-of-hormuz-a",
-   "title": "Iran hits record eight oil tankers in the Strait of Hormuz as part of 'new phase of management'",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVHZ6M3NveUlTVm5vVVZMc1JqLS1ZdTdLVzNyeVRDOUpDLXlGWWsxNFdFWjcwQmF1NFU1dDc4OUFaRjVDYnVFRWthUmJWbXgtMU1zNHNUYVV3YURCLU1ORXdNSUJXZEZXek9yLUthRkloejF4eVgwRDljelVKdURGTlF6dnJERVZHZ1QyaXl1MEFWTU1tOWFnMGZPVjBmM3ExTzlXZWJZMW5fRXdDcncwYndSeFJ4Tml2XzFUTmpFd3NNN2JTemZDZzM2cTFESXkx?oc=5",
-   "source": "New York Post",
-   "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-17T20:14:00.000Z",
-   "category": "shipping",
-   "categories": [
     "shipping",
     "energy"
    ],
@@ -942,21 +1345,403 @@
    "economies": [],
    "severity": "elevated",
    "severityScore": 5,
-   "reports": 2,
-   "also": [
-    {
-     "source": "Al Jazeera",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQclBVTHIwRmt1amZpVlJoTTZ2R2x1UDNOU1JQUE9LWG9razhYQUVHUk55eklBTllYNFFpTHNNbEJRMjI3MmN4ZDlZZ0ttV3ZtTUhkM195OVhTSmFRUFdTMTBRTTVLM3pjR1RNU295SlV5dHNMd1Vvd2JpbUZEckxKZW44QWZMb3RRamt3QlZadWFSWWI2TWpqU21rYmQ2YU1iLUpLMFlSMUVmOWNHTkMtNGZn0gG3AUFVX3lxTE1NeEZ1NHVkb1lfLUJCX0gxTWtqOHVITld0amdvMTRpc3NleUNTQ3pCV1ZUNGF6Y2hkT0xXOFZLcHI3N1N3U1VmMFRVU3I1WU9HZEx2cjh5TDhFM1Y1Qk5RbjBKeGFpTl85VE1lVVNzVHlONHp0dXlEMXRxeW5JZ3FFXy1fcEJVTlBZSHk3Z1VwMC1YM0dxTThZVUhleGdxVU1pQVV1NEFZUmJRdE1kX1NIaU1EN2Uzbw?oc=5"
-    }
-   ]
+   "reports": 1,
+   "also": [],
+   "assessment": {
+    "headline": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies",
+    "risk": "elevated",
+    "note": "Keyword rules read this as shipping chokepoint disruption.",
+    "industries": [
+     {
+      "id": "transport",
+      "score": -2,
+      "why": "Freight, insurance and fuel costs rise"
+     },
+     {
+      "id": "energy",
+      "score": -1,
+      "why": "Fuel marketers' margins squeezed"
+     },
+     {
+      "id": "materials",
+      "score": -1,
+      "why": "Crude-linked inputs costlier"
+     },
+     {
+      "id": "consumer",
+      "score": -1,
+      "why": "Imported inputs costlier"
+     }
+    ],
+    "economies": [
+     {
+      "id": "fiscal",
+      "score": -2,
+      "why": "Oil import bill swells"
+     },
+     {
+      "id": "inflation",
+      "score": -1,
+      "why": "Fuel and freight costs"
+     },
+     {
+      "id": "rupee",
+      "score": -1,
+      "why": "Importers' dollar demand rises"
+     },
+     {
+      "id": "equities",
+      "score": -1,
+      "why": "Risk premium on Indian assets"
+     }
+    ],
+    "at": "2026-12-19T09:50:25.441Z"
+   }
   },
   {
-   "id": "oil-prices-swung-through-2026-as-war-with-iran-disrupted-shi",
-   "title": "Oil prices swung through 2026 as war with Iran disrupted shipping",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wb2lXZWtndmNPdm5MWEJocUotSTZrenI5X25WS2JBVGZ3S0FobkxMRF9OZGFsekJjNDhWUFJ0WG1nQWk1dHJqeGdPMHJORzRGQW5aeWhGdEZUdDhuemdVUzZGY1JuTWVBM2k0RHE4MS13bEktdWFF?oc=5",
-   "source": "qz.com",
+   "id": "us-sanctions-two-india-based-firms-three-nationals-in-fresh-",
+   "title": "US Sanctions Two India-Based Firms, Three Nationals in Fresh Crackdown On Iran's Oil Trade",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWDU4YXhua0dtS2JIbURBLWREb1hjdzdDQnJzUEFpeDJkbDlWelNHdUhsVENBYmtmb3FBamdaVENnLWRSUWVPdGVYTnhyRXd6Uk1yMklwZWtJdEdDX25uR1FycnVzVUJ3T1FqVS1Ja0hjaVdaU2twU1VoalRJTlBSd1BqRkNCNU5mdlJNTG1GVUFEQkFabDNiM3VTYjFoSlhTeDdsWFBTR3drZlRlOWlsOGt5Ml8ySFNoNmI1MHN1ei1qRjRZX3Z6UjQ2azA3LVdHaTk4OXk1WmZGcWZKT193OHM1clRUMEJ4SWpz0gHyAUFVX3lxTFBPYWtnYzBIT0djNk9vcjRaLUd5aFRjUDEyWlFkYklzRTBkUEpmbU50b2gwRDk5Z3NTaWhiX1kzTUYxSFZwbWw5TDNuR3ZKY0gwaElreFpfUXJ5WlFZbS1Lemx2ZVNObXhTVVRLNFdRd3hmOGJieXdqSmpEQ3BzMVRtQVJSM2lzWHc1ek5FZGt0RWlaTmxXYU4tN2o0ZnBCSDJHZ0JxSVJEcS1DMWNWSEVESEF2NkpBRUhCeGF4VWhEdU9fOVY5LTRGNnZyTUNmd2Q0SGtqOG8teThzT1BnZGtoRGtjb3ZtRjNObzgzVnBPVVVn?oc=5",
+   "source": "The Daily Jagran",
    "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-17T15:56:32.000Z",
+   "published": "2026-12-19T03:25:00.000Z",
+   "category": "sanctions",
+   "categories": [
+    "sanctions",
+    "energy"
+   ],
+   "places": [
+    "Iran"
+   ],
+   "industries": [
+    "industrials",
+    "tech",
+    "autos",
+    "agrifood",
+    "energy"
+   ],
+   "countries": [
+    "us",
+    "india"
+   ],
+   "economies": [],
+   "severity": "elevated",
+   "severityScore": 5,
+   "reports": 1,
+   "also": []
+  },
+  {
+   "id": "tens-of-thousands-of-bombs-airstrike-equipment-trump-clears-",
+   "title": "Tens of thousands of bombs, airstrike equipment: Trump clears $7bn arms sale to Israel despite Dems oppn",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPNUZtZ2NzQlBIbWo1LUt5MlM2YW5HdnBTY1VNRk5HMjJXSkVJcF9lSlZWcG9ILWFhdWhaWHZoS2FLRHZ0ZXVid01jUnZ1WWdZLVNMaHJuVlRTdmJSWUptMW1MVUZBYzdtYXJnemRvV2hrMGpEdnl2UUVZTUllS3VjRHZ4N1Rxc0MxTFpfazFkRHpKdjN1M1plS3hBekxZb2QyV2ZkVGNrOWJJZl9jVmlMU0pKdjZmQnB2eW02VFo5N191U0xRX2tBS214WnJvenlXb08za1hlY25KdTZtWERpQ3FyRU54OHVhT1lySVAwN2x4VG8tRWZXR3VOb09lbXRxa2JZd282ZUpaMHozekp5c0hsd9IBmAJBVV95cUxNbW8tNzJqUHFPMGEwN0ROYkkwLVZZLXNyazFhWUtsYjJPQUl4UldOVG0xYXpoeU93V1h2bDk1SWJKS3VUcVpmNDI2dDVhZGx1YXBfUWpETUstb2FIRDI3aXloZnRaTlFtRm9VYnFvenNWeEttZTg1bk9RWnVkZVlfOXRyVjkxcURFNnpSdFBnOUNjUHhYdENoWDllNlNpeEJ0eEdUZzYtbmlycktTZk9wU2xsaDU3U0ZGR0M1SmdPcGR5ZHNzQzBQZ1QxbW1LRmZPWlpPeU9hNUhKUUpqM1ItejhPUU8tdWpIcldlMTBYWVVUZ3RHWUFCM1MzS1VQNzYwQmxXbHdQMUVwSjZGNDE3YU93UWFCendu?oc=5",
+   "source": "The Times of India",
+   "sourceType": "Media monitor (Google News)",
+   "published": "2026-12-19T03:05:00.000Z",
+   "category": "conflict",
+   "categories": [
+    "conflict"
+   ],
+   "places": [
+    "Israel"
+   ],
+   "industries": [
+    "energy",
+    "transport",
+    "industrials"
+   ],
+   "countries": [
+    "india"
+   ],
+   "economies": [],
+   "severity": "elevated",
+   "severityScore": 5,
+   "reports": 1,
+   "also": []
+  },
+  {
+   "id": "moscow-says-ukraine-using-black-sea-grain-route-for-military",
+   "title": "Moscow says Ukraine using Black Sea grain route for military cargo",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM2VFLWk3VG5JemVJZFlibEpMQWtTRG41elVfdzFSb2pWek1uSmJVUmJuT3hCTDhIZlVNS2g1NmF6VUxtaVMyWHljU0huaTZod2djY1VLb01vRXhXNTk1MUVRb3VPTENxQ3QwenRBOWF4NjUtTWk1X2pIbmNtbU1Qc1VFUWhoajVwTzk2OVdtQTFrSVhvWVRIQzZHZk9TT0Nnd09HcFc0M1o?oc=5",
+   "source": "Marine Link",
+   "sourceType": "Media monitor (Google News)",
+   "published": "2026-12-19T02:09:54.000Z",
+   "category": "shipping",
+   "categories": [
+    "conflict",
+    "shipping",
+    "food"
+   ],
+   "places": [
+    "Ukraine",
+    "Black Sea"
+   ],
+   "industries": [
+    "transport",
+    "energy",
+    "consumer",
+    "agrifood",
+    "autos"
+   ],
+   "countries": [],
+   "economies": [],
+   "severity": "elevated",
+   "severityScore": 5,
+   "reports": 1,
+   "also": []
+  },
+  {
+   "id": "china-criticises-eu-s-new-russia-sanctions-says-unilateral-m",
+   "title": "China Criticises EU's New Russia Sanctions, Says Unilateral Measures Violate International Law",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUjlOa3JoVHF1aTFLYTA5b3pXNEJVS3VuNGhOZWhlcXpXb3YxWXJfMjg5VF9BR1JtYnAzcWRmWUN0LUotdEVzZDI1NDVpVWpHV1VDeHZ6ZlptTEx1WlJaNXZQc19YQXM1T09nVXZXWUpNM21DUHJEV0lXcDVRNlZQVnhxdzJvdWhwZ2RYY2xqX3pEUzJ5MGxxS2ZGUVVjX2ZKRnJxYUNydzNaMlRkNnZDUGdxNWdBYnVKMTlKNW9vaTFpV2FMaHVTYnFGWnhZaHdpNVlSaXdZaHRyUWVVWDQxM25QYnZwZHFiSmhOMkdXcHZ0Q0M0TmlkOFJJQVB6Mi1PSWRn0gGIAkFVX3lxTFBhTDZmb2JKYkxiNnlJN1hxN1BsT09tN09RdG1KLVZXNkY2NWdmV0h2N2lZSmNVZjNNaGNUODRtQTY2V1NvWmY3MzdjS2FHRUZSdFpjZFFoVmZZOFJEY0hfQjdMYVdKbGJISm10RTBOSGZZQlBkOUpmcHQyMXVMX3ZJLUhnTTI4cmloWnd5cU93d2FRdURMYWxpWXM3WUhEMFV5N1FkNk94dlN1bGU4M2JZZlY2QVlWWmt0NGdwRTZXOEU1NHdzWTAwdm9QX2MyZHNuYmx4VU93SlhURDRYaWtZYnhFWDN0bWozRzhBc2lZLVZJTWpBX0lDN25BVzJsNmJjd3RiTTBGeQ?oc=5",
+   "source": "The Times of India",
+   "sourceType": "Media monitor (Google News)",
+   "published": "2026-12-19T00:48:02.000Z",
+   "category": "sanctions",
+   "categories": [
+    "sanctions"
+   ],
+   "places": [
+    "Russia"
+   ],
+   "industries": [
+    "industrials",
+    "tech",
+    "autos",
+    "agrifood"
+   ],
+   "countries": [
+    "china",
+    "eurozone",
+    "india"
+   ],
+   "economies": [],
+   "severity": "elevated",
+   "severityScore": 5,
+   "reports": 1,
+   "also": [],
+   "assessment": {
+    "headline": "China Criticises EU's New Russia Sanctions, Says Unilateral Measures Violate International Law",
+    "risk": "elevated",
+    "note": "Keyword rules read this as tighter energy sanctions.",
+    "industries": [
+     {
+      "id": "energy",
+      "score": -1,
+      "why": "Refiners lose discounted crude"
+     }
+    ],
+    "economies": [
+     {
+      "id": "fiscal",
+      "score": -1,
+      "why": "Costlier replacement barrels"
+     }
+    ],
+    "at": "2026-12-19T09:50:25.441Z"
+   }
+  },
+  {
+   "id": "strait-of-hormuz-insurance-costs-surge-to-7-as-iran-attacks-",
+   "title": "Strait of Hormuz Insurance Costs Surge to 7% as Iran Attacks Raise New Questions for US-China Energy Trade",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxON0JBNUtZb0JFbEZWSTUyTV9xZEY1N0M5R09oZWVOckE1c0JOa1h6TlpQRndKQTMzeTVzM2ZjMkNZcmFCZ1ZGcHJjUEZOTlRpTFNFME9iNnNTelJmbWd0cWN3cjBEeFFaRmJVdmp6UzVKb3lLRmdZNjVZUXZ3cXpPdHJZLXVyZjViNVg4YkN2YmVXWkJucmtzRDJ3T2JNbENSZnF6clM1TmlPZ21WN1JITmFNSm5nOTRLbWpRcGlBX3ZpUklDQWNfc1JGdDUxWEloYmVEeHVyQkdzMTJ0MFpvX0paTHJKdnhjcjZ4U2ZnNA?oc=5",
+   "source": "Business Upturn",
+   "sourceType": "Media monitor (Google News)",
+   "published": "2026-12-18T19:24:53.000Z",
+   "category": "shipping",
+   "categories": [
+    "conflict",
+    "shipping"
+   ],
+   "places": [
+    "Iran",
+    "Strait of Hormuz"
+   ],
+   "industries": [
+    "transport",
+    "energy",
+    "consumer"
+   ],
+   "countries": [
+    "us",
+    "china",
+    "gulf"
+   ],
+   "economies": [],
+   "severity": "elevated",
+   "severityScore": 5,
+   "reports": 1,
+   "also": [],
+   "assessment": {
+    "headline": "Strait of Hormuz Insurance Costs Surge to 7% as Iran Attacks Raise New Questions for US-China Energy Trade",
+    "risk": "elevated",
+    "note": "Keyword rules read this as shipping chokepoint disruption.",
+    "industries": [
+     {
+      "id": "transport",
+      "score": -2,
+      "why": "Freight, insurance and fuel costs rise"
+     },
+     {
+      "id": "energy",
+      "score": -1,
+      "why": "Fuel marketers' margins squeezed"
+     },
+     {
+      "id": "materials",
+      "score": -1,
+      "why": "Crude-linked inputs costlier"
+     },
+     {
+      "id": "consumer",
+      "score": -1,
+      "why": "Imported inputs costlier"
+     }
+    ],
+    "economies": [
+     {
+      "id": "fiscal",
+      "score": -2,
+      "why": "Oil import bill swells"
+     },
+     {
+      "id": "inflation",
+      "score": -1,
+      "why": "Fuel and freight costs"
+     },
+     {
+      "id": "rupee",
+      "score": -1,
+      "why": "Importers' dollar demand rises"
+     },
+     {
+      "id": "equities",
+      "score": -1,
+      "why": "Risk premium on Indian assets"
+     }
+    ],
+    "at": "2026-12-19T09:50:25.441Z"
+   }
+  },
+  {
+   "id": "iran-proves-trump-wrong-by-hitting-new-record-for-shipping-s",
+   "title": "Iran proves Trump wrong by hitting new record for shipping strikes: report",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51elRKNzVIOTJrNktiNFdMdlBadEJLN1dMSm5zWl9oZXFMVDdfSndoN1lrNElBVjlQUm9nOWZHQm9tYk1BbTdCZ1VUT2xZTVdoOW95eHdJVjhmTEFhZ2RMWGtWSWZzdUdYZXRR0gF-QVVfeXFMTU13VkRFZTNZb29WX09MUkJOcUtFMGx5TVZPa2VQTnBlVVVRQzROeGlmbGtoeDQ3R1RZZGUxb3diV0RuYnE3WW15MjFyNGYxeTRkS3JHYWluTzBuX1ZNekJ0cUlsNWxXWlpTdjYyUXlfMEZPZll3TENRMDBOSVl3?oc=5",
+   "source": "Raw Story",
+   "sourceType": "Media monitor (Google News)",
+   "published": "2026-12-18T16:43:00.000Z",
+   "category": "shipping",
+   "categories": [
+    "shipping"
+   ],
+   "places": [
+    "Iran"
+   ],
+   "industries": [
+    "transport",
+    "energy",
+    "consumer"
+   ],
+   "countries": [],
+   "economies": [],
+   "severity": "elevated",
+   "severityScore": 5,
+   "reports": 1,
+   "also": []
+  },
+  {
+   "id": "iran-s-irgc-warns-of-greater-seriousness-against-vessels-inv",
+   "title": "Iran's IRGC warns of \"greater seriousness\" against vessels involved in ship-to-ship oil transfer in Strait of Hormuz",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOd2l6ZFk1ZUg4WlNaZXhiU2ZtT01tNXIydHJTM3R1NzNZdkYyQXNMR25LRVNCRndSMFJWVTdmN3AzcE9PWGtRWF9ZVWVmQlRXSjMwUkdqWkN6aVlPMHc3NzVUNWsxWktYVGZtNXdLM19ndjE5aFAtN21RN3dBRzBJbzFDMk9OSVU5SER1YnBNdDU1MGJHcmRGRGZMR2dfREd6YndLVEVjZFVuY0pLdGFtS1MxQ2d1U2sxdlVyTVczb3BCSjRMVzBFZ2FIbmFHTi1acXlJVHVFeHVlekNHUVI3QWlRVEg2Q1pvVHN4M0RDcl9rMDg?oc=5",
+   "source": "The Eastleigh Voice",
+   "sourceType": "Media monitor (Google News)",
+   "published": "2026-12-18T14:29:00.000Z",
+   "category": "shipping",
+   "categories": [
+    "conflict",
+    "shipping",
+    "energy"
+   ],
+   "places": [
+    "Iran",
+    "Strait of Hormuz"
+   ],
+   "industries": [
+    "transport",
+    "energy",
+    "consumer"
+   ],
+   "countries": [
+    "gulf"
+   ],
+   "economies": [],
+   "severity": "elevated",
+   "severityScore": 5,
+   "reports": 1,
+   "also": []
+  },
+  {
+   "id": "india-s-peace-diplomacy-under-scrutiny-over-double-game-in-r",
+   "title": "India’s peace diplomacy under scrutiny over double game in Russia-Ukraine war",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcmRGeG56VFVqeWZfX1VhRExOVG04MS1RaEdkT29xaTZWSlBRSnBhdFJ6Vm1kNUV3d01nWFZfOHhwaDFmai1QcVpFSTZYdnp2MFkxRXRSYWtBTExDZV9ReU1Cd3JUSW1Bd1FrakZsVEFSakwxTHpoN1J4eTltc1pKY1V5VmdwVFQ1UU95UFRqZWRkMHoyM1BMM0NhMHNsWng0bWxuQWpSUnVoZjF5aVlELXd5YXpMd0E?oc=5",
+   "source": "Kashmir Media Service",
+   "sourceType": "Media monitor (Google News)",
+   "published": "2026-12-18T13:56:02.000Z",
+   "category": "conflict",
+   "categories": [
+    "conflict"
+   ],
+   "places": [
+    "Russia",
+    "Ukraine"
+   ],
+   "industries": [
+    "energy",
+    "transport",
+    "industrials"
+   ],
+   "countries": [
+    "india"
+   ],
+   "economies": [],
+   "severity": "elevated",
+   "severityScore": 5,
+   "reports": 1,
+   "also": []
+  },
+  {
+   "id": "india-redraws-its-energy-map-beyond-hormuz",
+   "title": "India redraws its energy map beyond Hormuz",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUTBweFdkaVFoVTNzSV9LR1VRN2Q0WkhpVDhyQzVfYV9VM2VabkU4ek1BYUNlZnRhSWVQcEFWcUk1cl93MExmWWR4NldRNGRQSjkzeFpNRXBwZ0VJMGdaQWpIZG53N0dQWTV0dmxmUTVxU1kyUlhnMjAtc1otV2FpNEdFWnJ1bDB6?oc=5",
+   "source": "Daily Sun",
+   "sourceType": "Media monitor (Google News)",
+   "published": "2026-12-18T12:25:47.000Z",
+   "category": "shipping",
+   "categories": [
+    "shipping"
+   ],
+   "places": [],
+   "industries": [
+    "transport",
+    "energy",
+    "consumer"
+   ],
+   "countries": [
+    "india",
+    "gulf"
+   ],
+   "economies": [],
+   "severity": "elevated",
+   "severityScore": 5,
+   "reports": 1,
+   "also": []
+  },
+  {
+   "id": "iran-hits-at-least-8-oil-tankers-across-middle-east-in-24-ho",
+   "title": "Iran Hits At Least 8 Oil Tankers Across Middle East In 24 Hours In Biggest Daily Toll Since War Began",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CSmdRLVBFNjNRMjVHb1Jaal85bEpvbThNZDgyYzZfdnUtLTkyWXkzV3pjWHU2blNITmNKTHdGUUp1UG1WUm1LUmtTWHA1alRUN3QwRk9yZ0xieEg4Q2YwdFlxNHdKOHprQkNuQUtB?oc=5",
+   "source": "Marine Insight",
+   "sourceType": "Media monitor (Google News)",
+   "published": "2026-12-18T11:39:47.000Z",
    "category": "shipping",
    "categories": [
     "conflict",
@@ -979,24 +1764,64 @@
    "also": []
   },
   {
-   "id": "us-tariffs-could-give-india-an-edge-over-pakistan-in-textile",
-   "title": "US tariffs could give India an edge over Pakistan in textiles",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNDREWXJTaGJnejc2bGhUMl9GSTZBZUY0ZU1ZTUctVHlNT3Y4YkNBSUYzRkVxSThBa3I3clR3VllJTXVkSC1SM1M5Ynp3dEgzNWlGSEcxdVlBMk1MN3NxVzdiTnotLUlnS2FsbTVGMlJkdXk2cUxrR1ItNlJZME1tQ3RKRXd5U3h2U3JwWVhESUVvbDFWd3pTR2JTNUZjdw?oc=5",
-   "source": "Operativ Məlumat Mərkəzi",
+   "id": "pakistan-7-other-nations-to-discuss-shipping-security-in-ber",
+   "title": "Pakistan, 7 other nations to discuss shipping security in Berlin today",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMzNSbWphTlhENnk5bnpOQ040NFVCbnlkeThNRkozWmlhcGU4Mld1Y3hUbXhqejVGZF9YalZ2SGdfZXJqbDR0YVE0amR4WmYxTEd1S1B2ZjNHSmQ4cTh4eGhJdEljenBFTFU5TnpfUy1mdlJMamFuYnhhUmp5RHhhVXJ2Tm0wWXJWVlBjLXRuTXhDcENjRnhmMUY2U0xMXzlYdVRVbk9EaVgxUVotcTY0?oc=5",
+   "source": "Arab News PK",
    "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-17T15:21:55.000Z",
-   "category": "sanctions",
+   "published": "2026-12-18T11:05:57.000Z",
+   "category": "shipping",
    "categories": [
-    "sanctions"
+    "shipping"
    ],
    "places": [
     "Pakistan"
    ],
    "industries": [
+    "transport",
+    "energy",
+    "consumer"
+   ],
+   "countries": [],
+   "economies": [],
+   "severity": "elevated",
+   "severityScore": 5,
+   "reports": 4,
+   "also": [
+    {
+     "source": "Marine Link",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lR0tmLUtfYXp6RU56QmR6VWlVSWZXWU02djVVZGJGYjIxRl94Y2ZPNGZFMzFXVkphWjYwOFNOVFJ1dnMxdlNhYkVQMWVld3IwVTJPNUdrcjNwRVRzUlB6UkFmbjN4aGYwSDdFcG13RlhBZmlwSTlJSVZkNDRUSTg?oc=5"
+    },
+    {
+     "source": "Arab News",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRmRZT2pGRlZoTHgwUVZIM1BzNER5dlJSeEtIOUp6SjJOdEstY090UWFzV0Zabk9hN1RUM1FxVE15bTlDTDdpS0dKdTBEWDZ1R1NhVWNMNWlocWNPQ0JRdUx3TVNPaDlGLUNoZ2wwellUaGZURjBjcGFUMmw2YnZTaV8tckhldzV6NzRNLUhCb3J0cm9UQ2VkMDdOdTVUM3Vfa2tvWFVFbUMwOWI3aXpQQw?oc=5"
+    },
+    {
+     "source": "Al Arabiya English",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd1pnbzh6YXBQV0ZVd0NuLW5QUXBnRUtrMTUyLVM5UkliU1YxOXpUMm1ORHdFSkdULWllU3ZCZ2MweE0zbFpMS2ZZbEtnWV9tUS1HTV9NcDZHTWdTSWt1bjFNTnFfUFNaNEVjbHBCaFhDTWVYUGNTTTlfekRQclpURVY2aWhXOWMxaXZmR1VTdG5VOHByTUF4U0dVRmRyMVJHRHkydDFkRzJlOWxlR2xUOEx5enhUemlSSVVJNWZPaGQyb1FnWGFLUGVBVdIB0AFBVV95cUxONjVFbFgxTlRnNUFrakw4UlpHb0dFTmcyNV9PNl9Rc1VBX2x1RGJHM1BoMDF4dGE5ZGpWZEN1TGh5TkhFNnA1VlVCSnpDb3J6V0FwbEFaUVBiaDZxY1ptbkJSVjVPVkJUN2JDZ2FoXzlfSjZIblZCUTRMLXl6eG8xZXJyZlN6ZkhxMFE1Yk1mYldoMkNhU0t2U0FPSklhc3A0Q05MVFpLZGpveGhYbk02aHJvWUs0RXVrR09QajRSLXBkZTNMRTRLcDU1UUU4YmZz?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "iran-s-5-8-billion-gold-trade-how-tehran-worked-around-us-sa",
+   "title": "Iran's $5.8 billion 'gold trade': How Tehran worked around US sanctions",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPd3FKcjdJQzh1aW5oWDZ1TjNrZzloNnBtM3BHRVpmVENtbDFFREtrWGdFdnAyRmhjcnRfY3JacVQ1bjBLZFhkaWFVeTlVUkpDWWprZjlxczVkZTNNTkQ2VkRIUUtLSkRRVEZVaGtDWmJwVFFwT2JXd0lUNGFZNXNrSFN2UDFIZmw5cnNsV2VMdXZ3VENNNzUtQjVWdFBFZTFJU1ZHRFhJYmMzREY3RUY2OEFZSUNFMkV6UWhrenFxX3hHQUZIZG5lc0ZZa2xrUEY3VVhxbVg4VzFRVkJZX3dHelJyOGp6bk9yQ2RzbzY5ZWxlUdIB9wFBVV95cUxOa2RRRUEwUkpEME1VTVpOdWVxbG1VWG1Dc2RvOGVlN0tqb184YlplSk9Pa2hJeVViVnd1NVRnMjVZaTBZT0c5MWFpN0dXOHl0MEkzOWVvVl9hN0ZMOF9nU0hQbkdfak9uU19uTThLVDJ1MVpDazlSWm9zSmZqcDViWWgwTDNOTVJOOTgzelR3TlJDWmpiVmJHamd4SDBZNFk3RjlkQjNPV1FMaXdfeGk1b3hOZE1GTmwtX3Ffb1QxSEJZQ1ZyZUFUUGpPeFBxVUgyS01MYnRQWG5tOGlLbEtaRk43WGU5bGtValYyVHZRYWpITWhacHhz?oc=5",
+   "source": "The Times of India",
+   "sourceType": "Media monitor (Google News)",
+   "published": "2026-12-18T10:11:00.000Z",
+   "category": "sanctions",
+   "categories": [
+    "sanctions"
+   ],
+   "places": [
+    "Iran"
+   ],
+   "industries": [
     "industrials",
     "tech",
     "autos",
-    "agrifood"
+    "agrifood",
+    "materials"
    ],
    "countries": [
     "us",
@@ -1009,12 +1834,12 @@
    "also": []
   },
   {
-   "id": "syrian-seafarers-are-being-killed-in-black-sea-drone-attacks",
-   "title": "Syrian seafarers are being killed in Black Sea drone attacks",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeFhtM2V1Tm1JdTlVMnB6V0Qta01JX0FWR0hJb0tlQ2lMc2lmdTNWTDV0Q0t1NFFHLVFQYlRVX1B2VkZwS0xWUFRWbnFkdXZSZHRwcm9mb0VFYW1jY3pjMXNVNElqRWQ4T0V3eEZJQnhWS2Q2b0FaYXNpbDVqdmUxejYtYVdSa0gzOW14b08yRdIBlAFBVV95cUxPWVQ4WnNBbW9kVHpZdVR5Ykw2YS02ZVkyemtNQjBNOXJBVWhFNEN5R292d2hsc0hrR1RVVGhFOFRIYjFqX1lJT1lGM2N1dlRLMW1OR1RFeElFSWlVOTI2Q1BWMjhSUEdiS2Y4VUJZZUZGazFpd1p3Qkwwc2pIazdGNUgyNWpGUVFsQ1ZGYXJmZlFFc2FB?oc=5",
-   "source": "The New Arab",
+   "id": "drone-strikes-hit-three-ships-off-romania-s-black-sea-coast-",
+   "title": "Drone Strikes Hit Three Ships Off Romania’s Black Sea Coast | Videos",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTjRJd0VOX0dLYmhhSWhyWk53ekJYNDBrNGdSZVNpcEswRTNkRWQ4Q2MwWE1Wd0dZNV9UYXh5RmMzTkxZQjBCZFJyN0NiU3lIaGtVMzgzbThHZENFVHIxXzJBcm04U09WaVVhR0lLTHVPOXZyX3BWQUEteV9RaDhNQV91ekdKb0pBUW44ZVZrSnZ6LXdROW5oRnJ3aGM1V2FBY0J2Zng3UHdDSHYxZk44ZFM4UDdVRS0wbHfSAb8BQVVfeXFMUEZWbldlSVBtMmhGNDV3WFN5NE1MRTY4d3Nzd2hDRURuM2RkM1ZnU1NCYy1NbnRCZWpXTlk1OEdQU1FYaWNjeFhwRks3WWpLU1dOR1FxYXlXaXZDamZzX3BBZGVBVzJKVnY3enBIM3F3bEJEeklERDFmcHUyWDdpOVdSazBFa1E0R0Zlb2pLZ050b0VxVEtGZnVxZzdJcnZhWU1JM2VxWjQ3eFdLUmt1NmdUazdyVkU1MlY3ck1TTzQ?oc=5",
+   "source": "Hindustan Times",
    "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-17T13:57:45.000Z",
+   "published": "2026-12-19T08:45:31.000Z",
    "category": "shipping",
    "categories": [
     "conflict",
@@ -1031,11 +1856,11 @@
    "countries": [],
    "economies": [],
    "severity": "elevated",
-   "severityScore": 5,
+   "severityScore": 4,
    "reports": 1,
    "also": [],
    "assessment": {
-    "headline": "Syrian seafarers are being killed in Black Sea drone attacks",
+    "headline": "Drone Strikes Hit Three Ships Off Romania’s Black Sea Coast | Videos",
     "risk": "elevated",
     "note": "Keyword rules read this as shipping chokepoint disruption.",
     "industries": [
@@ -1082,50 +1907,16 @@
       "why": "Risk premium on Indian assets"
      }
     ],
-    "at": "2026-12-18T10:16:56.934Z"
+    "at": "2026-12-19T09:50:25.441Z"
    }
   },
   {
-   "id": "zelenskyy-meets-india-s-modi-in-brussels-to-discuss-ways-to-",
-   "title": "Zelenskyy meets India's Modi in Brussels to discuss ways to end war in Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMnpoVVU3bC0zcUJEM3NLM3YtU0pNUUd2YWR2ejV6bWJmakRIZDJ0ZUZlNHBqcTNHcUdUTWFpUjBqLUpjbTVoSXBwUFV5N3VPRVhEU0FGTkxGRmJsdWJGNjY4UkpvdVpRaXVrOFhTdVRObnFPR2xTcUs5ZnF1MnlZNGs0YUVGZndqRzVuRmd5M1R3QQ?oc=5",
-   "source": "RBC-Ukraine",
+   "id": "air-india-flies-delhi-london-route-using-fuel-made-from-used",
+   "title": "Air India Flies Delhi-London Route Using Fuel Made from Used Cooking Oil",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaHMxTW9VVTBzb0JfdzExM3BZd1hNWTJtckZlUTFPdDRDTVVfM1pGWWZzb01nVEtOYlZMM0Q4S2pXWDFUbzhvdkVtbklna2hYcnJZeWZheUZ0N18tcWF2cGNMVmgwREp6TjU0X1RLQlBsN21ubEYtTEtfU2ozbnVjY0x2WWpaWmp6dVlGVVBSNDg5aGlxbFJXSlFR0gGfAUFVX3lxTFBGS0ZTVE5WOTl0Z0hVMzNpODZad25IdGNmeTdlNS1GTjVHZlBJdmVNdmVUOWdKTEhONktWYVA4Qi1HVU9TZldTNW9aSmtmemFWSzBrMWtWVWxEN24xRnFVRUU1X1dXU0JIN3hOS3g5UHRYcm8zSm1DV3NFOWdvLVRyM3dnYmI2Ym15b3ZyYi02RUd5UzNweWI0elFYdFJyMA?oc=5",
+   "source": "Tupaki English",
    "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-17T13:33:45.000Z",
-   "category": "conflict",
-   "categories": [
-    "conflict"
-   ],
-   "places": [
-    "Ukraine"
-   ],
-   "industries": [
-    "energy",
-    "transport",
-    "industrials"
-   ],
-   "countries": [
-    "eurozone",
-    "india"
-   ],
-   "economies": [],
-   "severity": "elevated",
-   "severityScore": 5,
-   "reports": 2,
-   "also": [
-    {
-     "source": "The Assam Tribune",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNV1lJRTVrSjdncFJWOEpXT052c19WOEd0aFU0QkJXOXZRZXJ6N2ZBeFQyYVRLaEY5U2hybWg5eVB1b0MxVHprbnRfOWR4NGVScEpoX2E4cnNIZmRrMTE2WFF2YWdTUHlWNzZiUTA1UWZrZGp1cmtOS0dOM2FlUmVVaVIyQ2MyNFFsdzV2YU5YRHJodkY1T0RHdlZzSHZBckxseld4aFJRbVVvTUhLSHRYc1MxUVFsa2JPN0HSAb8BQVVfeXFMTnFUb1RxYXh0LXBDTkNkTzRGSk0zYnVGTE9WT3MtZnAxSDJ1OGpGd1p1V2hTN0llQ19YN1pGNnNtTnJqSlJ1WkJhS0ZxX1RQek4xakhzOU5VOThJaHh6RGxJY09lblZ3clhkeHg5eTd5LVV3ckowN0JNVXpnSFIxUzM3cWphMDZDS0REbzBCQURMSTBtck5vaXBTcnltdl84OE42MkpSbktEbEZJMFE3REJZTlNRRWozTy1ZMzFRcDA?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "gandhar-oil-refinery-gandhar-trading-window-closure-dec-2026",
-   "title": "Gandhar Oil Refinery GANDHAR Trading Window Closure Dec 2026",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeUF0VW5tNnM5cTdEdjRTcEctWEFoQ3ZDODhDSFUxNXBpSEN5UkEzNmVaYnNjM0ZRa21ReUItalNCd0VQTmVFLWtYaC1UNDV4LUlyN2tBUmplZUVLUnhkeFJFSVV3NkpTRWRnUktNTl83aGdDVkF2NkdFb2Z5dWhIQjZVUjBGNVJ2a19aZV9EOVBPeVg1YUxoeTltRXZxdEZXSkZzc1RzTU9iV081MldReXRSbkFwSDg?oc=5",
-   "source": "Kalkine India",
-   "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-17T12:17:00.000Z",
+   "published": "2026-12-19T08:20:57.000Z",
    "category": "energy",
    "categories": [
     "energy"
@@ -1137,139 +1928,171 @@
     "transport"
    ],
    "countries": [
+    "india",
+    "uk"
+   ],
+   "economies": [],
+   "severity": "elevated",
+   "severityScore": 4,
+   "reports": 1,
+   "also": []
+  },
+  {
+   "id": "fpj-quick-take-at-12-pm-devendra-fadnavis-calls-for-unity-at",
+   "title": "FPJ Quick Take At 12 PM: Devendra Fadnavis Calls For Unity At World Hindu Congress, US Sanctions 2 Indian",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOQ283cXp6ZmJLSENKSl82QTJWOXhkSnd6cy1aS1Q1UEh0OUlmMTIxVVpZQld1NHBTODJ5cXlTWktwZXBDX3FpVG1JbFZhRjMzQTlNUDU5NTVZU2VBU1hYblVKNVhyUlBCN1VPSkpQakdtckZmWWFDclNGVUtTY3AxU1hWTlN6RTJiYmZkcVRucXZKTl9xTlVZSXEtcHc4alJfbDJmWEhMaHdjQ05NR01kZkZWd2tCaERja1BhWVdYdWxhSDZTMTFzd1dGY2wtSTMwTXpJYUt3eFRWRHZNVElPYmtfWHJhbzM5MUMwWGtsdnpxTjNOek5z0gH8AUFVX3lxTE95WUhWNEc2WGZYT0Y0Y3hCY3dWSGJ6ZjVtU1dQTG5UV0NhamFmaG9odEhkVER4Q3J4S3YtV19kMFBxampFZEFPQTlWdjNoQ3YtTWQtV0VZd2FPUkJxbkktNHNvYnZ5TUFGNmVwOGR0Y01Ea1llaDdQbDBNNjAwZm41aTRQRm5LWnZ4WGI5UUNmMGhWc3hLM3B5dFFrc09yVEM1S3dNRWJOd0JWMmxHeHdmWVBJT3lkcW0tVk9rMXU0dXZVcDZJYl9icFdkOW1LTVk3S0dqSGxJd3lURjlGazduaUlCS0lxakhHb2JGc2oxUk44d3U5Z3ZZWmltYg?oc=5",
+   "source": "Free Press Journal",
+   "sourceType": "Media monitor (Google News)",
+   "published": "2026-12-19T06:31:51.000Z",
+   "category": "sanctions",
+   "categories": [
+    "sanctions"
+   ],
+   "places": [],
+   "industries": [
+    "industrials",
+    "tech",
+    "autos",
+    "agrifood"
+   ],
+   "countries": [
+    "us",
     "india"
    ],
    "economies": [],
    "severity": "elevated",
-   "severityScore": 5,
+   "severityScore": 4,
+   "reports": 1,
+   "also": []
+  },
+  {
+   "id": "indian-oil-refuels-air-india-s-london-bound-flight-using-sus",
+   "title": "Indian Oil refuels Air India’s London-bound flight using sustainable aviation fuel: Here’s how it's different from ATF",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPTDFEZms4SnlEYmo0RW93b1NnQzRCMUFWVmp1NWxnTlYzUUhuZExnZERsMGFXMFdNZU1TU3lqbnVScVNWaUxvWmNCampNOE9GQzVNblpLRmNodWZQM2pDQkJ2eUE5UUJzbTB0dmtrbWZHMHgtbzVJMjJ4Q29ZSlkxX1Q4blczSXBNSVJKc2R1ODJJalAyZWRaQVNJcVNCVkxtc3VVWkpHbG9MdUV0RTNFUXN6N3BVLXJKbkFkb3lXU3QtUGZvQXE0QXh3ZmJxaE9zMVNiU2F0RFpWVXdaRlJwZU05a24yVE9NeWFHQ01pVk1Cekw5TFY3WjBGZVNSWDJzdE5FSmZ4MNIBjAJBVV95cUxPUlh1MjJMZDRpa1d3UkNDemZDYUEzZVBFWG9XcmtzUHVpUEtnNUZiZW94azZYbHlKMnRDYlJmdHZrNEJCUmROY0RFemJaSjhzTnVUazV5V1dhNFk2R0hDdzhvTU44bi03U3VDLVlTdWVlR1ZaUVdlSk9POHRoUHpEUER6bmVkQm1MUlhmejlySTd1cUVrc1c4dW9PS2xWalMyc1hYUUJ6OWVGTmRNNnBLeG1YV1FYZmx1bWRRLWo0UWM0bjN2ZllHU1JiX0RWTkpTNW5xcUJtQVZVbjNnMS01dFExWFBpbHg0NW1ITFFjYjdSZHh3YTh0SjQ0ZTZ6Ymh0bkJGZ0RzVlJsd0st?oc=5",
+   "source": "Livemint",
+   "sourceType": "Media monitor (Google News)",
+   "published": "2026-12-19T06:30:18.000Z",
+   "category": "energy",
+   "categories": [
+    "energy"
+   ],
+   "places": [],
+   "industries": [
+    "energy",
+    "materials",
+    "transport"
+   ],
+   "countries": [
+    "india",
+    "uk"
+   ],
+   "economies": [],
+   "severity": "elevated",
+   "severityScore": 4,
    "reports": 2,
    "also": [
     {
-     "source": "HDFC Sky",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNmo0UmZTM0Fsb0tCbF9jZFlIUFpQZkNCVF9BdHpONlFVbU8yWUxTc1VVWkswWVY0Zk5YbmR5TzVGOXpkOUk1UWlXWElyZHZKd2NEY2lxNDl3WmFMVktuV01HZzI1OEpYbVY4dHVqZldRVGVfd3VfeTA5YkhFWV93bnJHV2hVdTdIbHBsUA?oc=5"
+     "source": "Dailyhunt",
+     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPaHlvVWZ2d3oxeklLRllVOVF5SE10LWVwV3QyX2VpdUJ0WTF1b1FOR1BPYng4YWxEQlhWWEtNazNScW5ZQWc2Y2FIZGUwVkE5VmgtUkxiUnFrMmxyeFFaR2hTemJIcG1QTkFZdHNJdUJoX05rVWNTM2FUT3p4MG84LUo1cUFDSTNDUDYyTVY4ZjhmTjJNd0w2RDRPWkdzZEk1R3o4T3BYUTI0Wl9MTEVwYVctcGxiTkowU2JmRUo3dHNaXzJxcTJvejFPdWZ1T3NLTzl2YlF6eUZneFlOd2JSQXFsMXNPeE1wS1ZDLTJ0UGtKX0tCbV9UanRZeTBMQ19UTTdmc0pMTm5lX2hNU1hGNGJoTUxqdw?oc=5"
     }
    ]
   },
   {
-   "id": "indian-navy-and-eu-naval-mission-sign-framework-to-keep-ship",
-   "title": "Indian Navy And EU Naval Mission Sign Framework To Keep Shipping Lanes Safe From Piracy",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSHdOSlVpYUtJaUxuSmg2S3lCdVBpLTlQNUlhWUctUWFmS2p3Q2FLVUMzMHh3Qm1VVXc1cWxURmxvaF9WRHA5aDZaaENrZTByYXllcHZpWFl2RldMWHVCWVRlV0RuOEVxSDdJMmZZcVIzenl5clR4REhhS2RYN0NLYnpDQUFVZw?oc=5",
-   "source": "Marine Insight",
+   "id": "strait-of-hormuz-faces-200-shipping-attacks-since-iran-war",
+   "title": "Strait of Hormuz Faces 200 Shipping Attacks Since Iran War",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9US0VVWmFLR1V2S0loYUlneVp6SHZKMjgxZUdSQzVrMEpDb1dJSjRFZ29Zbk1XUjZnOWpYVTltRVotQVRKWi1ia3VSemZFcExMeHgyNktNandGSzYzaUxySzMtRDJwdkkxcjg4cUJFdkFlYWF1ZWd0TUlqbUM?oc=5",
+   "source": "https://newsalert.com.pk/",
    "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-17T11:21:21.000Z",
+   "published": "2026-12-19T06:21:27.000Z",
    "category": "shipping",
    "categories": [
     "conflict",
     "shipping"
    ],
-   "places": [],
+   "places": [
+    "Iran",
+    "Strait of Hormuz"
+   ],
    "industries": [
     "transport",
     "energy",
     "consumer"
    ],
    "countries": [
-    "eurozone",
-    "india"
-   ],
-   "economies": [],
-   "severity": "elevated",
-   "severityScore": 5,
-   "reports": 1,
-   "also": []
-  },
-  {
-   "id": "oil-india-joins-venezuela-oil-project-contract",
-   "title": "Oil India joins Venezuela oil project contract",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiMHFGQlFCdUdYSk8tU0p3MnZqbVNCYS1zZUEyelNQVmhUWnp4Wm5kQjNkcHhDRnJJWk1veWZ0YmdSNHNjay1YUnROY29jeEdKUUw3VlRpcV9LeHFmMjFOOTdmY21aWkhLNzhBZENRajFUajQ?oc=5",
-   "source": "NewsIP",
-   "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-17T11:02:38.000Z",
-   "category": "energy",
-   "categories": [
-    "energy"
-   ],
-   "places": [
-    "Venezuela"
-   ],
-   "industries": [
-    "energy",
-    "materials",
-    "transport"
-   ],
-   "countries": [
-    "india"
-   ],
-   "economies": [],
-   "severity": "elevated",
-   "severityScore": 5,
-   "reports": 1,
-   "also": []
-  },
-  {
-   "id": "can-the-oil-that-fries-your-samosa-power-an-air-india-flight",
-   "title": "Can the oil that fries your samosa power an Air India flight to London?",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWkduclR5cXRzSDVIaDlySG9OLXB0ZTgtZGJ6ZkIwVlhVN2tGMGpaZFpyTW9nekVDNG5TSko5WVpac2Vlei11M2E3RmNCcUFkVE9rVzZDRGFWVDNJczFFZFNDRUZITHRBZWhQZV90aUxlLVR3TENzZlhxNThWZnZoR1Y1RHVjSzYtaG5IQmwwdmFpZ00zVEpka3Fob1RsRE8zckEzYWgwdU9ZN0k?oc=5",
-   "source": "Open Magazine",
-   "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T10:07:50.000Z",
-   "category": "energy",
-   "categories": [
-    "energy"
-   ],
-   "places": [],
-   "industries": [
-    "energy",
-    "materials",
-    "transport"
-   ],
-   "countries": [
-    "india",
-    "uk"
+    "gulf"
    ],
    "economies": [],
    "severity": "elevated",
    "severityScore": 4,
-   "reports": 1,
-   "also": []
+   "reports": 2,
+   "also": [
+    {
+     "source": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcnJrNmsyZ3U4bnEySU94MGVOdTdLVkh2ZUZNU1RmRm9POEVIa1lHTlR1cGhRand0cUpjM21CdHU3YVFJZUZWMmVwTjVjYlVYWDVIdDNCTENOWFhleUd1YnZHS2otd09HOXZpRDA5LWZFMjlRNE5ReFFTWjZTTlFpLUJhNk1KUXdZd3daNHNlUEZxSFNxTzJXTm53?oc=5"
+    }
+   ],
+   "assessment": {
+    "headline": "Strait of Hormuz Faces 200 Shipping Attacks Since Iran War",
+    "risk": "elevated",
+    "note": "Keyword rules read this as shipping chokepoint disruption.",
+    "industries": [
+     {
+      "id": "transport",
+      "score": -2,
+      "why": "Freight, insurance and fuel costs rise"
+     },
+     {
+      "id": "energy",
+      "score": -1,
+      "why": "Fuel marketers' margins squeezed"
+     },
+     {
+      "id": "materials",
+      "score": -1,
+      "why": "Crude-linked inputs costlier"
+     },
+     {
+      "id": "consumer",
+      "score": -1,
+      "why": "Imported inputs costlier"
+     }
+    ],
+    "economies": [
+     {
+      "id": "fiscal",
+      "score": -2,
+      "why": "Oil import bill swells"
+     },
+     {
+      "id": "inflation",
+      "score": -1,
+      "why": "Fuel and freight costs"
+     },
+     {
+      "id": "rupee",
+      "score": -1,
+      "why": "Importers' dollar demand rises"
+     },
+     {
+      "id": "equities",
+      "score": -1,
+      "why": "Risk premium on Indian assets"
+     }
+    ],
+    "at": "2026-12-19T09:50:25.441Z"
+   }
   },
   {
-   "id": "indian-oil-refuels-air-india-s-london-bound-flight-with-indi",
-   "title": "Indian Oil refuels Air India's London-bound flight with indigenously produced sustainable aviation fuel",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONjJRNVAzZHlmOFBNVTNnb3dPc1RBSHkybnBWdTJTZU1HZWFJUllFRGdETlEwMkpMdnVxQnpVdlV2eldiYUVnbDNzUmVyZ28wamJmTkhqc09vWWlrRExST0dic1g0dFUwNDhOWmltRF9LTTZzQ0dtenVVMGRqUU9CTnlHSFZJMm5sa25Va0pxMHg4OWotY2FqY0NEWlB0ZjZtNkhSSTRwZy1ick01Q2djdndhQk5sdHBaLUI3SXZwYkFpYmJScnM2WWRHM3lTMGE3NGlwbkcxTjc2bWI3eTE0SVNIV1JLWVFibGc?oc=5",
-   "source": "ANI News",
+   "id": "india-us-trade-deal-may-boost-lng-and-lpg-imports-revive-sol",
+   "title": "India-US Trade Deal May Boost LNG and LPG Imports, Revive Solar Module Exports",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZThSS21wRU5LZ2dwNU5WakdmLW1KVm9DQUxWcUlzNDVLUDZZY2owYVlycWZ4bjVmNmJQMjRWUDI2RV9TWEI0Vi1CUWlibzR0UzROajNTdUktSjAzREFxUTlhN21jcUVXMkRHLU1rRlU5Zm9kTEI5bVBzOFhxaTdObWJncG05R3E3R29UcExpRmJoMVJKNFh4ajAtc04tREZIX3pjMDRR?oc=5",
+   "source": "Chemical Industry Digest",
    "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T10:06:00.000Z",
-   "category": "energy",
-   "categories": [
-    "energy"
-   ],
-   "places": [],
-   "industries": [
-    "energy",
-    "materials",
-    "transport"
-   ],
-   "countries": [
-    "india",
-    "uk"
-   ],
-   "economies": [],
-   "severity": "elevated",
-   "severityScore": 4,
-   "reports": 1,
-   "also": []
-  },
-  {
-   "id": "eu-and-india-sign-fta-tariffs-of-up-to-22-on-iron-and-steel-",
-   "title": "EU and India sign FTA, tariffs of up to 22% on iron and steel to be eliminated",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZWNQcWJOa1VLSnVEdlVtWjdtdUpENkRQdVkzUUMzbjN1Qm40NVd1bXhiem5JdkVnMFM0RWpocXdJbm4wWnJGY216bExMbktGd2R3ejVEM0NaM0M5d1hGOUYzUVBXQ3lWMDhuc2FnaVFRUTlkazRkYmx1ZkJ2ZkxZN3YyaGl5dW1kZWstV0lRU1RhcW9ZQ0xJNm1jbDVfTS1V?oc=5",
-   "source": "EUROMETAL",
-   "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T09:44:25.000Z",
+   "published": "2026-12-19T06:20:58.000Z",
    "category": "sanctions",
    "categories": [
-    "sanctions"
+    "sanctions",
+    "energy"
    ],
    "places": [],
    "industries": [
@@ -1277,195 +2100,7 @@
     "tech",
     "autos",
     "agrifood",
-    "materials"
-   ],
-   "countries": [
-    "eurozone",
-    "india"
-   ],
-   "economies": [],
-   "severity": "elevated",
-   "severityScore": 4,
-   "reports": 1,
-   "also": []
-  },
-  {
-   "id": "zero-tariffs-and-600-billion-spending-claimed-by-donald-trum",
-   "title": "Zero tariffs and $600 billion spending claimed by Donald Trump spark scrutiny over India-US trade deal",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSXZBZ2c5c0ZyU1ZVMGtFX1RjTW5HOTNkR05EU0NIWFV5bllXR2hOSUUtb3BWdnhlcHNkV3hEU1BIV0NhbzVYUDdLc00zNDhFZnJtZUVFNzNDV2NzLW5ZSlNYUXhvbUoyaTA5S0d5MjI4dFJNMW5ZdllmYXNxX19lbzBQVzNmVlM3MlRSQ2MzZWhSYW1DdTFNYWVUT2xucmluM3laNnlkczEwX2pLN2E3MEdUVEFDeGRHMDhiamlsYmdKb1lXU0Y4ZA?oc=5",
-   "source": "prameyanews.com",
-   "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T09:04:20.000Z",
-   "category": "sanctions",
-   "categories": [
-    "sanctions"
-   ],
-   "places": [],
-   "industries": [
-    "industrials",
-    "tech",
-    "autos",
-    "agrifood"
-   ],
-   "countries": [
-    "us",
-    "india"
-   ],
-   "economies": [],
-   "severity": "elevated",
-   "severityScore": 4,
-   "reports": 2,
-   "also": [
-    {
-     "source": "The Daily Jagran",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZEVhc0twNXJ5OWhMcUdfR08zeUFCck5uOGFrWUZkQmJ6Ni1lRk5HY1lHb2ZiOXVHZ0dIcW1Bb01YMUp6ZDdKbWJZd3hHNk9jS2trb0o2NDBaazVOM0RuZmRkV2JrQ25nRlFaYnhzaF94djRFdmtoVXJjNnE1YnpYLWFDclpxUWxpTDNsOERPV0tlSVJRaWlubUFpb0cxMGlZVGw5Nk94NHh2Q3lFTTE0TzhUa3RZd1N0Q180bTlMNXg3eUF1aGN6eG52TXhCRFM0R2hYVUctQlYyYXBNb1o1TzQ0eUsxdThBNHpGTtIB8wFBVV95cUxPbk1ULUx5bFU3Q2RDMXp1QlE0eW82bXNObHlmZUZSN2JhNW9pclM2blVlX3FDVV92ZDJBX2FGRVU5cVdLMDJRVDUtWFVGZG9TaGF2aVNVLVJmR21GcFBZd1hSUjdDUjZieDg1RlNYR2JsRHZnVVM4WDE2R2ItSFFTckJGUmdtY3RXNVNVMnpQSHZEenp2a1dYZmlPWmtnYnBEZVRjOUhZM1oxWXJsSTY3TUlNcHNOZTF6Ukd3QlZnTFRRcnU4WDVvWU5jak1GbjlkMHJEY1pORGRDYXNpeVhVb1FJQ04wU1Q3Z0htQ1VUem9QMG8?oc=5"
-    }
-   ],
-   "assessment": {
-    "headline": "Zero tariffs and $600 billion spending claimed by Donald Trump spark scrutiny over India-US trade deal",
-    "risk": "elevated",
-    "note": "Keyword rules read this as trade deal or tariff relief for India (India).",
-    "industries": [
-     {
-      "id": "industrials",
-      "score": 1,
-      "why": "Engineering exports gain access"
-     },
-     {
-      "id": "autos",
-      "score": 1,
-      "why": "Auto-parts exports gain"
-     },
-     {
-      "id": "agrifood",
-      "score": 1,
-      "why": "Farm exports gain access"
-     }
-    ],
-    "economies": [
-     {
-      "id": "growth",
-      "score": 1,
-      "why": "Exports pick up"
-     },
-     {
-      "id": "rupee",
-      "score": 1,
-      "why": "Better export earnings"
-     },
-     {
-      "id": "equities",
-      "score": 1,
-      "why": "Exporters re-rated"
-     }
-    ],
-    "at": "2026-12-18T10:16:56.934Z"
-   }
-  },
-  {
-   "id": "mercedes-limits-india-price-cuts-to-rebuild-margins-as-tarif",
-   "title": "Mercedes limits India price cuts to rebuild margins as tariffs fall",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYWxYWnVhdEtkSkFpRjZ2XzRwRWd6TkUxckduT3laTVY1U3Q4c0J5S1Bja3RUYlVhNGdLbGxqZ25KQk1acmhtNDhDNk5ycXBoV2lNR25NSTYwUTFSc0x0SDNGY25YU05OcV9FZHVWWlJNVlJLb25GbkE5Q3VPUGU0QlN3ankyd05HNlo5eWdxMm1ZRFdYRDFQLXVBVjFKa0diRE9DOFZ4T01jV01kVlE?oc=5",
-   "source": "Reuters",
-   "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T09:01:55.000Z",
-   "category": "sanctions",
-   "categories": [
-    "sanctions"
-   ],
-   "places": [],
-   "industries": [
-    "industrials",
-    "tech",
-    "autos",
-    "agrifood"
-   ],
-   "countries": [
-    "india"
-   ],
-   "economies": [],
-   "severity": "elevated",
-   "severityScore": 4,
-   "reports": 1,
-   "also": []
-  },
-  {
-   "id": "india-open-to-buying-more-us-lng-if-prices-are-competitive-s",
-   "title": "India open to buying more US LNG if prices are competitive, says Hardeep Singh Puri",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeG4wVkdYTnVnR0RCVHlaSWNQenZzUG1GbDc4UzRKWlZNdXRhY0dveU0tdnJyaTdjUWNWSGF2NnZ2M0ZrMnpmdmxhMzhNUjR0ckZDb2xFd0xfbHVFSURVQXQ4MDBnNXdLa0haS1hDM1l3WnBMZ0NBN2tRLW1iaXVPYkhFNm11RWZ3YU1lcjcwYzZsSGwyV2pIQ1Y1MmQtMGlKajBOTjdLc2VGMWtsYXBWNzJvUWE4TF82eGRNNEN0YVZDQi1aVE9QYUY4T21JQWJmWXduWkJmREZvS0xndlB5TDRkN0hDUmdJMk9IQXM3TnV3d9IB9wFBVV95cUxQOUFqSTRGbVBoQm5TVDhJbEJEQm40Zmg4U1dTODU4dVhjM2hGNkpPaDRlbS1ZWEVGdnI2aG9wX2xQNjQ1Z0s0c3JtNEpxMjhUeHc2bUN5SjhwRkQ3YXg3cHNFTno4c2VXaV9ad2Rld2xfa194MnJJaFowb2xQLWZTb3RmdnZTZ01Gck5qLUNhUHgxWDhUN2pWUWpUUDZ0RFZreDJrMXJBTHRsZkRXZ3BKWE1pZzBGRWZ4ZXJmZGpIYVJ3WkdmZWk5WEdLUVE3V0NCOFRIc0IyN3RKaVJ5eXZJOW8wZnhnOFZBc0F3VlZQekpHMmVmMGFV?oc=5",
-   "source": "The Economic Times",
-   "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T08:49:58.000Z",
-   "category": "energy",
-   "categories": [
     "energy"
-   ],
-   "places": [],
-   "industries": [
-    "energy",
-    "materials",
-    "transport"
-   ],
-   "countries": [
-    "us",
-    "india"
-   ],
-   "economies": [],
-   "severity": "elevated",
-   "severityScore": 4,
-   "reports": 2,
-   "also": [
-    {
-     "source": "ET EnergyWorld",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZUI5ZHRRMHlVazhSbXJQNXk4RU5rX0IwdEdVSUh1MTBZRnUzazExTkwwQUI0WkEzeC1aMDdra1dsaXpCcXotRVk0YUtqSE5SazVXcElEdmtRWEM4dkFQbjlBX3VuaHMtdGpGQm5TTjV5cVhlUWZVaVJXTkh4NkI3SW82Vjgwd2pQYkFsVmRhS3dwY1VDMjRMN1RBU185RzFWczlqNnIxeldtT1R1elNXZFJveFpDR0g5d3Z4YzZfSkFQbklQNTlRM2RZZWZrUXZKMC1TYzgxY19pMXFnZXN5SkxVRdIB4wFBVV95cUxQZUI5ZHRRMHlVazhSbXJQNXk4RU5rX0IwdEdVSUh1MTBZRnUzazExTkwwQUI0WkEzeC1aMDdra1dsaXpCcXotRVk0YUtqSE5SazVXcElEdmtRWEM4dkFQbjlBX3VuaHMtdGpGQm5TTjV5cVhlUWZVaVJXTkh4NkI3SW82Vjgwd2pQYkFsVmRhS3dwY1VDMjRMN1RBU185RzFWczlqNnIxeldtT1R1elNXZFJveFpDR0g5d3Z4YzZfSkFQbklQNTlRM2RZZWZrUXZKMC1TYzgxY19pMXFnZXN5SkxVRQ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "exclusive-chinese-indian-refiners-seek-to-loosen-terms-in-gu",
-   "title": "EXCLUSIVE: Chinese, Indian refiners seek to loosen terms in Gulf oil contracts",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFVsSEs4N1hmS3hrbE02QTJISm8tR2lYX3c3TmpENDEwNkN1b2t6UnFNMm0tMFh0NElXT0RRRU56alVxNjZlNTJPUERuVWpXYzF2RGxaeTdXTXhjVl9aNVFEZVNTSFJmX3NMeTVqT2t1ZVhtWmVrQlhycGhEVGJCb2NVS3dwMjFDckZwSkhBdy1EekJUNFRTcG16TlZJbWU2NXhJVmx3RFI1SGRHZGtIcWdR?oc=5",
-   "source": "Reuters",
-   "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T08:08:14.000Z",
-   "category": "energy",
-   "categories": [
-    "energy"
-   ],
-   "places": [],
-   "industries": [
-    "energy",
-    "materials",
-    "transport"
-   ],
-   "countries": [
-    "china",
-    "india",
-    "gulf"
-   ],
-   "economies": [],
-   "severity": "elevated",
-   "severityScore": 4,
-   "reports": 1,
-   "also": []
-  },
-  {
-   "id": "india-us-trade-deal-govt-sources-take-critics-head-on-with-a",
-   "title": "India-US trade deal: Govt sources take critics head-on with a fine print defence",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeHFWbFNscGhxN1lFQ3FHaDJ5Z05HWkFYVUh0a1F1SHVsWVB6ZGpjXzBQcjl4VlJEeXFaY01CSDBnUEhkemVVU3FzRU9RN1RLcTZQWEw2NlNWQWdCZ2hYZ3M4blk0YWY0d0l2UXpRb0Q3WWJQUVJ0amw2aUJlODN4TmFqUEM3SUZMbks5dlVnVTZuQUZ4WC1NcVNBRWJSSmV2Q0lxek1GcGZOb1UtU0s2YlR6X0FoUFpYbnhXZjNVTGtHVjdoTzF4LUFkNWZKVmRFa2wyc2Y3N2xwQWVPU0hDOGtnS0RlT3RZVDlDVWl2S3TSAfYBQVVfeXFMT0ktQUFfWFh3TzRuaUJDdnFPeVptUU11bkwyOHJibzhwN0QzbG9zSmFZTUZrSnhLSzBBMzh4dVlMZ0pucjh2Zk1ZVzZJeDV3b29pVDVTM25WUlRmM2NxR1NQc0Q5ZmNvUDZWS2k5dDVBQnpMQnNfNy0wNlNHVXVqVlVpaHI3R2ktdWtxUFlURWVwZl82Smg3bTM3WXpNMF9xYlR5bFZPbS1COG4zdXBzS1ZoY3oxeEhKeFNTazRqZElRbkl3c2I0anFuRWhTRzdweGpCdTYzbE9DcG14Z1JfLUN5cDFSYlotNU9xUm9WcVlQUmpGS1Bn?oc=5",
-   "source": "The Economic Times",
-   "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T08:05:03.000Z",
-   "category": "sanctions",
-   "categories": [
-    "sanctions"
-   ],
-   "places": [],
-   "industries": [
-    "industrials",
-    "tech",
-    "autos",
-    "agrifood"
    ],
    "countries": [
     "us",
@@ -1478,309 +2113,18 @@
    "also": []
   },
   {
-   "id": "air-india-s-maiden-flight-takes-off-on-fuel-made-from-used-c",
-   "title": "Air India's maiden flight takes off on fuel made from used cooking oil",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNektPM1hDUGRna3NfOWFXSnQ4V2Rra05FTXVKcHF0QTMzVVpUXzlwMkN2VEtabFh6VGhJWi0yaTZaS3ZHQ092dWZ6SHVEU1hUWHY4aDY3THlLa0JTeUtEUUtxNHl5Skg5dnJUZS1pOGZXZ2NtTjkxU3Fkaml6c2dRdHV3YnZKT0tqM1RONkJZSloyRmNWc1kySFlpOFA0QXdRQTQ0RVBzMnpTNVMyYW5NMC1IWHJlb1lRTERkTjlZRmVMVTdLV2tPV0FMdWFETWJCbV9OQzNxM3FDSWlkNkQ0MjB0UDVxYkpmWGUzUG1rWVI1NEVTQmpvTVFiakZjYkJrSzBVN3RFNUEwcldqQ01Pb0dycUJ6OS1VUjExbmlCYXpBSXZsdmJ5YdIBrgJBVV95cUxNUjR0V0pFRklxTFBuSUcxTS03OU41b1h5TjYxMzJSYWxwbmt5eEtDdUZKR0lkOEpTZ2xTajZNeGRBVW51ZVVINWtrOVAwZTFkc01vc3pfSjZETDMtNnBqZ01YMTVyRHJNVlc2MjNrNFhuY0oycTFpRG1VRXFtOExuLVBVMkFPem1LbEFDbTRYMTZqVlprVGNYdVBPTDVtWGswaUNyN0QxZ1hyVEVKYkYtRThOeXNiR0Y4V082MWIybEhhS2tBSnhUeFNLVHhLcWJ6cFpERHRIV2F3TnNLOEQzLVNqb2JvcHFXeEE4TWxpWE9SQU8zcXNSOFhkeE1WdThMUDAyOHJaRmRLb0NTTzBmWmt4ZkhCMEtmbUljaFFfRlNfWFFUNnRjUjNNU3F3UQ?oc=5",
-   "source": "The Economic Times",
+   "id": "gerb-udf-urges-pm-to-look-at-romania-s-measures-to-protect-b",
+   "title": "GERB-UDF Urges PM to Look at Romania's Measures to Protect Black Sea Shipping",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeU9yWE1zZnBFQ25zLUFLekZ1VzRUVkppa0w4TVZQV0FtbzluUk9qTkxMeHctZUZ1Uzg0cVg2eVB0ejFibzJzY0M1SUhJWVJxRVZBU0tqS3hhVEJEaGZZQzRzWGF6X05Mb2c0VkgtNGVyNmVuOVN3aG9YT09ZTnVuckEwenpBRnR6RmVMWEN0YTZwM3BiNmhLbkFXQ3lSazI2WExqUEh2Tm91Q2hpcE4tdjNrNENiekF1SlV1QTFR?oc=5",
+   "source": "БТА",
    "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T07:59:39.000Z",
-   "category": "energy",
-   "categories": [
-    "energy"
-   ],
-   "places": [],
-   "industries": [
-    "energy",
-    "materials",
-    "transport"
-   ],
-   "countries": [
-    "india"
-   ],
-   "economies": [],
-   "severity": "elevated",
-   "severityScore": 4,
-   "reports": 1,
-   "also": []
-  },
-  {
-   "id": "india-s-entry-level-5g-tariffs-17-pricier-than-4g-tariff-hik",
-   "title": "India’s entry-level 5G tariffs 17% pricier than 4G; tariff hikes to boost ARPUs: Report",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUi1pNVNzdnh3Zk1pWVA3MFdpLXZHOFdWaFhlcTN4M1FnVmJRVmc0bUNLZnZENThXVTVnX0pmaV9SS1p0cjVHTUpqb01aOFEwRWtGSUp3QUNpS21LSXFLMTZmcWpBc3c4d3JvTmd6UG53RHlnWVJOMzJsTXFtWnNaZW5CU19tTmVOYmFfTXRtcEhyUFF5VUROemlWeExEWld6Q2tCNExheEk2eVRxLWRtSnlYQURVbHpEMFJkY1IxeERoSk1oWXg1dExGRk5jZWZmLWlhdDhhYnpWbHlCbUJSYnYxRFlXRlR6UHJXQ9IB7AFBVV95cUxNUi1pNVNzdnh3Zk1pWVA3MFdpLXZHOFdWaFhlcTN4M1FnVmJRVmc0bUNLZnZENThXVTVnX0pmaV9SS1p0cjVHTUpqb01aOFEwRWtGSUp3QUNpS21LSXFLMTZmcWpBc3c4d3JvTmd6UG53RHlnWVJOMzJsTXFtWnNaZW5CU19tTmVOYmFfTXRtcEhyUFF5VUROemlWeExEWld6Q2tCNExheEk2eVRxLWRtSnlYQURVbHpEMFJkY1IxeERoSk1oWXg1dExGRk5jZWZmLWlhdDhhYnpWbHlCbUJSYnYxRFlXRlR6UHJXQw?oc=5",
-   "source": "ET Telecom",
-   "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T07:54:20.000Z",
-   "category": "sanctions",
-   "categories": [
-    "sanctions"
-   ],
-   "places": [],
-   "industries": [
-    "industrials",
-    "tech",
-    "autos",
-    "agrifood"
-   ],
-   "countries": [
-    "india"
-   ],
-   "economies": [],
-   "severity": "elevated",
-   "severityScore": 4,
-   "reports": 1,
-   "also": []
-  },
-  {
-   "id": "india-plans-military-drone-manufacturing-hub-in-kanpur-to-re",
-   "title": "India plans military drone manufacturing hub in Kanpur to reduce China reliance",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQUZ6c3RyamUta0RFbENpSjk5dGN4eHZncG5DRVY1UHdtV05nV3A4MnAxQTBTRFBLWGl3TXJMYXA2a2ZMTjRlZEZUZlVoOEltaUMyUlN6QmdzamJRY3lIV3llVkFESXFJT0stUU9JeF8yLWpWQlBwSWRTdExsVFUyZjFERjNlWHNlSTdzdGxBRzRvbElCcjRpekFzZHVZcFpJUDViSG95c3RNQlpBWDZwNXlqVDMyVjhGRUJncDE2b3BodXdKYlHSAcsBQVVfeXFMTmhIMEhhVWo1SmRxb3RNTjZBaU85Z0dnUWo5eDJkYVZZdndXaHpjRHJJSXpLV05JeVVKSkZvOTRNRlppampIVEF3R1RkczVDbkV1RnRWWWl1N3FON3luTlJ5WVBVeTY4WTdQVjh4eGdGekZLM1lwS3ZPU0FTUnNmVy1XdUoyc1g3QkFCUEd6SmxaMlg3cjUtdXNnUG9tS2Z2OFlpQmpLODRrZFZfMjlzUkFCQUdUUnBhUGdodGZjV0d6VHR0ZTZfOS1KT2s?oc=5",
-   "source": "The Economic Times",
-   "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T07:38:50.000Z",
-   "category": "conflict",
-   "categories": [
-    "conflict"
-   ],
-   "places": [],
-   "industries": [
-    "energy",
-    "transport",
-    "industrials"
-   ],
-   "countries": [
-    "china",
-    "india"
-   ],
-   "economies": [],
-   "severity": "elevated",
-   "severityScore": 4,
-   "reports": 1,
-   "also": []
-  },
-  {
-   "id": "iran-says-tankers-hit-naval-mines-near-strait-of-hormuz-amid",
-   "title": "Iran Says Tankers Hit Naval Mines Near Strait Of Hormuz Amid Rising Shipping Tensions",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMk13NmdpSnlKODAyY2J0M19PT0o2RzNfQWpnMEt1N2V2VDFtT1pJTVJwZU11UzBvbHR3Y1NQUkI3eVpEYV9oeXJFS2N5QmxOUmJDNUYyVVFXbEREV08wQTdLWDJwZjVNZWZ1UGg1ZVY1NFRVaEJkRnJTY213cS1hN3NmcUc2dVcybGlKYmY5U2VPa2ZRc2RRamd3dTBUbEU1d0l6c0h2VVlTTUU?oc=5",
-   "source": "Arise News",
-   "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T07:24:50.000Z",
-   "category": "shipping",
-   "categories": [
-    "conflict",
-    "shipping"
-   ],
-   "places": [
-    "Iran",
-    "Strait of Hormuz"
-   ],
-   "industries": [
-    "transport",
-    "energy",
-    "consumer"
-   ],
-   "countries": [
-    "gulf"
-   ],
-   "economies": [],
-   "severity": "elevated",
-   "severityScore": 4,
-   "reports": 2,
-   "also": [
-    {
-     "source": "Gulf News",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdTBNZnF1TC1hX29qcGJTZXBtM2EyMHc3SndiSk5CVDF0Y2VzcmpHOHZuYTRjMzJJMFFrWC0zSW1ReHlFaVZnbEx6X1pDc1FPMkZmSEVNWU5LeHZtd2poaDRUWXh6Vkl0bVI0NC1GQldlSG1Lc0twcFNPdmx0Zlhia1RYbUFVVlY3R2JPM3RXUDRacXZhX1ZwNFBhbUh2UUx2RGl1bFNVVnZGczJ6emtTWmViWkZEWFplUkh5cUN5WEc0aHPSAdYBQVVfeXFMUEM3ZGg3dmYtbFJmMW0yTDdZdEFBRHhrMDJ6RGxzQ0RkejBhYkVvNk41VTBuRG1RRzNBUlB4N2JFcW1oZkt4UWJ6TGxXMGdYRHlYeEdxVC1tRWJRMUhQRWE0VGt5cS1MTTdTLUl1Q3NtbkRpRDBOdmZubFF0SF9yZ1VLMk95LTlNeEQ5V2E0ZEFwdmJPTjZXY1N3YUNaUkVHUlRoaG9zQTJNTlhycU1oR013VDM4eHctaUxocHJ6LUw0MXYxblZGRThvVWJ5Sm1IbTZwbnRuUQ?oc=5"
-    }
-   ],
-   "assessment": {
-    "headline": "Iran Says Tankers Hit Naval Mines Near Strait Of Hormuz Amid Rising Shipping Tensions",
-    "risk": "elevated",
-    "note": "Keyword rules read this as shipping chokepoint disruption.",
-    "industries": [
-     {
-      "id": "transport",
-      "score": -2,
-      "why": "Freight, insurance and fuel costs rise"
-     },
-     {
-      "id": "energy",
-      "score": -1,
-      "why": "Fuel marketers' margins squeezed"
-     },
-     {
-      "id": "materials",
-      "score": -1,
-      "why": "Crude-linked inputs costlier"
-     },
-     {
-      "id": "consumer",
-      "score": -1,
-      "why": "Imported inputs costlier"
-     }
-    ],
-    "economies": [
-     {
-      "id": "fiscal",
-      "score": -2,
-      "why": "Oil import bill swells"
-     },
-     {
-      "id": "inflation",
-      "score": -1,
-      "why": "Fuel and freight costs"
-     },
-     {
-      "id": "rupee",
-      "score": -1,
-      "why": "Importers' dollar demand rises"
-     },
-     {
-      "id": "equities",
-      "score": -1,
-      "why": "Risk premium on Indian assets"
-     }
-    ],
-    "at": "2026-12-18T10:16:56.934Z"
-   }
-  },
-  {
-   "id": "iran-says-daily-shipping-through-strait-of-hormuz-falls-from",
-   "title": "Iran says daily shipping through Strait of Hormuz falls from 140 vessels to 3",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbHN6aXU0Y002a0tUVmYxXzJCUjJnd1Z4NnRJVzRHVldDdXkyU1MxeUNFUVJDVG1UYkRLVlJZQkJES0Z1ZzVDYUVUT2dUNHFGOElGaFpmd054cF82SDZvemVrbUV5WUpZc051cDk2RTE5bzRJZWdlRUV3Z1VKUEJITm1qazlaMm56OU1mYktwWDY0Q3NIMzlJdUxWb3pEUWJ4aUNUbDZPV0pRYUZ3OWRkMGU0b3ZRSkFTUjRIZm530gHDAUFVX3lxTE82XzF3eXIxV2pKbnJKdjFyRXBWeFVjV3dCajJTSklGQnJxWUVDWU93N2RlZWdkaFVublM0bDRScVFZcUxiclRvSlVFRU52T1VTMnVLZ0owVDhEMWpWTFl5dEtKZVJPR3E4LXh1VFlTSWxOQmJhV2hWTFdSX04wVUZKQncxYk5CTlItVGJpVTJoV1hiOFhWWXhsRVJwdS1VOFJsWGtpQ21ITzdUbGhRRDdmNVVPS08yTjR3MEREcjkwXzd6RQ?oc=5",
-   "source": "Middle East Monitor",
-   "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T07:24:00.000Z",
+   "published": "2026-12-19T05:44:30.000Z",
    "category": "shipping",
    "categories": [
     "shipping"
    ],
    "places": [
-    "Iran",
-    "Strait of Hormuz"
-   ],
-   "industries": [
-    "transport",
-    "energy",
-    "consumer"
-   ],
-   "countries": [
-    "gulf"
-   ],
-   "economies": [],
-   "severity": "elevated",
-   "severityScore": 4,
-   "reports": 1,
-   "also": []
-  },
-  {
-   "id": "from-500-billion-to-600-billion-trump-makes-fresh-claim-on-i",
-   "title": "From $500 Billion To $600 Billion: Trump Makes Fresh Claim On India-US Trade Deal",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNFlkZ25IMFJ0dGFmN3VNMTRJcVJRcjNYeEx3V0Vpd2o4Z2preWM3dVprVmc2UTVMcmZnUkkwbjh4bk1mdUYxc3dvQmpvbnJ3c1ZMTThtRXBxTlFnZmdXb29sMXdpUU5JVGlNaXhEdXBJbzYzSk1UYmFmNnBWdEdrN0VrTXVfS3FES29uTGdSajAwdmprYU1YcWlnUWpqMl9PZndpd1JCcU10M3lkTVl2d1loaGdMVDR4MkZNakhwbDR5Z2lNVmFJYlBfSi1JVHgwcnM4dkpNY0RqUdIB3wFBVV95cUxNN0J4OUQ2Z0FJSUVDdlhyTFVBYlZ2TEljTjRrNmZocVNXTnh0V2lZcmdsT2Y2TXpCWE5Sd1ZZczRlX3hUeWxLOHI3S0JndGtueXJILVpqdU9sM2NkejYzclB5cTJfX0Z6UHNsXzVhTFJabExfTEcxVHVPSUZtaE93dW0xRURJX2tLMGN0bEtnSnIyWlVUSEduU2FjYlB0YTlmRDk4SjJrUzRmcGszV2hySmxjSHFDcEJubFUtSk5xZnBfOThYcFVVTXNzMUhNNEVhUjBYdVN3RnJOTFNQa2NB?oc=5",
-   "source": "Times Now",
-   "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T06:37:43.000Z",
-   "category": "sanctions",
-   "categories": [
-    "sanctions"
-   ],
-   "places": [],
-   "industries": [
-    "industrials",
-    "tech",
-    "autos",
-    "agrifood"
-   ],
-   "countries": [
-    "us",
-    "india"
-   ],
-   "economies": [],
-   "severity": "elevated",
-   "severityScore": 4,
-   "reports": 1,
-   "also": [],
-   "assessment": {
-    "headline": "From $500 Billion To $600 Billion: Trump Makes Fresh Claim On India-US Trade Deal",
-    "risk": "elevated",
-    "note": "Keyword rules read this as trade deal or tariff relief for India (India).",
-    "industries": [
-     {
-      "id": "industrials",
-      "score": 1,
-      "why": "Engineering exports gain access"
-     },
-     {
-      "id": "autos",
-      "score": 1,
-      "why": "Auto-parts exports gain"
-     },
-     {
-      "id": "agrifood",
-      "score": 1,
-      "why": "Farm exports gain access"
-     }
-    ],
-    "economies": [
-     {
-      "id": "growth",
-      "score": 1,
-      "why": "Exports pick up"
-     },
-     {
-      "id": "rupee",
-      "score": 1,
-      "why": "Better export earnings"
-     },
-     {
-      "id": "equities",
-      "score": 1,
-      "why": "Exporters re-rated"
-     }
-    ],
-    "at": "2026-12-18T10:16:56.934Z"
-   }
-  },
-  {
-   "id": "mexico-keeps-35-tariffs-why-are-india-s-terry-linen-exports-",
-   "title": "| Mexico keeps 35% tariffs: Why are India's terry linen exports surging?",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUjEzbl9wRzVaRjVVVjNGWERTX0dKRnRLUW8yODR3UkNoTnozajlyY0N0TVpvdkZZQ2pPeE10RVhOS3JnVS1uSEIwY2VLTFkxclEyVlB5d2lYUUpNQWlyekJ6NnpqcUhvWmIzT2d6bjBrT1RiZWVKOVRzQXA3OU1PRnpMMG95QkFWRVl4VDJncnNScWR5Z0c0Ti1WaGZSTFd5ZnJTd1ZsWDVIZWlIZFF4SDNiTzE4VFJDUEMyM2NpVWJLbWVTRU81TmRFcWVRNkhyM3o5eElGYmRJR0J1X1RiSmhfUGEydzV2?oc=5",
-   "source": "Fibre2Fashion",
-   "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T06:33:07.000Z",
-   "category": "sanctions",
-   "categories": [
-    "sanctions"
-   ],
-   "places": [
-    "Mexico"
-   ],
-   "industries": [
-    "industrials",
-    "tech",
-    "autos",
-    "agrifood"
-   ],
-   "countries": [
-    "india"
-   ],
-   "economies": [],
-   "severity": "elevated",
-   "severityScore": 4,
-   "reports": 1,
-   "also": []
-  },
-  {
-   "id": "red-sea-shipping-recovery-news",
-   "title": "Red Sea Shipping Recovery News",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45eU1HcEg2UDZNSWxMNVZYaTNoSWhOYjhzUVc2ck9rWmxLMmJVaUEzVURaOFZPTHowQ0haSkI3SnZ5cEktQ25aTUZaOWc1c3BWSFJWYlZxU2NWYXFISnUzRXR3ZExnVjhaT2ZRM2ZqWQ?oc=5",
-   "source": "Maritime Gateway",
-   "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T06:17:54.000Z",
-   "category": "shipping",
-   "categories": [
-    "shipping"
-   ],
-   "places": [
-    "Red Sea"
+    "Black Sea"
    ],
    "industries": [
     "transport",
@@ -1792,176 +2136,27 @@
    "severity": "elevated",
    "severityScore": 4,
    "reports": 1,
-   "also": [],
-   "assessment": {
-    "headline": "Red Sea Shipping Recovery News",
-    "risk": "elevated",
-    "note": "Keyword rules read this as shipping lanes reopening.",
-    "industries": [
-     {
-      "id": "transport",
-      "score": 2,
-      "why": "Shorter routes, lower insurance"
-     },
-     {
-      "id": "energy",
-      "score": 1,
-      "why": "Marketers' margins recover"
-     },
-     {
-      "id": "consumer",
-      "score": 1,
-      "why": "Input costs ease"
-     }
-    ],
-    "economies": [
-     {
-      "id": "fiscal",
-      "score": 1,
-      "why": "Import bill eases"
-     },
-     {
-      "id": "inflation",
-      "score": 1,
-      "why": "Fuel and freight costs ease"
-     },
-     {
-      "id": "rupee",
-      "score": 1,
-      "why": "Less dollar demand"
-     }
-    ],
-    "at": "2026-12-18T10:16:56.934Z"
-   }
-  },
-  {
-   "id": "occl-limited-anti-dumping-duty-revised-on-insoluble-sulphur",
-   "title": "OCCL Limited Anti-Dumping Duty Revised on Insoluble Sulphur",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaURTVWZGUnVxbndMY19PTDFJVmpERzBYSmFobm5xY2dubWpiM19TcXI2Ui1CNjBHZjRHLTJxZ3AwNjlWOWtna3haNHFpLU1DMWxGSk1Oek1Dd2doYXRuZGd3NG5KT3dfVTR3dWxSbXU1NWVmWXdXVXZRN0JCTDRWMkZ1bEV0b2VXTEhmbkRuSUNmUjdUcUhaN1dLQndRUmF4WHZuWlhwZ3dpZkRKWHBWVEJUSVlmdw?oc=5",
-   "source": "Kalkine India",
-   "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T06:12:00.000Z",
-   "category": "sanctions",
-   "categories": [
-    "sanctions"
-   ],
-   "places": [],
-   "industries": [
-    "industrials",
-    "tech",
-    "autos",
-    "agrifood"
-   ],
-   "countries": [
-    "india"
-   ],
-   "economies": [],
-   "severity": "elevated",
-   "severityScore": 4,
-   "reports": 1,
    "also": []
   },
   {
-   "id": "from-bharat-forge-sona-comstar-to-polycab-dixon-10-sectors-s",
-   "title": "From Bharat Forge, Sona Comstar to Polycab, Dixon: 10 sectors & stocks set to win post India -US trade deal",
-   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNUFFqSW5SS19DRE9xRzgwRmZLZHVla2Y1Q2lKQ3lOQzVycFFRQVV3UFhlY2VoR2NUTGo1U1BVSmNOamowbmNSZE9XdTJ0SjY2Q0E5MzUtZW5fZElqaDBORE1VVG1fUkN5elZwRW85NDU1R2trdzJ1Q0V2b0dzbE9QNU16Q1NhOWk5VU1TMGw1UElfd2JZdWFiV19tWTV6SjhYZUlxMXJvVkI1dVJEY3hNLXJBZEdFQUlXNUVra0VrTmdkSzR2OFRIY2w3SXlrWE03cVBJbjdCY0N1X3R2S3dsNndIWW9lSk1lZzB1RVVZVEdURmkwclJabkJMbWhLVDVxWFg2THJ2UWN1eWRJTjgwN0NrYkN1OGdBMkNVQ0xEbncxMUFCT1FITkZFc0hmMmFKd1ZSd3RwdFNMSURlS3o5OWtqSDA?oc=5",
-   "source": "The Economic Times",
-   "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T05:30:45.000Z",
-   "category": "sanctions",
-   "categories": [
-    "sanctions"
-   ],
-   "places": [],
-   "industries": [
-    "industrials",
-    "tech",
-    "autos",
-    "agrifood"
-   ],
-   "countries": [
-    "us",
-    "india"
-   ],
-   "economies": [],
-   "severity": "elevated",
-   "severityScore": 4,
-   "reports": 1,
-   "also": []
-  },
-  {
-   "id": "wrong-again-mr-president-trump-adds-100-billion-to-india-tra",
-   "title": "Wrong Again, Mr President: Trump Adds $100 Billion to India Trade Deal After 'Ending' the Same War 80 Times",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQZWZMQkQyTnpiZElucnZuSlB5TXQ5cmNkREMwMlBGR2xGYzRZLUNDSkNNbml4bHR4WHpiVWRUc1JpYjRmemR3YW1nZG9KWmFyOGJENVZIaC1TQ3ptSXpOUldVVDNsUmxBN1JHWnA4M2ZrRzBjeDFnNW5xc0pudXlTN0JaOGdjRzU2Q1JyWjBCcU9NUzBWblZrQWFWenVqOEFfZlJtYnY1M1VoLVp5UHhUYlJEQ1pkbGljbjlNTGNqYTRjYWRYYWhvMDllRnBGNV9fOC11SXhRMVUza3FzUGp6endNQm9iUGo4a3BxaTlqVWZVYzRpTTNjNjBaRy0xNDh6X1VicW5R?oc=5",
-   "source": "Gujarat Samachar",
-   "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T05:05:08.000Z",
-   "category": "conflict",
-   "categories": [
-    "conflict",
-    "sanctions"
-   ],
-   "places": [],
-   "industries": [
-    "energy",
-    "transport",
-    "industrials"
-   ],
-   "countries": [
-    "india"
-   ],
-   "economies": [],
-   "severity": "elevated",
-   "severityScore": 4,
-   "reports": 1,
-   "also": []
-  },
-  {
-   "id": "fluor-wins-socar-contract-for-new-refinery-and-petrochemical",
-   "title": "Fluor wins SOCAR contract for new refinery and petrochemical project in Azerbaijan",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWlNiTld3ckV6alRWQ0Q1UlpHNlJiTHJTaWNMY3dDX1o4VU5lX0dqejJ0Rm8tRk9ORzd5Zm5QZC1JMGp4MElFMkYyZFBwVW1wNVlDeTc0UmhxSnVZRDRnVDQzMVVfOU9YYmxFejk3Q0tXT2pvUG1rTmFUZ3RXNWdBVjNxeU5PMDBRS3dfaEljTGZOcnEyMTZnQ3ZYVTdkOE5BS0tjVVVHWno1M2VHZFNDM25JdzFtR0hJdHEwdWZmQm5fVTQ2U0HSAcwBQVVfeXFMT3FSa2Y2SWJEaW9ZRFlkVkdCQjV2LUtRbnBZMmY0MnkzR2dTRjAxTEhBcFNCS1hYX3lkQjItYWxXNkhHbVZZQ0NSb19hSUpDdGtqaXRlU3dUVTkxTTRDN1QzU2JNM2M2cXNuQTlDeng3bWJPcVAtQUJ3LUVYLTlTazJuQWFjd2hUNnJaVnYtN29VbjhuZ1ktaGpUd0xPdXZ5WnVLT2h6SkY1LUREV2lWejVBV20wendmem1OR2M4V1dCNTVBVHlTTEhJR3l0?oc=5",
-   "source": "Indian Chemical News",
-   "sourceType": "Media monitor (Google News)",
-   "published": "2026-12-18T05:00:27.000Z",
-   "category": "energy",
-   "categories": [
-    "energy"
-   ],
-   "places": [],
-   "industries": [
-    "energy",
-    "materials",
-    "transport"
-   ],
-   "countries": [
-    "india"
-   ],
-   "economies": [],
-   "severity": "elevated",
-   "severityScore": 4,
-   "reports": 1,
-   "also": []
-  },
-  {
-   "id": "security-council-live-from-golan-to-gaza-middle-east-remains",
-   "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169019",
-   "source": "UN News",
-   "sourceType": "Intergovernmental",
-   "published": "2026-12-17T12:00:00.000Z",
+   "id": "nearly-400-000-people-displaced-as-yemen-crisis-deepens-with",
+   "title": "Nearly 400,000 people displaced as Yemen crisis deepens, with families sleeping in the open and children going hungry, warns action for humanity",
+   "link": "https://reliefweb.int/report/yemen/nearly-400000-people-displaced-yemen-crisis-deepens-families-sleeping-open-and-children-going-hungry-warns-action-humanity",
+   "source": "ReliefWeb",
+   "sourceType": "Humanitarian",
+   "published": "2026-12-18T14:43:17.000Z",
    "category": "conflict",
    "categories": [
     "conflict"
    ],
    "places": [
-    "Israel",
-    "Gaza",
-    "Syria"
+    "Yemen"
    ],
    "industries": [
     "energy",
     "transport",
-    "industrials"
+    "industrials",
+    "agrifood"
    ],
    "countries": [],
    "economies": [],
@@ -1971,18 +2166,18 @@
    "also": []
   },
   {
-   "id": "un-rights-chief-warns-of-humanitarian-catastrophe-in-besiege",
-   "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169020",
+   "id": "afghanistan-more-and-more-children-are-going-to-die-as-clini",
+   "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169027",
    "source": "UN News",
    "sourceType": "Intergovernmental",
-   "published": "2026-12-17T12:00:00.000Z",
+   "published": "2026-12-18T12:00:00.000Z",
    "category": "conflict",
    "categories": [
     "conflict"
    ],
    "places": [
-    "Yemen"
+    "Afghanistan"
    ],
    "industries": [
     "energy",
