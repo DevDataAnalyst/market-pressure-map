@@ -27,6 +27,14 @@ test("parseYahoo uses the live price for today and flags a market that is tradin
   assert.equal(r.open, true);
 });
 
+test("parseYahoo does not call a market trading when its latest price is from an earlier day", () => {
+  const start = Date.UTC(2026, 11, 16, 14, 30) / 1000;
+  const liveT = start + 2 * 86400;
+  const sunday = Date.UTC(2026, 11, 20, 15, 0);
+  const r = parseYahoo(yahoo([100, 101, 103], { start, live: 103, liveT, period: { start: sunday / 1000 - 3600, end: sunday / 1000 + 3600 } }), sunday);
+  assert.equal(r.open, false);
+});
+
 test("parseYahoo rejects an error answer", () => {
   assert.throws(() => parseYahoo({ chart: { result: null, error: { description: "No data found" } } }), /No data found/);
 });

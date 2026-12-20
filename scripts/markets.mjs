@@ -82,7 +82,10 @@ export function parseYahoo(json, now = Date.now()) {
   }
   if (series.length < 2) throw new Error(`only ${series.length} closes`);
   const p = meta.currentTradingPeriod && meta.currentTradingPeriod.regular;
-  const open = !!(p && num(p.start) != null && num(p.end) != null && now / 1000 >= p.start && now / 1000 < p.end);
+  // Trading now: inside the regular session, and the latest price is from today in the exchange's time
+  // zone (futures report a session window even at weekends).
+  const today = new Date(now + off * 1000).toISOString().slice(0, 10);
+  const open = !!(p && num(p.start) != null && num(p.end) != null && now / 1000 >= p.start && now / 1000 < p.end && series[series.length - 1].d === today);
   return { series, at: liveT != null ? new Date(liveT * 1000).toISOString() : `${series[series.length - 1].d}T00:00:00Z`, open };
 }
 
