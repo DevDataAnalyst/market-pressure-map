@@ -1,0 +1,27 @@
+name: Markets data check (temporary, branch only)
+
+on:
+  push:
+    branches: [daily-8am-ist-refresh]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - name: Fetch market closes (dry run, nothing written or committed)
+        run: node scripts/markets.mjs --dry-run
+      - name: Refresh timing for a scheduled run now
+        run: node scripts/refresh-due.mjs
+        env:
+          EVENT: schedule
