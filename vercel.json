@@ -4,10 +4,19 @@
   "buildCommand": "echo static site, no build",
   "outputDirectory": "public",
   "framework": null,
+  "crons": [
+    {
+      "path": "/api/cron-refresh",
+      "schedule": "0 1 * * *"
+    }
+  ],
   "functions": {
     "api/ask.js": {
       "maxDuration": 60,
       "includeFiles": "public/data/*.json"
+    },
+    "api/cron-refresh.js": {
+      "maxDuration": 10
     }
   },
   "headers": [

@@ -403,6 +403,20 @@ details.rest[open] > summary { margin-bottom: 12px; }
 .tchip .n { font: 500 12px var(--font-data); color: var(--ink-2); }
 .trend-foot { display: flex; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; font-size: 12.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 12px; }
 
+/* ---------- India and global markets before the open ---------- */
+.mk-top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 24px; align-items: start; }
+@media (max-width: 880px) { .mk-top { grid-template-columns: minmax(0, 1fr); } }
+.mk-read { display: grid; gap: 10px; align-content: start; min-width: 0; }
+.mk-word { font: 800 clamp(1.6rem, 4vw, 2.3rem)/1 var(--font-display); font-stretch: 80%; text-transform: uppercase; letter-spacing: -.01em; }
+.mk-word.pos { color: var(--tail); } .mk-word.neg { color: var(--head); }
+.mk h3 { font: 600 12px/1.3 var(--font-data); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+.mk-sec { display: grid; gap: 10px; min-width: 0; }
+.mk table td .sub { display: block; font-size: 12px; color: var(--muted); }
+.mk td.good { color: var(--tail); } .mk td.bad { color: var(--head); }
+.mk .spk { width: 120px; height: 30px; display: block; }
+.mk-foot { display: grid; gap: 6px; font-size: 12.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 12px; }
+.mk-foot a { color: var(--ink-2); }
+
 /* ---------- El Niño and global trade ---------- */
 .sw.warm { background: var(--warm); } .sw.cool { background: var(--tail); }
 .enso-top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: 24px; align-items: start; }
@@ -484,6 +498,16 @@ details.rest[open] > summary { margin-bottom: 12px; }
     <div class="drivers" id="trendDrivers"></div>
     <div class="strip" id="trendStrip"></div>
     <div class="trend-foot" id="trendFoot"></div>
+  </section>
+
+  <section class="panel mk" id="markets" aria-labelledby="marketsTitle">
+    <div class="panel-head">
+      <div style="display:grid;gap:4px">
+        <span class="eyebrow" id="marketsMeta">Markets before the open</span>
+        <h2 id="marketsTitle">India and global markets</h2>
+      </div>
+    </div>
+    <div id="marketsBody" style="display:grid;gap:22px;min-width:0"><p class="status">Loading market data…</p></div>
   </section>
 
   <section class="panel" id="pulse" aria-labelledby="pulseTitle">
@@ -718,7 +742,7 @@ const CONF = { high: 1, medium: 0.7, low: 0.4 };
 const IND = Object.fromEntries(INDUSTRIES.map(x => [x.id, x]));
 const ECO = Object.fromEntries(ECONOMIES.map(x => [x.id, x]));
 
-const state = { scan: null, history: [], scanStatus: "loading", osint: null, osintStatus: "loading", sig: { cat: null, risk: "all", region: "all", shown: 12, mine: true }, filter: null, theme: null, tables: { ind: false, eco: false }, mxAll: false, world: null, worldStatus: "loading", memory: [], place: null, placeShown: 5, news: null, newsStatus: "loading", pulseTab: null, pulseShown: 8, enso: null, ensoStatus: "loading" };
+const state = { scan: null, history: [], scanStatus: "loading", osint: null, osintStatus: "loading", sig: { cat: null, risk: "all", region: "all", shown: 12, mine: true }, filter: null, theme: null, tables: { ind: false, eco: false }, mxAll: false, world: null, worldStatus: "loading", memory: [], place: null, placeShown: 5, news: null, newsStatus: "loading", pulseTab: null, pulseShown: 8, enso: null, ensoStatus: "loading", markets: null, marketsStatus: "loading" };
 
 const $ = id => document.getElementById(id);
 function el(tag, attrs, ...kids) {
@@ -1219,6 +1243,7 @@ function renderAll() {
   renderHeader();
   renderTrend(ind, eco);
   renderPulse();
+  renderMarkets();
   if (state.scanStatus === "ready") {
     renderVerdicts(ind, eco); renderGauge("ind", ind, IND); renderGauge("eco", eco, ECO);
   }
@@ -1558,6 +1583,7 @@ function openPair(indId, ecoId) {
 }
 function openFromHash() {
   if (location.hash === "#enso") { $("enso").scrollIntoView({ block: "start" }); return; }
+  if (location.hash === "#markets") { $("markets").scrollIntoView({ block: "start" }); return; }
   const rm = /^#region-([a-z]+)$/.exec(location.hash);
   if (rm) { if (PLACE[rm[1]]) { selectPlace(rm[1], false); $("world").scrollIntoView({ block: "start" }); } return; }
   const sm = /^#sector=([a-z-]+)$/.exec(location.hash);
@@ -2566,6 +2592,94 @@ async function loadEnso() {
   return true;
 }
 
+/* ---------- India and global markets before the open (data/markets.json) ---------- */
+function cleanMarkets(d) {
+  if (!d || typeof d !== "object" || !Array.isArray(d.instruments)) return null;
+  const str = (v, max) => typeof v === "string" ? v.slice(0, max) : "";
+  const fin = v => typeof v === "number" && Number.isFinite(v) ? v : null;
+  const instruments = d.instruments.filter(x => x && typeof x.id === "string" && typeof x.label === "string" && fin(x.last) != null).map(x => ({
+    id: x.id.slice(0, 20), group: x.group === "india" ? "india" : "global", label: x.label.slice(0, 40), kind: x.kind === "yield" ? "yield" : "pct",
+    unit: str(x.unit, 10), up: x.up === true ? true : x.up === false ? false : null, decimals: Math.max(0, Math.min(4, Math.round(fin(x.decimals) ?? 2))),
+    note: str(x.note, 120), last: x.last, date: str(x.date, 10), chg1: fin(x.chg1), chg5: fin(x.chg5), chg1m: fin(x.chg1m),
+    at: str(x.at, 30), open: !!x.open, stale: !!x.stale, source: str(x.source, 40),
+    series: (Array.isArray(x.series) ? x.series : []).filter(p => p && typeof p.d === "string" && fin(p.v) != null).slice(-30).map(p => ({ m: p.d.slice(0, 10), v: p.v }))
+  }));
+  if (!instruments.length) return null;
+  const c = d.cue && typeof d.cue === "object" ? d.cue : {};
+  const known = (arr, defs) => (Array.isArray(arr) ? arr : []).filter(x => x && defs[x.id] && fin(x.v)).map(x => ({ id: x.id, v: Math.max(-3, Math.min(3, Math.round(x.v))) })).filter(x => x.v);
+  return {
+    updatedAt: str(d.updatedAt, 30), instruments,
+    cue: {
+      net: fin(c.net) ?? 0, verdict: str(c.verdict, 30) || "mixed", eco: known(c.eco, ECO), ind: known(c.ind, IND),
+      drivers: (Array.isArray(c.drivers) ? c.drivers : []).filter(x => x && typeof x.text === "string").slice(0, 5).map(x => ({ text: x.text.slice(0, 200), impact: Math.sign(fin(x.impact) || 0) }))
+    },
+    sources: (Array.isArray(d.sources) ? d.sources : []).filter(x => x && typeof x.name === "string").map(x => ({ name: x.name.slice(0, 60), ok: !!x.ok, url: /^https:\/\//.test(x.url || "") ? x.url : "" }))
+  };
+}
+function renderMarkets() {
+  const body = $("marketsBody");
+  if (state.marketsStatus !== "ready" || !state.markets) {
+    if (state.marketsStatus !== "loading") body.replaceChildren(el("p", { class: "status", text: "Market closes appear here after the next daily refresh." }));
+    return;
+  }
+  const M = state.markets, C = M.cue;
+  $("marketsMeta").textContent = `Markets before the open · updated ${ago(M.updatedAt)}`;
+  const fmt = r => r.last.toLocaleString(undefined, { minimumFractionDigits: r.decimals, maximumFractionDigits: r.decimals }) + (r.kind === "yield" ? "%" : "");
+  const chgCell = (r, v) => {
+    if (v == null) return el("td", { class: "n", text: "—" });
+    const tone = r.up == null || !v ? "" : (v > 0) === r.up ? " good" : " bad";
+    return el("td", { class: "n" + tone, text: r.kind === "yield" ? `${signed(v, 0)} bp` : `${signed(v, 2)}%` });
+  };
+  const asOf = r => `${fmtDate(r.date)}${r.open ? " · trading" : ""}${r.stale ? " · not updated" : ""}`;
+  const table = (rows, title) => el("div", { class: "mk-sec" }, el("h3", { text: title }),
+    el("div", { class: "tablewrap" }, el("table", null,
+      el("thead", null, el("tr", null, el("th", { text: "Market" }), el("th", { class: "n", text: "Latest" }), el("th", { class: "n", text: "1 day" }),
+        el("th", { class: "n", text: "5 days" }), el("th", { class: "n", text: "1 month" }), el("th", { text: "Last 30 days" }), el("th", { text: "As of" }))),
+      el("tbody", null, ...rows.map(r => el("tr", null,
+        el("td", null, el("b", { text: r.label }), r.note ? el("span", { class: "sub", text: r.note }) : null),
+        el("td", { class: "n" }, fmt(r), r.unit && r.kind !== "yield" ? el("span", { class: "sub", text: r.unit }) : null),
+        chgCell(r, r.chg1), chgCell(r, r.chg5), chgCell(r, r.chg1m),
+        el("td", null, ensoSpark(r.series, new Set(), `${r.label}, last ${r.series.length} trading days`)),
+        el("td", { style: "white-space:nowrap", text: asOf(r) })))))));
+  const india = M.instruments.filter(r => r.group === "india"), global = M.instruments.filter(r => r.group === "global");
+  const nifty = india.find(r => r.id === "nifty");
+  const tone = C.net > 0 ? "pos" : C.net < 0 ? "neg" : "";
+  const chip = (kind, x) => { const k = KIND[kind]; return el("button", { class: "chip " + (x.v > 0 ? "pos" : "neg"), type: "button", title: `Open ${k.defs[x.id].label}`, onclick: () => openDrill(kind, x.id) }, el("b", { text: signed(x.v, 0) }), k.defs[x.id].short || k.defs[x.id].label); };
+  const read = el("div", { class: "mk-read" },
+    el("span", { class: "eyebrow", text: "Overnight global cues for India" }),
+    el("div", { class: "mk-word " + tone, text: C.verdict }),
+    el("p", { class: "oneline" }, `Read from the latest moves in US, European and Asian markets, oil, US yields and the dollar: `, el("b", { text: `${signed(C.net, 0)} across the Indian market gauges` }), "."),
+    C.eco.length || C.ind.length ? el("div", { class: "enso-net" }, ...C.eco.map(x => chip("eco", x)), ...C.ind.map(x => chip("ind", x))) : null,
+    nifty ? el("div", { class: "kpis" },
+      ...india.filter(r => ["nifty", "sensex", "usdinr", "indiavix"].includes(r.id)).map(r => el("div", { class: "kpi" }, el("b", { text: fmt(r) }),
+        el("span", { text: `${r.label}${r.chg1 != null ? ` · ${r.kind === "yield" ? signed(r.chg1, 0) + " bp" : signed(r.chg1, 2) + "%"}` : ""} · ${fmtDate(r.date)}` })))) : null);
+  const drivers = el("div", { class: "mk-sec" }, el("h3", { text: "What moved overnight" }),
+    C.drivers.length ? el("ul", { class: "news" }, ...C.drivers.map(d => el("li", null,
+      el("span", { class: "mark " + (d.impact > 0 ? "pos" : d.impact < 0 ? "neg" : ""), "aria-hidden": "true", text: d.impact > 0 ? "▲" : d.impact < 0 ? "▼" : "•" }),
+      el("div", { style: "min-width:0" }, el("span", { text: d.text })))))
+      : el("p", { class: "status", text: "No global market moved more than a typical day's range." }));
+  const top = el("div", { class: "mk-top" }, read, drivers);
+  const foot = el("div", { class: "mk-foot" },
+    el("div", { class: "enso-srcs" }, el("span", { text: "Sources:" }), ...M.sources.map(x => x.url ? el("a", { href: x.url, target: "_blank", rel: "noopener noreferrer", text: (x.ok ? "" : "✕ ") + x.name }) : el("span", { text: x.name }))),
+    el("span", { text: "Indian markets close at 3:30 PM IST, US markets at 2:30 AM IST (1:30 AM in US summer time) and Tokyo opens at 5:30 AM IST, so the morning refresh shows India's last close, the full US session and early Asian trading. The overnight read is an illustrative rule of thumb: each global move counts one point per typical day's move (up to three) toward the Indian sectors and gauges it reaches. It is not added to the news scores, and it is not a forecast or investment advice. Prices can be delayed." }),
+    el("span", null, el("a", { href: "#markets", text: "Link to this panel" })));
+  body.replaceChildren(top, table(india, "India"), table(global, "Global"), foot);
+}
+let lastMarketsAt = null;
+async function loadMarkets() {
+  try {
+    const res = await fetch("data/markets.json", { cache: "no-store" });
+    if (!res.ok) throw new Error("markets " + res.status);
+    const d = await res.json();
+    if (d.updatedAt === lastMarketsAt) return false;
+    lastMarketsAt = d.updatedAt;
+    state.markets = cleanMarkets(d); state.marketsStatus = state.markets ? "ready" : "none";
+  } catch {
+    if (!state.markets) { const was = state.marketsStatus; state.marketsStatus = "none"; return was !== "none"; }
+  }
+  return true;
+}
+
 let lastAt = null, lastOsintAt = null, firstLoad = true;
 async function loadOsint() {
   try {
@@ -2614,6 +2728,7 @@ async function load() {
   const extrasChanged = loadExtras();
   const newsChanged = loadNews();
   const ensoChanged = loadEnso();
+  const marketsChanged = loadMarkets();
   let scanChanged = true;
   try {
     const [scanRes, histRes] = await Promise.all([fetch("data/scan.json", { cache: "no-store" }), fetch("data/history.json", { cache: "no-store" })]);
@@ -2631,8 +2746,8 @@ async function load() {
   } catch {
     if (state.scanStatus !== "ready") state.scanStatus = "error";
   }
-  const [o, x, n, en] = await Promise.all([osintChanged, extrasChanged, newsChanged, ensoChanged]);
-  if (scanChanged || o || x || n || en) renderAll(); else renderHeader();
+  const [o, x, n, en, mk] = await Promise.all([osintChanged, extrasChanged, newsChanged, ensoChanged, marketsChanged]);
+  if (scanChanged || o || x || n || en || mk) renderAll(); else renderHeader();
   if (firstLoad) { firstLoad = false; openFromHash(); }
 }
 window.addEventListener("hashchange", openFromHash);

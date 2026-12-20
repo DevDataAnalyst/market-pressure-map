@@ -1,12 +1,16 @@
 name: Daily refresh
 
 on:
-  # Daily at 9:30 AM IST (04:00 UTC). GitHub can start scheduled runs some minutes late and
-  # occasionally drops one, so 11:00 AM IST (05:30 UTC) is a backup that skips itself if the
-  # data was refreshed in the last 20 hours.
+  # The site should be fresh by 8 AM IST. The main trigger is a Vercel cron (api/cron-refresh.js) that
+  # starts this workflow by workflow_dispatch at 6:30-7:30 AM IST; dispatched runs start within a minute.
+  # GitHub often starts scheduled runs hours late (lately about 6 hours), so these schedules are only
+  # backups. Each one refreshes only if nothing has refreshed since 6 AM IST today
+  # (scripts/refresh-due.mjs), so an early or late backup never replaces a good morning refresh.
+  # 19:30 UTC is 1 AM IST, 22:30 UTC is 4 AM IST and 01:30 UTC is 7 AM IST.
   schedule:
-    - cron: "0 4 * * *"
-    - cron: "30 5 * * *"
+    - cron: "30 19 * * *"
+    - cron: "30 22 * * *"
+    - cron: "30 1 * * *"
   workflow_dispatch:
     inputs:
       test_rule_scan:
@@ -49,25 +53,14 @@ jobs:
           FORCE_RULE_SCAN: "1"
           DRY_RUN: "1"
 
-      # Judged by age, not calendar date: a delayed run that lands just after midnight
-      # must not count as "today's" refresh and leave the feed a day old by morning.
-      - name: Check whether a refresh ran in the last 20 hours
+      # Scheduled backups refresh only if nothing has refreshed since 6 AM IST today; a dispatched run
+      # (the Vercel cron, or Run workflow by hand) and a code push always refresh.
+      - name: Check whether a refresh is due
         if: ${{ !inputs.test_rule_scan }}
         id: due
-        run: |
-          node -e '
-            const FRESH_HOURS = 20;
-            const at = (f, k) => { try { return require(f)[k] || ""; } catch { return ""; } };
-            const fresh = (t) => t && Date.now() - Date.parse(t) < FRESH_HOURS * 36e5;
-            const done = fresh(at("./public/data/osint.json", "updatedAt")) && fresh(at("./public/data/scan.json", "scannedAt"));
-            // The 9:30 AM IST run always refreshes; only the backup run skips when the data is fresh.
-            const run = process.env.EVENT !== "schedule" || process.env.SCHEDULE === "0 4 * * *" || !done;
-            console.log(run ? "Refreshing." : `Refreshed in the last ${FRESH_HOURS} hours; skipping.`);
-            require("fs").appendFileSync(process.env.GITHUB_OUTPUT, `run=${run}\n`);
-          '
+        run: node scripts/refresh-due.mjs
         env:
           EVENT: ${{ github.event_name }}
-          SCHEDULE: ${{ github.event.schedule }}
 
       - if: steps.due.outputs.run == 'true'
         run: npm ci
@@ -81,6 +74,13 @@ jobs:
       - name: Fetch El Niño and trade indicators
         if: ${{ !cancelled() && steps.due.outputs.run == 'true' }}
         run: node scripts/enso.mjs
+
+      # Latest closes for Indian and global markets (Nifty, Sensex, S&P 500, Nasdaq, Nikkei, Brent, US
+      # yields, the dollar and more) and the overnight read for Indian markets. No key; an instrument
+      # that fails keeps its previous data.
+      - name: Fetch Indian and global market closes
+        if: ${{ !cancelled() && steps.due.outputs.run == 'true' }}
+        run: node scripts/markets.mjs
 
       # Latest financial, political, geopolitical and trade-deal headlines from NewsAPI.org for the
       # front page's news pulse; the keyword scan below scores them too. Needs the NEWSAPI_KEY
